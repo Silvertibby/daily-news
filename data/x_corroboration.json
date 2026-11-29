@@ -1,0 +1,14 @@
+{
+  "_doc": "Optional input written by a Grok Bot routine (or by hand). Each post corroborates an existing RSS story; posts never create a story on their own. Only kind 'official' (an organisation's own account stating a checkable fact) or 'reporter' (a named journalist reporting on the record) are used. 'org' is the organisation behind the account so independence can be checked; set 'amplifies_org' if the post only repeats another outlet's report. Posts older than the --hours window are ignored.",
+  "posts": [
+    {"url": "https://x.com/USGS_Quakes/status/2126736275256291381", "handle": "USGS_Quakes", "name": "USGS Earthquakes", "org": "U.S. Geological Survey", "kind": "official",
+     "created_at": "2026-11-28T17:53:35Z", "text": "Notable quake, preliminary info: M 5.0 - 6 km WSW of Manhattan Beach, CA",
+     "match_keywords": ["earthquake", "Los Angeles"]},
+    {"url": "https://x.com/MSF/status/2126437061452275776", "handle": "MSF", "name": "MSF International", "org": "Medecins Sans Frontieres", "kind": "official",
+     "created_at": "2026-11-27T22:04:37Z", "text": "We are devastated and outraged by the killing of two of our colleagues, both watchmen, in an Israeli strike on one of our Gaza clinics tonight. This is a direct hit on MSF, bringing the total number of MSF colleagues killed in Gaza to 17.",
+     "match_keywords": ["Gaza", "Doctors", "Borders"]},
+    {"url": "https://x.com/FDICgov/status/2126472023928967494", "handle": "FDICgov", "name": "FDIC", "org": "FDIC", "kind": "official",
+     "created_at": "2026-11-28T00:23:33Z", "text": "United Fidelity Bank, Evansville, IN was closed today by the @USOCC, which appointed the FDIC as receiver. First-Citizens Bank & Trust, Raleigh, NC will assume substantially all deposits and purchase substantially all assets of the failed institution.",
+     "match_keywords": ["United", "Fidelity"]}
+  ]
+}

@@ -1,0 +1,47 @@
+name: Daily edition
+
+on:
+  schedule:
+    # 13:30 UTC every day (early morning in Vancouver)
+    - cron: "30 13 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: daily-edition
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - name: Install dependencies
+        run: pip install -r requirements.txt
+
+      - name: Build today's edition from public RSS feeds
+        # No API keys and no X access here: the Action only reads public RSS.
+        # data/x_corroboration.json and data/curation.json are optional inputs;
+        # entries that do not match today's reports are ignored.
+        run: python -m newsgen.generate --out docs
+
+      - name: Commit the new edition
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add docs data/last_run.json
+          if git diff --cached --quiet; then
+            echo "No changes."
+          else
+            git commit -m "Daily edition $(TZ=America/Vancouver date +%Y-%m-%d)"
+            git push
+          fi
