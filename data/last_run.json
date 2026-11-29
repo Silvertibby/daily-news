@@ -1,47 +1,56 @@
 {
  "stats": {
-  "generated_utc": "2026-11-29T06:41:12.800257+00:00",
-  "edition": "2026-11-28",
-  "items_considered": 737,
+  "generated_utc": "2026-11-29T08:39:17.886421+00:00",
+  "edition": "2026-11-29",
+  "items_considered": 689,
   "excluded_opinion_or_nonnews": {
-   "url": 85,
-   "non-news": 50,
-   "question-headline": 20,
-   "live-or-takeaways": 10,
+   "url": 82,
+   "non-news": 42,
+   "live-or-takeaways": 9,
+   "question-headline": 18,
    "category": 7,
    "stale-url-date": 3,
    "byline-analysis": 1,
    "title-label": 1,
    "curation": 1
   },
-  "excluded_total": 178,
-  "clusters": 520,
-  "published": 53,
-  "dropped_single_source": 452,
-  "dropped_anonymous_or_weak": 9,
+  "excluded_total": 164,
+  "clusters": 489,
+  "published": 50,
+  "dropped_single_source": 430,
+  "dropped_anonymous_or_weak": 5,
   "dropped_by_curation": 2,
   "dropped_no_agreement": 10,
   "x_posts_used": 3,
   "top": 8,
   "sections": {
-   "world": 24,
-   "scitech": 4,
+   "world": 27,
+   "scitech": 2,
    "health": 0,
-   "gaming": 1,
-   "sports": 9,
-   "more": 7
+   "gaming": 2,
+   "sports": 5,
+   "more": 6
   },
   "sections_including_front": {
-   "world": 29,
-   "scitech": 4,
+   "world": 32,
+   "scitech": 2,
    "health": 0,
-   "gaming": 1,
-   "sports": 9,
-   "more": 10
+   "gaming": 2,
+   "sports": 5,
+   "more": 9
   },
-  "cross_spectrum": 9,
-  "feeds_failed": [],
-  "feeds_ok": 94,
+  "cross_spectrum": 7,
+  "feeds_failed": [
+   {
+    "outlet": "ESPN",
+    "url": "https://www.espn.com/espn/rss/news",
+    "section": "sports",
+    "error": "HTTP 202",
+    "entries": 0,
+    "kept": 0
+   }
+  ],
+  "feeds_ok": 93,
   "feeds_total": 94
  },
  "published": [
@@ -210,105 +219,13 @@
    ]
   },
   {
-   "id": "3cec529870",
-   "headline": "Magnitude 5.0 earthquake near Los Angeles followed by aftershocks",
-   "summary": "The U.S. Geological Survey's preliminary reading put the quake at magnitude 5.0, centred about 6 km west-southwest of Manhattan Beach, Calif.",
-   "section": "world",
-   "independent_sources": 9,
-   "agreement": 0.65,
-   "cross_spectrum": true,
-   "sources": [
-    {
-     "outlet": "NBC News",
-     "org": "Comcast",
-     "lean": "lean-left",
-     "title": "Dozens of aftershocks follow magnitude-5 earthquake near Los Angeles",
-     "link": "https://www.nbcnews.com/news/us-news/5-magnitude-earthquake-hits-california-usgs-says-no-immediate-reports-rcna611686",
-     "when": "2026-11-28T18:20:25+00:00",
-     "kind": "rss"
-    },
-    {
-     "outlet": "Global News",
-     "org": "Corus",
-     "lean": "center",
-     "title": "Magnitude 5 earthquake hits California, USGS says",
-     "link": "https://globalnews.ca/news/12170169/magnitude-5-earthquake-california/",
-     "when": "2026-11-28T18:37:15+00:00",
-     "kind": "rss"
-    },
-    {
-     "outlet": "Washington Examiner",
-     "org": "Clarity Media",
-     "lean": "right",
-     "title": "Earthquake shakes Los Angeles and shatters windows at LAX",
-     "link": "https://www.washingtonexaminer.com/policy/energy-and-environment/4816954/earthquake-los-angeles-manhattan-beach/",
-     "when": "2026-11-28T19:54:04+00:00",
-     "kind": "rss"
-    },
-    {
-     "outlet": "The Straits Times",
-     "org": "AFP",
-     "lean": "center",
-     "title": "Earthquake, multiple aftershocks rattle Los Angeles",
-     "link": "https://www.straitstimes.com/world/united-states/earthquake-multiple-aftershocks-rattle-los-angeles",
-     "when": "2026-11-28T21:46:25+00:00",
-     "kind": "rss"
-    },
-    {
-     "outlet": "The Independent",
-     "org": "Independent",
-     "lean": "lean-left",
-     "title": "Los Angeles shaken by a 4.7-magnitude earthquake",
-     "link": "https://www.independent.co.uk/news/world/americas/earthquake-los-angeles-manhattan-beach-b3093275.html",
-     "when": "2026-11-28T23:08:18+00:00",
-     "kind": "rss"
-    },
-    {
-     "outlet": "The Guardian",
-     "org": "Guardian Media Group",
-     "lean": "left",
-     "title": "Magnitude 5 earthquake hits LA area and triggers more than 40 aftershocks",
-     "link": "https://www.theguardian.com/us-news/2026/nov/28/los-angeles-earthquake",
-     "when": "2026-11-29T00:12:00+00:00",
-     "kind": "rss"
-    },
-    {
-     "outlet": "CBS News",
-     "org": "Paramount",
-     "lean": "lean-left",
-     "title": "Los Angeles hit by 5.0 magnitude earthquake, multiple aftershocks",
-     "link": "https://www.cbsnews.com/news/4-7-earthquake-manhattan-beach/",
-     "when": "2026-11-29T04:24:48+00:00",
-     "kind": "rss"
-    },
-    {
-     "outlet": "ABC News",
-     "org": "Disney",
-     "lean": "lean-left",
-     "title": "2 earthquakes, aftershocks shake Los Angeles",
-     "link": "https://abcnews.com/US/magnitude-50-earthquake-reported-west-manhattan-beach-california/story?id=138501975",
-     "when": "2026-11-29T04:47:42+00:00",
-     "kind": "rss"
-    },
-    {
-     "outlet": "USGS Earthquakes on X (@USGS_Quakes)",
-     "org": "U.S. Geological Survey",
-     "lean": "na",
-     "title": "Notable quake, preliminary info: M 5.0 - 6 km WSW of Manhattan Beach, CA",
-     "link": "https://x.com/USGS_Quakes/status/2126736275256291381",
-     "when": "2026-11-28T17:53:35+00:00",
-     "kind": "x"
-    }
-   ]
-  },
-  {
    "id": "92b10a9be7",
    "headline": "Netanyahu offers rival Gadi Eisenkot the first term as prime minister in a rotating unity government",
    "summary": "Netanyahu and Eisenkot are scheduled to hold coalition talks on Sunday, Nov. 29.",
    "section": "world",
-   "independent_sources": 9,
-   "agreement": 0.57,
-   "cross_spectrum": false,
+   "independent_sources": 11,
+   "agreement": 0.6,
+   "cross_spectrum": true,
    "sources": [
     {
      "outlet": "France 24",
@@ -338,6 +255,15 @@
      "kind": "rss"
     },
     {
+     "outlet": "France 24",
+     "org": "AFP",
+     "lean": "center",
+     "title": "Israel leadership rivals Netanyahu and Eisenkot meet for coalition talks",
+     "link": "https://www.france24.com/en/middle-east/20261129-israel-leadership-rivals-netanyahu-and-eisenkot-meet-for-coalition-talks",
+     "when": "2026-11-29T07:41:15+00:00",
+     "kind": "rss"
+    },
+    {
      "outlet": "Euronews",
      "org": "Euronews",
      "lean": "center",
@@ -353,15 +279,6 @@
      "title": "Benjamin Netanyahu offers to step down",
      "link": "https://news.sky.com/story/netanyahu-offers-to-step-down-and-let-eisenkot-rule-first-13617758",
      "when": "2026-11-28T18:11:00+00:00",
-     "kind": "rss"
-    },
-    {
-     "outlet": "Al Jazeera",
-     "org": "Al Jazeera",
-     "lean": "lean-left",
-     "title": "Netanyahu offers to rotate Israeli premiership with Gadi Eisenkot",
-     "link": "https://www.aljazeera.com/news/2026/11/28/israels-eisenkot-offers-immediate-talks-with-netanyahu-to-test-seriousness?traffic_source=rss",
-     "when": "2026-11-28T18:48:52+00:00",
      "kind": "rss"
     },
     {
@@ -398,6 +315,33 @@
      "title": "Netanyahu, Under Pressure, Offers Rival Lead in Unity Government",
      "link": "https://www.nytimes.com/2026/11/28/world/middleeast/israel-netanyahu-eisenkot-unity-government.html",
      "when": "2026-11-28T23:27:14+00:00",
+     "kind": "rss"
+    },
+    {
+     "outlet": "The Independent",
+     "org": "Independent",
+     "lean": "lean-left",
+     "title": "Israel\u2019s Netanyahu offers rival rotating premiership to break election deadlock",
+     "link": "https://www.independent.co.uk/news/world/middle-east/israel-netanyahu-eisenkot-rotating-premiership-election-deal-b3093367.html",
+     "when": "2026-11-29T07:12:25+00:00",
+     "kind": "rss"
+    },
+    {
+     "outlet": "BBC News",
+     "org": "BBC",
+     "lean": "center",
+     "title": "Israeli leadership rivals to hold critical talks to break election deadlock",
+     "link": "https://www.bbc.co.uk/news/articles/cmd7122nrnygo?at_medium=RSS&at_campaign=rss",
+     "when": "2026-11-29T07:19:21+00:00",
+     "kind": "rss"
+    },
+    {
+     "outlet": "Fox News",
+     "org": "Murdoch family (Fox Corp / News Corp)",
+     "lean": "right",
+     "title": "Netanyahu offers to temporarily relinquish power in proposed unity government deal",
+     "link": "https://www.foxnews.com/world/netanyahu-offers-power-sharing-unity-government-eisenkot",
+     "when": "2026-11-29T07:19:21+00:00",
      "kind": "rss"
     }
    ]
@@ -495,12 +439,86 @@
    ]
   },
   {
+   "id": "69d9cc6d42",
+   "headline": "Mike Love, co-founder of the Beach Boys, dies at 85",
+   "summary": "",
+   "section": "more",
+   "independent_sources": 7,
+   "agreement": 0.78,
+   "cross_spectrum": true,
+   "sources": [
+    {
+     "outlet": "NBC News",
+     "org": "Comcast",
+     "lean": "lean-left",
+     "title": "Mike Love, Beach Boys co-founder, dies at 85",
+     "link": "https://www.nbcnews.com/news/us-news/mike-love-beach-boys-co-founder-dies-85-rcna611740",
+     "when": "2026-11-29T04:36:23+00:00",
+     "kind": "rss"
+    },
+    {
+     "outlet": "Fox News",
+     "org": "Murdoch family (Fox Corp / News Corp)",
+     "lean": "right",
+     "title": "Beach Boys co-founder and legendary singer Mike Love dead at 85",
+     "link": "https://www.foxnews.com/entertainment/beach-boys-co-founder-mike-love-dead-85",
+     "when": "2026-11-29T04:49:16+00:00",
+     "kind": "rss"
+    },
+    {
+     "outlet": "CBS News",
+     "org": "Paramount",
+     "lean": "lean-left",
+     "title": "Mike Love, co-founder of the Beach Boys, dies at 85",
+     "link": "https://www.cbsnews.com/news/mike-love-co-founder-beach-boys-dies-age-85/",
+     "when": "2026-11-29T05:23:29+00:00",
+     "kind": "rss"
+    },
+    {
+     "outlet": "ABC News",
+     "org": "Disney",
+     "lean": "lean-left",
+     "title": "Mike Love, founding member of The Beach Boys, dies at 85",
+     "link": "https://abcnews.com/GMA/Culture/mike-love-founding-member-beach-boys-dies-85/story?id=137717877",
+     "when": "2026-11-29T05:48:49+00:00",
+     "kind": "rss"
+    },
+    {
+     "outlet": "France 24",
+     "org": "Associated Press",
+     "lean": "center",
+     "title": "Beach Boys frontman and co-founder Mike Love dies at 85",
+     "link": "https://www.france24.com/en/americas/20261129-beach-boy-frontman-and-co-founder-mike-love-dies-at-85",
+     "when": "2026-11-29T06:55:54+00:00",
+     "kind": "rss"
+    },
+    {
+     "outlet": "Euronews",
+     "org": "Euronews",
+     "lean": "center",
+     "title": "Beach Boys co-founder and lead singer on 'Surfin USA' and other hits, Mike Love dies at 85",
+     "link": "https://www.euronews.com/2026/11/29/beach-boys-co-founder-and-lead-singer-on-surfin-usa-mike-love-dies-at-85",
+     "when": "2026-11-29T08:10:55+00:00",
+     "kind": "rss"
+    },
+    {
+     "outlet": "BBC News",
+     "org": "BBC",
+     "lean": "center",
+     "title": "The Beach Boys co-founder Mike Love dies aged 85",
+     "link": "https://www.bbc.co.uk/news/articles/cw0k6n23453jo?at_medium=RSS&at_campaign=rss",
+     "when": "2026-11-29T08:19:37+00:00",
+     "kind": "rss"
+    }
+   ]
+  },
+  {
    "id": "495ebf060c",
    "headline": "U.K. Department for Work and Pensions confirms cyberattack; some systems taken offline",
    "summary": "",
    "section": "world",
    "independent_sources": 7,
-   "agreement": 0.69,
+   "agreement": 0.68,
    "cross_spectrum": true,
    "sources": [
     {
@@ -569,12 +587,95 @@
    ]
   },
   {
+   "id": "3cec529870",
+   "headline": "Magnitude 5.0 earthquake near Los Angeles followed by aftershocks",
+   "summary": "The U.S. Geological Survey's preliminary reading put the quake at magnitude 5.0, centred about 6 km west-southwest of Manhattan Beach, Calif.",
+   "section": "world",
+   "independent_sources": 8,
+   "agreement": 0.65,
+   "cross_spectrum": false,
+   "sources": [
+    {
+     "outlet": "NBC News",
+     "org": "Comcast",
+     "lean": "lean-left",
+     "title": "Dozens of aftershocks follow magnitude-5 earthquake near Los Angeles",
+     "link": "https://www.nbcnews.com/news/us-news/5-magnitude-earthquake-hits-california-usgs-says-no-immediate-reports-rcna611686",
+     "when": "2026-11-28T18:20:25+00:00",
+     "kind": "rss"
+    },
+    {
+     "outlet": "Global News",
+     "org": "Corus",
+     "lean": "center",
+     "title": "Magnitude 5 earthquake hits California, USGS says",
+     "link": "https://globalnews.ca/news/12170169/magnitude-5-earthquake-california/",
+     "when": "2026-11-28T18:37:15+00:00",
+     "kind": "rss"
+    },
+    {
+     "outlet": "The Straits Times",
+     "org": "AFP",
+     "lean": "center",
+     "title": "Earthquake, multiple aftershocks rattle Los Angeles",
+     "link": "https://www.straitstimes.com/world/united-states/earthquake-multiple-aftershocks-rattle-los-angeles",
+     "when": "2026-11-28T21:46:25+00:00",
+     "kind": "rss"
+    },
+    {
+     "outlet": "The Independent",
+     "org": "Independent",
+     "lean": "lean-left",
+     "title": "Los Angeles shaken by a 4.7-magnitude earthquake",
+     "link": "https://www.independent.co.uk/news/world/americas/earthquake-los-angeles-manhattan-beach-b3093275.html",
+     "when": "2026-11-28T23:08:18+00:00",
+     "kind": "rss"
+    },
+    {
+     "outlet": "The Guardian",
+     "org": "Guardian Media Group",
+     "lean": "left",
+     "title": "Magnitude 5 earthquake hits LA area and triggers more than 40 aftershocks",
+     "link": "https://www.theguardian.com/us-news/2026/nov/28/los-angeles-earthquake",
+     "when": "2026-11-29T00:12:00+00:00",
+     "kind": "rss"
+    },
+    {
+     "outlet": "CBS News",
+     "org": "Paramount",
+     "lean": "lean-left",
+     "title": "Los Angeles hit by 5.0 magnitude earthquake, multiple aftershocks",
+     "link": "https://www.cbsnews.com/news/4-7-earthquake-manhattan-beach/",
+     "when": "2026-11-29T04:24:48+00:00",
+     "kind": "rss"
+    },
+    {
+     "outlet": "ABC News",
+     "org": "Disney",
+     "lean": "lean-left",
+     "title": "2 earthquakes, aftershocks shake Los Angeles",
+     "link": "https://abcnews.com/US/magnitude-50-earthquake-reported-west-manhattan-beach-california/story?id=138501975",
+     "when": "2026-11-29T04:47:42+00:00",
+     "kind": "rss"
+    },
+    {
+     "outlet": "USGS Earthquakes on X (@USGS_Quakes)",
+     "org": "U.S. Geological Survey",
+     "lean": "na",
+     "title": "Notable quake, preliminary info: M 5.0 - 6 km WSW of Manhattan Beach, CA",
+     "link": "https://x.com/USGS_Quakes/status/2126736275256291381",
+     "when": "2026-11-28T17:53:35+00:00",
+     "kind": "x"
+    }
+   ]
+  },
+  {
    "id": "ae9c1e82c3",
    "headline": "Macy's 100th Thanksgiving Day Parade held in New York after weather postponement",
    "summary": "",
    "section": "more",
    "independent_sources": 7,
-   "agreement": 0.79,
+   "agreement": 0.78,
    "cross_spectrum": false,
    "sources": [
     {
@@ -643,62 +744,6 @@
    ]
   },
   {
-   "id": "69d9cc6d42",
-   "headline": "Mike Love, co-founder of the Beach Boys, dies at 85",
-   "summary": "",
-   "section": "more",
-   "independent_sources": 5,
-   "agreement": 0.76,
-   "cross_spectrum": true,
-   "sources": [
-    {
-     "outlet": "NBC News",
-     "org": "Comcast",
-     "lean": "lean-left",
-     "title": "Mike Love, Beach Boys co-founder, dies at 85",
-     "link": "https://www.nbcnews.com/news/us-news/mike-love-beach-boys-co-founder-dies-85-rcna611740",
-     "when": "2026-11-29T04:36:23+00:00",
-     "kind": "rss"
-    },
-    {
-     "outlet": "Fox News",
-     "org": "Murdoch family (Fox Corp / News Corp)",
-     "lean": "right",
-     "title": "Beach Boys co-founder and legendary singer Mike Love dead at 85",
-     "link": "https://www.foxnews.com/entertainment/beach-boys-co-founder-mike-love-dead-85",
-     "when": "2026-11-29T04:49:16+00:00",
-     "kind": "rss"
-    },
-    {
-     "outlet": "CBS News",
-     "org": "Paramount",
-     "lean": "lean-left",
-     "title": "Mike Love, co-founder of the Beach Boys, dies at 85",
-     "link": "https://www.cbsnews.com/news/mike-love-co-founder-beach-boys-dies-age-85/",
-     "when": "2026-11-29T05:23:29+00:00",
-     "kind": "rss"
-    },
-    {
-     "outlet": "ABC News",
-     "org": "Disney",
-     "lean": "lean-left",
-     "title": "Mike Love, founding member of The Beach Boys, dies at 85",
-     "link": "https://abcnews.com/GMA/Culture/mike-love-founding-member-beach-boys-dies-85/story?id=137717877",
-     "when": "2026-11-29T05:48:49+00:00",
-     "kind": "rss"
-    },
-    {
-     "outlet": "BBC News",
-     "org": "BBC",
-     "lean": "center",
-     "title": "The Beach Boys co-founder Mike Love dies aged 85",
-     "link": "https://www.bbc.co.uk/news/articles/cw0k6n23453jo?at_medium=RSS&at_campaign=rss",
-     "when": "2026-11-29T05:58:50+00:00",
-     "kind": "rss"
-    }
-   ]
-  },
-  {
    "id": "38c1faa854",
    "headline": "Regulators close United Fidelity Bank in the largest U.S. bank failure since 2024",
    "summary": "The FDIC was appointed receiver, and First-Citizens Bank & Trust will take over substantially all deposits, the FDIC said.",
@@ -755,23 +800,14 @@
    ]
   },
   {
-   "id": "a0524062e6",
+   "id": "105fb4fbe2",
    "headline": "Spain holds general election, with far-right Vox seeking a role in government",
    "summary": "",
    "section": "world",
    "independent_sources": 6,
-   "agreement": 0.49,
+   "agreement": 0.48,
    "cross_spectrum": false,
    "sources": [
-    {
-     "outlet": "The Guardian",
-     "org": "Guardian Media Group",
-     "lean": "left",
-     "title": "Spain to vote in election that could put far right in power for first time since Franco",
-     "link": "https://www.theguardian.com/world/2026/nov/28/spain-vote-election-could-far-right-power-first-time-franco",
-     "when": "2026-11-28T11:00:39+00:00",
-     "kind": "rss"
-    },
     {
      "outlet": "CBS News",
      "org": "Paramount",
@@ -779,15 +815,6 @@
      "title": "Spain's election could bring the far-right to power for 1st time in decades",
      "link": "https://www.cbsnews.com/news/spain-elections-pedro-sanchez-peoples-party-vox/",
      "when": "2026-11-28T12:00:20+00:00",
-     "kind": "rss"
-    },
-    {
-     "outlet": "RT\u00c9 News",
-     "org": "RTE",
-     "lean": "center",
-     "title": "Spain awaits key vote on Sanchez as right eyes power",
-     "link": "https://www.rte.ie/news/world/2026/1128/1601003-spain-election/",
-     "when": "2026-11-28T13:10:50+00:00",
      "kind": "rss"
     },
     {
@@ -800,30 +827,12 @@
      "kind": "rss"
     },
     {
-     "outlet": "France 24",
-     "org": "Reuters",
-     "lean": "center",
-     "title": "Spain votes in election that could see far-right Vox enter government",
-     "link": "https://www.france24.com/en/europe/20261129-spain-votes-in-election-that-could-see-far-right-vox-act-as-kingmakers",
-     "when": "2026-11-29T06:14:36+00:00",
-     "kind": "rss"
-    },
-    {
      "outlet": "Al Jazeera",
      "org": "Associated Press",
      "lean": "lean-left",
      "title": "Spain votes as far right eyes first government role in half a century",
      "link": "https://www.aljazeera.com/news/2026/11/29/spain-votes-as-far-right-eyes-first-government-role-in-half-a-century?traffic_source=rss",
      "when": "2026-11-29T04:50:30+00:00",
-     "kind": "rss"
-    },
-    {
-     "outlet": "ABC News",
-     "org": "Associated Press",
-     "lean": "lean-left",
-     "title": "Spaniards vote in an election dominated by housing issues and potential far-right gains",
-     "link": "https://abcnews.com/International/wireStory/spaniards-vote-election-dominated-housing-issues-potential-gains-138509484",
-     "when": "2026-11-29T06:13:29+00:00",
      "kind": "rss"
     },
     {
@@ -834,70 +843,23 @@
      "link": "https://www.nytimes.com/2026/11/29/world/europe/spain-election-what-to-know.html",
      "when": "2026-11-29T05:01:05+00:00",
      "kind": "rss"
-    }
-   ]
-  },
-  {
-   "id": "5abb7c7837",
-   "headline": "OpenAI files countersuit accusing Apple of trade secret theft",
-   "summary": "",
-   "section": "scitech",
-   "independent_sources": 6,
-   "agreement": 0.74,
-   "cross_spectrum": false,
-   "sources": [
+    },
     {
-     "outlet": "The Globe and Mail",
-     "org": "Globe and Mail",
+     "outlet": "France 24",
+     "org": "France Medias Monde",
      "lean": "center",
-     "title": "OpenAI countersues Apple for stealing trade secrets",
-     "link": "https://www.theglobeandmail.com/business/article-openai-countersues-apple-for-stealing-trade-secrets/",
-     "when": "2026-11-27T20:31:10+00:00",
+     "title": "\ud83d\udd34 Polls open in election that could see Spain's far right enter government",
+     "link": "https://www.france24.com/en/europe/20261129-spain-votes-in-election-that-could-see-far-right-vox-act-as-kingmakers",
+     "when": "2026-11-29T08:16:20+00:00",
      "kind": "rss"
     },
     {
-     "outlet": "CBS News",
-     "org": "Paramount",
-     "lean": "lean-left",
-     "title": "OpenAI countersues Apple over allegations of stealing trade secrets",
-     "link": "https://www.cbsnews.com/news/openai-countersues-apple-trade-secrets-lawsuit/",
-     "when": "2026-11-27T22:14:43+00:00",
-     "kind": "rss"
-    },
-    {
-     "outlet": "BBC News",
-     "org": "BBC",
-     "lean": "center",
-     "title": "OpenAI counter-sues Apple over alleged theft of trade secrets",
-     "link": "https://www.bbc.co.uk/news/articles/cm15ekqvlezeo?at_medium=RSS&at_campaign=rss",
-     "when": "2026-11-28T11:35:34+00:00",
-     "kind": "rss"
-    },
-    {
-     "outlet": "Euronews",
-     "org": "Euronews",
-     "lean": "center",
-     "title": "OpenAI and Apple accuse each other of committing trade secret theft, OpenAI countersues",
-     "link": "https://www.euronews.com/2026/11/28/openai-and-apple-accuse-each-other-of-committing-trade-secret-theft-openai-countersues",
-     "when": "2026-11-28T13:05:25+00:00",
-     "kind": "rss"
-    },
-    {
-     "outlet": "The Independent",
-     "org": "Independent",
-     "lean": "lean-left",
-     "title": "OpenAI accuses Apple of stealing trade secrets as it counter-sues tech giant",
-     "link": "https://www.independent.co.uk/tech/openai-apple-countersuit-trade-secrets-b3093186.html",
-     "when": "2026-11-28T14:52:50+00:00",
-     "kind": "rss"
-    },
-    {
-     "outlet": "TechCrunch",
-     "org": "Yahoo",
-     "lean": "center",
-     "title": "OpenAI\u2019s new countersuit accuses Apple of \u2018unlawfully pressuring vendors\u2019",
-     "link": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/",
-     "when": "2026-11-28T17:46:47+00:00",
+     "outlet": "The Guardian",
+     "org": "Guardian Media Group",
+     "lean": "left",
+     "title": "Spain to vote in election that could put far right in power for first time since Franco",
+     "link": "https://www.theguardian.com/world/2026/nov/28/spain-vote-election-could-far-right-power-first-time-franco",
+     "when": "2026-11-29T08:33:20+00:00",
      "kind": "rss"
     }
    ]
@@ -973,27 +935,9 @@
    "summary": "",
    "section": "world",
    "independent_sources": 5,
-   "agreement": 0.67,
+   "agreement": 0.68,
    "cross_spectrum": false,
    "sources": [
-    {
-     "outlet": "ABC News",
-     "org": "Associated Press",
-     "lean": "lean-left",
-     "title": "UN rapporteur Albanese in limbo at airport after being denied entry to Costa Rica",
-     "link": "https://abcnews.com/International/wireStory/rapporteur-albanese-limbo-airport-after-denied-entry-costa-138484778",
-     "when": "2026-11-27T19:14:29+00:00",
-     "kind": "rss"
-    },
-    {
-     "outlet": "ABC News",
-     "org": "Associated Press",
-     "lean": "lean-left",
-     "title": "UN expert Albanese leaves Costa Rica after being denied entry, stuck at airport for 2 days",
-     "link": "https://abcnews.com/International/wireStory/expert-albanese-leaves-costa-rica-after-denied-entry-138502310",
-     "when": "2026-11-28T19:36:20+00:00",
-     "kind": "rss"
-    },
     {
      "outlet": "The Straits Times",
      "org": "Reuters",
@@ -1013,6 +957,15 @@
      "kind": "rss"
     },
     {
+     "outlet": "ABC News",
+     "org": "Associated Press",
+     "lean": "lean-left",
+     "title": "UN expert Albanese leaves Costa Rica after being denied entry, stuck at airport for 2 days",
+     "link": "https://abcnews.com/International/wireStory/expert-albanese-leaves-costa-rica-after-denied-entry-138502310",
+     "when": "2026-11-28T19:36:20+00:00",
+     "kind": "rss"
+    },
+    {
      "outlet": "BBC News",
      "org": "BBC",
      "lean": "center",
@@ -1028,6 +981,62 @@
      "title": "UN rapporteur arrives in Mexico as Costa Rica bars entry",
      "link": "https://www.rte.ie/news/world/2026/1129/1601025-un-rapporteur-costa-rica/",
      "when": "2026-11-29T01:01:09+00:00",
+     "kind": "rss"
+    }
+   ]
+  },
+  {
+   "id": "5abb7c7837",
+   "headline": "OpenAI files countersuit accusing Apple of trade secret theft",
+   "summary": "",
+   "section": "scitech",
+   "independent_sources": 5,
+   "agreement": 0.7,
+   "cross_spectrum": false,
+   "sources": [
+    {
+     "outlet": "CBS News",
+     "org": "Paramount",
+     "lean": "lean-left",
+     "title": "OpenAI countersues Apple over allegations of stealing trade secrets",
+     "link": "https://www.cbsnews.com/news/openai-countersues-apple-trade-secrets-lawsuit/",
+     "when": "2026-11-27T22:14:43+00:00",
+     "kind": "rss"
+    },
+    {
+     "outlet": "BBC News",
+     "org": "BBC",
+     "lean": "center",
+     "title": "OpenAI counter-sues Apple over alleged theft of trade secrets",
+     "link": "https://www.bbc.co.uk/news/articles/cm15ekqvlezeo?at_medium=RSS&at_campaign=rss",
+     "when": "2026-11-28T11:35:34+00:00",
+     "kind": "rss"
+    },
+    {
+     "outlet": "Euronews",
+     "org": "Euronews",
+     "lean": "center",
+     "title": "OpenAI and Apple accuse each other of committing trade secret theft, OpenAI countersues",
+     "link": "https://www.euronews.com/2026/11/28/openai-and-apple-accuse-each-other-of-committing-trade-secret-theft-openai-countersues",
+     "when": "2026-11-28T13:05:25+00:00",
+     "kind": "rss"
+    },
+    {
+     "outlet": "The Independent",
+     "org": "Independent",
+     "lean": "lean-left",
+     "title": "OpenAI accuses Apple of stealing trade secrets as it counter-sues tech giant",
+     "link": "https://www.the-independent.com/tech/openai-apple-countersuit-trade-secrets-b3093186.html",
+     "when": "2026-11-28T14:52:50+00:00",
+     "kind": "rss"
+    },
+    {
+     "outlet": "TechCrunch",
+     "org": "Yahoo",
+     "lean": "center",
+     "title": "OpenAI\u2019s new countersuit accuses Apple of \u2018unlawfully pressuring vendors\u2019",
+     "link": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/",
+     "when": "2026-11-28T17:46:47+00:00",
      "kind": "rss"
     }
    ]
@@ -1116,39 +1125,48 @@
    ]
   },
   {
-   "id": "44156a5df0",
-   "headline": "Two American Airlines jets clip wings at Reagan National Airport",
+   "id": "a0524062e6",
+   "headline": "Spaniards vote in national election dominated by housing",
    "summary": "",
    "section": "world",
-   "independent_sources": 3,
-   "agreement": 0.78,
-   "cross_spectrum": true,
+   "independent_sources": 4,
+   "agreement": 0.76,
+   "cross_spectrum": false,
    "sources": [
     {
-     "outlet": "The Daily Wire",
-     "org": "Daily Wire",
-     "lean": "right",
-     "title": "American Airlines Jet Clips Another At Reagan National, Breaking Off Piece Of Wing",
-     "link": "https://www.dailywire.com/news/american-airlines-jet-clips-another-at-reagan-national-breaking-off-piece-of-wing",
-     "when": "2026-11-27T19:34:31+00:00",
-     "kind": "rss"
-    },
-    {
-     "outlet": "CBS News",
-     "org": "Paramount",
+     "outlet": "ABC News",
+     "org": "Associated Press",
      "lean": "lean-left",
-     "title": "2 American Airlines jets clip wings on tarmac of Reagan Airport",
-     "link": "https://www.cbsnews.com/news/american-airlines-jets-clip-wings-reagan-airport/",
-     "when": "2026-11-28T01:05:00+00:00",
+     "title": "Spaniards vote in an election dominated by housing issues and potential far-right gains",
+     "link": "https://abcnews.com/International/wireStory/spaniards-vote-election-dominated-housing-issues-potential-gains-138509484",
+     "when": "2026-11-29T06:13:29+00:00",
      "kind": "rss"
     },
     {
-     "outlet": "The Straits Times",
-     "org": "New York Times",
+     "outlet": "RT\u00c9 News",
+     "org": "RTE",
      "lean": "center",
-     "title": "2 American Airlines jets clip wings at Washington\u2019s Reagan airport",
-     "link": "https://www.straitstimes.com/world/united-states/2-american-airlines-jets-clip-wings-at-washingtons-reagan-airport",
-     "when": "2026-11-28T05:55:00+00:00",
+     "title": "Spaniards vote in national election dominated by housing",
+     "link": "https://www.rte.ie/news/2026/1129/1601031-spain-votes-election/",
+     "when": "2026-11-29T08:01:43+00:00",
+     "kind": "rss"
+    },
+    {
+     "outlet": "Al Jazeera",
+     "org": "Al Jazeera",
+     "lean": "lean-left",
+     "title": "Spain votes in snap election dominated by housing and immigration issues",
+     "link": "https://www.aljazeera.com/news/2026/11/29/spain-votes-in-snap-election-dominated-by-housing-and-immigration-issues?traffic_source=rss",
+     "when": "2026-11-29T08:01:46+00:00",
+     "kind": "rss"
+    },
+    {
+     "outlet": "BBC News",
+     "org": "BBC",
+     "lean": "center",
+     "title": "Spaniards vote in general election with PM Sanchez in tight race",
+     "link": "https://www.bbc.co.uk/news/articles/cxvg29m9393do?at_medium=RSS&at_campaign=rss",
+     "when": "2026-11-29T08:04:28+00:00",
      "kind": "rss"
     }
    ]
@@ -1201,39 +1219,48 @@
    ]
   },
   {
-   "id": "d70e92bac6",
-   "headline": "Auburn beats Alabama in the Iron Bowl",
+   "id": "f5fdeee653",
+   "headline": "UCLA loses to USC but reaches the Big Ten title game",
    "summary": "",
    "section": "sports",
    "independent_sources": 2,
-   "agreement": 0.59,
+   "agreement": 0.36,
    "cross_spectrum": true,
    "sources": [
     {
      "outlet": "New York Post",
-     "org": "Associated Press",
+     "org": "Murdoch family (Fox Corp / News Corp)",
      "lean": "lean-right",
-     "title": "Auburn likely gives fatal blow to Alabama\u2019s CFP hopes with upset in Iron Bowl classic",
-     "link": "https://nypost.com/2026/11/28/sports/auburn-likely-gives-fatal-blow-to-alabamas-cfp-hopes-with-upset-in-iron-bowl-classic/",
-     "when": "2026-11-29T04:56:13+00:00",
+     "title": "UCLA backs into Big Ten title game with a massive assist",
+     "link": "https://nypost.com/2026/11/28/sports/ucla-backs-into-big-ten-title-game-with-huge-assist/",
+     "when": "2026-11-29T04:37:31+00:00",
      "kind": "rss"
     },
     {
-     "outlet": "ABC News",
-     "org": "Associated Press",
+     "outlet": "CBS Sports",
+     "org": "Paramount",
      "lean": "lean-left",
-     "title": "Auburn beats No. 6 Alabama 30-23 and potentially knocks the Crimson Tide out of the CFP",
-     "link": "https://abcnews.com/Sports/wireStory/auburn-beats-6-alabama-30-23-potentially-knocks-138508951",
-     "when": "2026-11-29T06:13:35+00:00",
+     "title": "Big Ten Championship Game scenarios: Indiana vs. UCLA set after Washington stuns Oregon",
+     "link": "https://www.cbssports.com/college-football/news/big-ten-championship-game-2026-scenarios-tiebreakers-rivalry-week/",
+     "when": "2026-11-29T04:48:49+00:00",
      "kind": "rss"
     },
     {
-     "outlet": "ESPN",
-     "org": "Disney",
+     "outlet": "CBS Sports",
+     "org": "Paramount",
      "lean": "lean-left",
-     "title": "Alabama's CFP hopes in peril after shocking Iron Bowl loss to Auburn",
-     "link": "https://www.espn.com/college-football/story/_/id/50629482/alabama-cfp-hopes-peril-shocking-loss-auburn",
-     "when": "2026-11-29T05:19:24+00:00",
+     "title": "Tracking FBS conference championship scenarios: Big Ten matchup set after Washington upsets Oregon",
+     "link": "https://www.cbssports.com/college-football/news/conference-championship-scenarios-2026-big-ten-sec-acc-big-12/",
+     "when": "2026-11-29T04:50:02+00:00",
+     "kind": "rss"
+    },
+    {
+     "outlet": "CBS Sports",
+     "org": "Paramount",
+     "lean": "lean-left",
+     "title": "2026 Big Ten Championship Game: Indiana to face UCLA with College Football Playoff bid at stake",
+     "link": "https://www.cbssports.com/college-football/news/2026-big-ten-championship-game-indiana-ucla/",
+     "when": "2026-11-29T05:32:41+00:00",
      "kind": "rss"
     }
    ]
@@ -1268,30 +1295,77 @@
    ]
   },
   {
-   "id": "c83a5223cb",
-   "headline": "ACLU asks court to block Trump administration effort to identify ICE critics on social media",
+   "id": "15b2b8366b",
+   "headline": "Somali American Uber driver dies after attack in Minneapolis",
    "summary": "",
-   "section": "more",
-   "independent_sources": 2,
-   "agreement": 0.39,
-   "cross_spectrum": true,
+   "section": "world",
+   "independent_sources": 3,
+   "agreement": 0.81,
+   "cross_spectrum": false,
    "sources": [
     {
-     "outlet": "PBS News",
-     "org": "Associated Press",
+     "outlet": "CBS News",
+     "org": "Paramount",
      "lean": "lean-left",
-     "title": "ACLU seeks court order blocking Trump administration's efforts to unmask ICE critics on social media",
-     "link": "https://www.pbs.org/newshour/nation/aclu-seeks-court-order-blocking-trump-administrations-efforts-to-unmask-ice-critics-on-social-media",
-     "when": "2026-11-28T15:38:03+00:00",
+     "title": "Somali American Uber driver dies after brutal attack in Minneapolis",
+     "link": "https://www.cbsnews.com/news/uber-driver-attacked-dies-mohamed-yusuf/",
+     "when": "2026-11-28T21:33:00+00:00",
      "kind": "rss"
     },
     {
-     "outlet": "Fox News",
-     "org": "Murdoch family (Fox Corp / News Corp)",
-     "lean": "right",
-     "title": "Trump administration sued over bid to unmask ICE critics, including one who wrote, 'I want to kill ICE'",
-     "link": "https://www.foxnews.com/politics/trump-admin-sued-bid-unmask-ice-critics-including-one-who-wrote-i-want-kill-ice",
-     "when": "2026-11-28T21:28:33+00:00",
+     "outlet": "The Guardian",
+     "org": "Guardian Media Group",
+     "lean": "left",
+     "title": "Somali American Uber driver attacked in alleged hate crime has died, says Cair",
+     "link": "https://www.theguardian.com/us-news/2026/nov/28/minnesota-somali-uber-driver-death-cair",
+     "when": "2026-11-28T21:47:15+00:00",
+     "kind": "rss"
+    },
+    {
+     "outlet": "Al Jazeera",
+     "org": "Al Jazeera",
+     "lean": "lean-left",
+     "title": "Somali American Uber driver attacked in Minneapolis dies from injuries",
+     "link": "https://www.aljazeera.com/news/2026/11/29/somali-american-uber-driver-attacked-in-minneapolis-dies-from-injuries?traffic_source=rss",
+     "when": "2026-11-29T07:13:32+00:00",
+     "kind": "rss"
+    }
+   ]
+  },
+  {
+   "id": "45548bbe38",
+   "headline": "Myanmar military airstrikes on a wedding venue kill dozens",
+   "summary": "",
+   "section": "world",
+   "independent_sources": 3,
+   "agreement": 0.41,
+   "cross_spectrum": false,
+   "sources": [
+    {
+     "outlet": "BBC News",
+     "org": "BBC",
+     "lean": "center",
+     "title": "Dozens killed in Myanmar military strikes on wedding venue and school",
+     "link": "https://www.bbc.co.uk/news/articles/cm752q30q5leo?at_medium=RSS&at_campaign=rss",
+     "when": "2026-11-28T16:53:20+00:00",
+     "kind": "rss"
+    },
+    {
+     "outlet": "The Guardian",
+     "org": "AFP",
+     "lean": "left",
+     "title": "Myanmar military airstrikes on wedding and market kill at least 30",
+     "link": "https://www.theguardian.com/world/2026/nov/28/myanmar-military-airstrikes-on-wedding-and-market-kill-dozens",
+     "when": "2026-11-28T21:40:35+00:00",
+     "kind": "rss"
+    },
+    {
+     "outlet": "ABC News",
+     "org": "Associated Press",
+     "lean": "lean-left",
+     "title": "Myanmar opposition groups report more than 70 killed in military airstrikes",
+     "link": "https://abcnews.com/International/wireStory/myanmar-opposition-groups-report-70-killed-military-airstrikes-138510354",
+     "when": "2026-11-29T07:02:47+00:00",
      "kind": "rss"
     }
    ]
@@ -1302,7 +1376,7 @@
    "summary": "",
    "section": "world",
    "independent_sources": 3,
-   "agreement": 0.74,
+   "agreement": 0.73,
    "cross_spectrum": false,
    "sources": [
     {
@@ -1385,7 +1459,7 @@
    "summary": "",
    "section": "world",
    "independent_sources": 3,
-   "agreement": 0.64,
+   "agreement": 0.57,
    "cross_spectrum": false,
    "sources": [
     {
@@ -1423,7 +1497,7 @@
    "summary": "",
    "section": "world",
    "independent_sources": 3,
-   "agreement": 0.62,
+   "agreement": 0.61,
    "cross_spectrum": false,
    "sources": [
     {
@@ -1461,7 +1535,7 @@
    "summary": "",
    "section": "more",
    "independent_sources": 3,
-   "agreement": 0.5,
+   "agreement": 0.49,
    "cross_spectrum": false,
    "sources": [
     {
@@ -1499,7 +1573,7 @@
    "summary": "",
    "section": "world",
    "independent_sources": 3,
-   "agreement": 0.53,
+   "agreement": 0.52,
    "cross_spectrum": false,
    "sources": [
     {
@@ -1644,23 +1718,262 @@
    ]
   },
   {
-   "id": "1ad1f2a840",
-   "headline": "Floods hit Peru and Ecuador as El Ni\u00f1o brings heavy rain",
+   "id": "c06fc52607",
+   "headline": "Rallies in Austria, France and Italy call for an end to violence against women",
    "summary": "",
    "section": "world",
    "independent_sources": 3,
+   "agreement": 0.42,
+   "cross_spectrum": false,
+   "sources": [
+    {
+     "outlet": "France 24",
+     "org": "Reuters",
+     "lean": "center",
+     "title": "France holds nationwide protests against violence towards women",
+     "link": "https://www.france24.com/en/france/20261128-france-holds-nationwide-protests-against-violence-towards-women",
+     "when": "2026-11-28T10:59:52+00:00",
+     "kind": "rss"
+    },
+    {
+     "outlet": "France 24",
+     "org": "France Medias Monde",
+     "lean": "center",
+     "title": "France holds nationwide protests against violence towards women",
+     "link": "https://www.france24.com/en/france-holds-nationwide-protests-against-violence-towards-women",
+     "when": "2026-11-28T11:25:52+00:00",
+     "kind": "rss"
+    },
+    {
+     "outlet": "France 24",
+     "org": "France Medias Monde",
+     "lean": "center",
+     "title": "France holds nationwide protests against violence towards women",
+     "link": "https://www.france24.com/en/bill-at-the-heart-of-gender-based-violence-protests",
+     "when": "2026-11-28T14:00:25+00:00",
+     "kind": "rss"
+    },
+    {
+     "outlet": "Euronews",
+     "org": "Euronews",
+     "lean": "center",
+     "title": "Demonstrators in Austria, France and Italy rally to end violence against women",
+     "link": "https://www.euronews.com/2026/11/28/demonstrators-in-austria-france-and-italy-rally-to-end-violence-against-women",
+     "when": "2026-11-28T19:59:13+00:00",
+     "kind": "rss"
+    },
+    {
+     "outlet": "Al Jazeera",
+     "org": "Al Jazeera",
+     "lean": "lean-left",
+     "title": "Men in Vienna rally against violence towards women",
+     "link": "https://www.aljazeera.com/news/2026/11/29/men-in-vienna-rally-against-violence-towards-women?traffic_source=rss",
+     "when": "2026-11-29T01:08:17+00:00",
+     "kind": "rss"
+    }
+   ]
+  },
+  {
+   "id": "362c8d7024",
+   "headline": "Taiwan's opposition keeps control of Taipei in local elections watched by China",
+   "summary": "",
+   "section": "world",
+   "independent_sources": 3,
+   "agreement": 0.53,
+   "cross_spectrum": false,
+   "sources": [
+    {
+     "outlet": "France 24",
+     "org": "France Medias Monde",
+     "lean": "center",
+     "title": "Taiwan holds elections to choose mayors and other local leaders",
+     "link": "https://www.france24.com/en/taiwan-holds-elections-to-choose-mayors-and-other-local-leaders",
+     "when": "2026-11-28T11:06:49+00:00",
+     "kind": "rss"
+    },
+    {
+     "outlet": "The Globe and Mail",
+     "org": "Globe and Mail",
+     "lean": "center",
+     "title": "Taiwan\u2019s ruling party makes gains in local elections watched by China",
+     "link": "https://www.theglobeandmail.com/world/article-taiwan-election-dpp-kmt-chiang-wan-an-puma-shen/",
+     "when": "2026-11-28T14:54:13+00:00",
+     "kind": "rss"
+    },
+    {
+     "outlet": "ABC News",
+     "org": "Associated Press",
+     "lean": "lean-left",
+     "title": "Taiwan's opposition keeps control of Taipei in local elections watched by China",
+     "link": "https://abcnews.com/International/wireStory/taiwan-holds-elections-choose-mayors-local-leaders-138489345",
+     "when": "2026-11-28T17:47:50+00:00",
+     "kind": "rss"
+    },
+    {
+     "outlet": "PBS News",
+     "org": "Associated Press",
+     "lean": "lean-left",
+     "title": "Taiwan's opposition keeps control of Taipei in local elections closely watched by China",
+     "link": "https://www.pbs.org/newshour/world/taiwans-opposition-keeps-control-of-taipei-in-local-elections-closely-watched-by-china",
+     "when": "2026-11-28T18:47:18+00:00",
+     "kind": "rss"
+    }
+   ]
+  },
+  {
+   "id": "f13ccd04cf",
+   "headline": "New York Mayor Zohran Mamdani undergoes surgery after soccer injury",
+   "summary": "",
+   "section": "world",
+   "independent_sources": 2,
+   "agreement": 0.49,
+   "cross_spectrum": false,
+   "sources": [
+    {
+     "outlet": "NBC News",
+     "org": "Comcast",
+     "lean": "lean-left",
+     "title": "Zohran Mamdani has successful surgery for torn Achilles and will make full recovery, staff says",
+     "link": "https://www.nbcnews.com/news/us-news/zohran-mamdani-surgery-torn-achilles-successful-ll-make-full-recovery-rcna611501",
+     "when": "2026-11-27T22:18:51+00:00",
+     "kind": "rss"
+    },
+    {
+     "outlet": "The Independent",
+     "org": "Independent",
+     "lean": "lean-left",
+     "title": "New York Mayor Zohran Mamdani undergoes surgery after soccer injury",
+     "link": "https://www.independent.co.uk/news/world/americas/zohran-mamdani-surgery-achilles-mayor-b3093375.html",
+     "when": "2026-11-29T08:17:58+00:00",
+     "kind": "rss"
+    }
+   ]
+  },
+  {
+   "id": "277e78e198",
+   "headline": "The Eminence in Shadow: Phantom Echoes launches May 13, 2027",
+   "summary": "",
+   "section": "gaming",
+   "independent_sources": 2,
+   "agreement": 0.7,
+   "cross_spectrum": false,
+   "sources": [
+    {
+     "outlet": "Gematsu",
+     "org": "Gematsu",
+     "lean": "na",
+     "title": "The Eminence in Shadow: Phantom Echoes launches May 13, 2027",
+     "link": "https://www.gematsu.com/2026/11/the-eminence-in-shadow-phantom-echoes-launches-may-13-2027",
+     "when": "2026-11-28T09:15:56+00:00",
+     "kind": "rss"
+    },
+    {
+     "outlet": "Nintendo Life",
+     "org": "Hookshot Media",
+     "lean": "na",
+     "title": "The Eminence In Shadow: Phantom Echoes Brings Anime Roguelite Action To Switch 2 In 2027",
+     "link": "https://www.nintendolife.com/news/2026/11/the-eminence-in-shadow-phantom-echoes-brings-anime-roguelite-action-to-switch-2-in-2027",
+     "when": "2026-11-29T07:30:00+00:00",
+     "kind": "rss"
+    }
+   ]
+  },
+  {
+   "id": "19d5c27e97",
+   "headline": "Former Philippine president Rodrigo Duterte goes on trial at the ICC over drug war killings",
+   "summary": "",
+   "section": "world",
+   "independent_sources": 2,
    "agreement": 0.58,
    "cross_spectrum": false,
    "sources": [
     {
-     "outlet": "The Straits Times",
-     "org": "AFP",
-     "lean": "center",
-     "title": "El Nino-linked deluges flood cities in Peru, Ecuador",
-     "link": "https://www.straitstimes.com/world/el-nino-linked-deluges-flood-cities-in-peru-ecuador",
-     "when": "2026-11-28T03:20:00+00:00",
+     "outlet": "The Guardian",
+     "org": "Guardian Media Group",
+     "lean": "left",
+     "title": "Rodrigo Duterte\u2019s ICC trial to begin with former Philippine president facing crimes against humanity charges",
+     "link": "https://www.theguardian.com/world/2026/nov/29/ex-president-philippines-rodrigo-duterte-icc-trial-crimes-against-humanity-war-on-drugs",
+     "when": "2026-11-29T04:00:04+00:00",
      "kind": "rss"
     },
+    {
+     "outlet": "ABC News",
+     "org": "Associated Press",
+     "lean": "lean-left",
+     "title": "Ex-Philippine President Duterte faces ICC trial over drug war killings as families seek justice",
+     "link": "https://abcnews.com/International/wireStory/philippine-president-duterte-faces-icc-trial-drug-war-138508673",
+     "when": "2026-11-29T06:13:42+00:00",
+     "kind": "rss"
+    }
+   ]
+  },
+  {
+   "id": "a90ee2cd99",
+   "headline": "Washington Wizards fire head coach Brian Keefe",
+   "summary": "",
+   "section": "sports",
+   "independent_sources": 2,
+   "agreement": 0.53,
+   "cross_spectrum": false,
+   "sources": [
+    {
+     "outlet": "ABC News",
+     "org": "Associated Press",
+     "lean": "lean-left",
+     "title": "Wizards fire coach Brian Keefe after 7-13 start, name Adam Caporn interim coach",
+     "link": "https://abcnews.com/Sports/wireStory/wizards-fire-coach-brian-keefe-after-7-13-138508491",
+     "when": "2026-11-29T03:58:37+00:00",
+     "kind": "rss"
+    },
+    {
+     "outlet": "CBS Sports",
+     "org": "Paramount",
+     "lean": "lean-left",
+     "title": "Wizards fire Brian Keefe: Washington moves on from coach amid stretch of 10 losses in 13 games",
+     "link": "https://www.cbssports.com/nba/news/wizards-fire-coach-brian-keefe-trae-young-anthony-davis-aj-dybantsa/",
+     "when": "2026-11-29T04:21:06+00:00",
+     "kind": "rss"
+    }
+   ]
+  },
+  {
+   "id": "9072a95d82",
+   "headline": "Iran calls on Iraq to reject U.S. involvement in cross-border trade",
+   "summary": "",
+   "section": "world",
+   "independent_sources": 2,
+   "agreement": 0.43,
+   "cross_spectrum": false,
+   "sources": [
+    {
+     "outlet": "The Straits Times",
+     "org": "Reuters",
+     "lean": "center",
+     "title": "Iran urges Iraq to reject US interference in cross-border trade",
+     "link": "https://www.straitstimes.com/world/middle-east/iran-urges-iraq-to-reject-us-interference-in-cross-border-trade",
+     "when": "2026-11-28T19:37:04+00:00",
+     "kind": "rss"
+    },
+    {
+     "outlet": "Al Jazeera",
+     "org": "Al Jazeera",
+     "lean": "lean-left",
+     "title": "Iran warns Iraq against becoming Trump\u2019s \u2018instrument\u2019 amid border crackdown",
+     "link": "https://www.aljazeera.com/news/2026/11/28/iran-warns-iraq-against-becoming-trumps-instrument-amid-border-crackdown?traffic_source=rss",
+     "when": "2026-11-28T23:57:47+00:00",
+     "kind": "rss"
+    }
+   ]
+  },
+  {
+   "id": "1ad1f2a840",
+   "headline": "Floods hit Peru and Ecuador as El Ni\u00f1o brings heavy rain",
+   "summary": "",
+   "section": "world",
+   "independent_sources": 2,
+   "agreement": 0.49,
+   "cross_spectrum": false,
+   "sources": [
     {
      "outlet": "ABC News",
      "org": "Associated Press",
@@ -1709,433 +2022,6 @@
    ]
   },
   {
-   "id": "362c8d7024",
-   "headline": "Taiwan holds local elections; opposition Kuomintang keeps Taipei mayor's office",
-   "summary": "",
-   "section": "world",
-   "independent_sources": 3,
-   "agreement": 0.54,
-   "cross_spectrum": false,
-   "sources": [
-    {
-     "outlet": "France 24",
-     "org": "France Medias Monde",
-     "lean": "center",
-     "title": "Taiwan awaits local election results as China watches",
-     "link": "https://www.france24.com/en/taiwan-awaits-local-election-results-as-china-watches",
-     "when": "2026-11-28T10:49:21+00:00",
-     "kind": "rss"
-    },
-    {
-     "outlet": "France 24",
-     "org": "France Medias Monde",
-     "lean": "center",
-     "title": "Taiwan holds elections to choose mayors and other local leaders",
-     "link": "https://www.france24.com/en/taiwan-holds-elections-to-choose-mayors-and-other-local-leaders",
-     "when": "2026-11-28T11:06:49+00:00",
-     "kind": "rss"
-    },
-    {
-     "outlet": "France 24",
-     "org": "France Medias Monde",
-     "lean": "center",
-     "title": "Taipei's Kuomintang mayor Chiang Wan-an re-elected in tight election race",
-     "link": "https://www.france24.com/en/taipei-s-kuomintang-mayor-re-elected-in-tight-election-race",
-     "when": "2026-11-28T14:35:57+00:00",
-     "kind": "rss"
-    },
-    {
-     "outlet": "The Globe and Mail",
-     "org": "Globe and Mail",
-     "lean": "center",
-     "title": "Taiwan\u2019s ruling party makes gains in local elections watched by China",
-     "link": "https://www.theglobeandmail.com/world/article-taiwan-election-dpp-kmt-chiang-wan-an-puma-shen/",
-     "when": "2026-11-28T14:54:13+00:00",
-     "kind": "rss"
-    },
-    {
-     "outlet": "ABC News",
-     "org": "Associated Press",
-     "lean": "lean-left",
-     "title": "Taiwan's opposition keeps control of Taipei in local elections watched by China",
-     "link": "https://abcnews.com/International/wireStory/taiwan-holds-elections-choose-mayors-local-leaders-138489345",
-     "when": "2026-11-28T17:47:50+00:00",
-     "kind": "rss"
-    },
-    {
-     "outlet": "PBS News",
-     "org": "Associated Press",
-     "lean": "lean-left",
-     "title": "Taiwan's opposition keeps control of Taipei in local elections closely watched by China",
-     "link": "https://www.pbs.org/newshour/world/taiwans-opposition-keeps-control-of-taipei-in-local-elections-closely-watched-by-china",
-     "when": "2026-11-28T18:47:18+00:00",
-     "kind": "rss"
-    }
-   ]
-  },
-  {
-   "id": "da00c3fa65",
-   "headline": "Catherine, Princess of Wales, releases documentary film about her cancer recovery",
-   "summary": "",
-   "section": "more",
-   "independent_sources": 3,
-   "agreement": 0.61,
-   "cross_spectrum": false,
-   "sources": [
-    {
-     "outlet": "NBC News",
-     "org": "Comcast",
-     "lean": "lean-left",
-     "title": "Princess Kate wants people to learn from her cancer journey in vulnerable new documentary",
-     "link": "https://www.nbcnews.com/world/united-kingdom/princess-kate-wants-people-learn-cancer-journey-vulnerable-new-documen-rcna611259",
-     "when": "2026-11-27T22:01:13+00:00",
-     "kind": "rss"
-    },
-    {
-     "outlet": "The Straits Times",
-     "org": "Associated Press",
-     "lean": "center",
-     "title": "Princess Kate takes to the mountains to face mortality in film about cancer recovery",
-     "link": "https://www.straitstimes.com/world/europe/princess-kate-takes-to-the-mountains-to-face-mortality-in-film-about-cancer-recovery",
-     "when": "2026-11-28T08:35:57+00:00",
-     "kind": "rss"
-    },
-    {
-     "outlet": "The Washington Post",
-     "org": "Washington Post",
-     "lean": "lean-left",
-     "title": "Princess Kate\u2019s new film talks about cancer and mortality. Here\u2019s what to know.",
-     "link": "https://www.washingtonpost.com/entertainment/tv/2026/11/28/princess-kates-new-film-talks-about-cancer-mortality-heres-what-know/",
-     "when": "2026-11-28T15:31:45+00:00",
-     "kind": "rss"
-    }
-   ]
-  },
-  {
-   "id": "43b2792bd8",
-   "headline": "U.S. military says it fired on a ship trying to breach its blockade of Iranian ports",
-   "summary": "",
-   "section": "world",
-   "independent_sources": 3,
-   "agreement": 0.49,
-   "cross_spectrum": false,
-   "sources": [
-    {
-     "outlet": "Fox News",
-     "org": "Murdoch family (Fox Corp / News Corp)",
-     "lean": "right",
-     "title": "US military disables tanker ship attempting to slip through Iran blockade on Thanksgiving Day",
-     "link": "https://www.foxnews.com/world/us-military-disables-tanker-ship-attempting-slip-through-iran-blockade-thanksgiving-day",
-     "when": "2026-11-27T18:48:07+00:00",
-     "kind": "rss"
-    },
-    {
-     "outlet": "RT\u00c9 News",
-     "org": "RTE",
-     "lean": "center",
-     "title": "US military says it fired on ship violating Iran blockade",
-     "link": "https://www.rte.ie/news/middle-east/2026/1128/1600973-us-iran/",
-     "when": "2026-11-28T00:33:19+00:00",
-     "kind": "rss"
-    },
-    {
-     "outlet": "Euronews",
-     "org": "Euronews",
-     "lean": "center",
-     "title": "US military fires at a ship that violated blockade of Iranian ports",
-     "link": "https://www.euronews.com/2026/11/28/us-military-fires-at-a-ship-that-violated-blockade-of-iranian-ports",
-     "when": "2026-11-28T06:55:55+00:00",
-     "kind": "rss"
-    }
-   ]
-  },
-  {
-   "id": "05458544ec",
-   "headline": "Two migrants die as more than 1,100 reach the Greek islands of Crete and Gavdos in two days",
-   "summary": "",
-   "section": "world",
-   "independent_sources": 4,
-   "agreement": 0.48,
-   "cross_spectrum": false,
-   "sources": [
-    {
-     "outlet": "Euronews",
-     "org": "Euronews",
-     "lean": "center",
-     "title": "Two migrants die as more than 1,100 reach Greek islands in two days",
-     "link": "https://www.euronews.com/2026/11/28/two-migrants-die-as-more-than-1100-reach-greek-islands-in-two-days",
-     "when": "2026-11-28T16:30:40+00:00",
-     "kind": "rss"
-    },
-    {
-     "outlet": "Al Jazeera",
-     "org": "Al Jazeera",
-     "lean": "lean-left",
-     "title": "Two people die as hundreds of migrants reach Greek islands in 48 hours",
-     "link": "https://www.aljazeera.com/news/2026/11/28/two-people-die-as-hundreds-of-migrants-reach-greek-islands-in-48-hours?traffic_source=rss",
-     "when": "2026-11-28T21:34:07+00:00",
-     "kind": "rss"
-    },
-    {
-     "outlet": "The Straits Times",
-     "org": "Reuters",
-     "lean": "center",
-     "title": "Greece retrieves two dead migrants, rescues 41 near Crete",
-     "link": "https://www.straitstimes.com/world/europe/greece-retrieves-two-dead-migrants-rescues-41-near-crete",
-     "when": "2026-11-28T17:17:03+00:00",
-     "kind": "rss"
-    },
-    {
-     "outlet": "ABC News",
-     "org": "Associated Press",
-     "lean": "lean-left",
-     "title": "More than 1,200 migrants reach the Greek islands of Crete and Gavdos in 2 days, with 2 reported dead",
-     "link": "https://abcnews.com/International/wireStory/1100-migrants-reach-greek-islands-crete-gavdos-2-138499138",
-     "when": "2026-11-28T17:46:59+00:00",
-     "kind": "rss"
-    }
-   ]
-  },
-  {
-   "id": "19d5c27e97",
-   "headline": "Former Philippine president Rodrigo Duterte goes on trial at the ICC over drug war killings",
-   "summary": "",
-   "section": "world",
-   "independent_sources": 2,
-   "agreement": 0.58,
-   "cross_spectrum": false,
-   "sources": [
-    {
-     "outlet": "The Guardian",
-     "org": "Guardian Media Group",
-     "lean": "left",
-     "title": "Rodrigo Duterte\u2019s ICC trial to begin with former Philippine president facing crimes against humanity charges",
-     "link": "https://www.theguardian.com/world/2026/nov/29/ex-president-philippines-rodrigo-duterte-icc-trial-crimes-against-humanity-war-on-drugs",
-     "when": "2026-11-29T04:00:04+00:00",
-     "kind": "rss"
-    },
-    {
-     "outlet": "ABC News",
-     "org": "Associated Press",
-     "lean": "lean-left",
-     "title": "Ex-Philippine President Duterte faces ICC trial over drug war killings as families seek justice",
-     "link": "https://abcnews.com/International/wireStory/philippine-president-duterte-faces-icc-trial-drug-war-138508673",
-     "when": "2026-11-29T06:13:42+00:00",
-     "kind": "rss"
-    }
-   ]
-  },
-  {
-   "id": "9a6f977eb6",
-   "headline": "Indiana beats Purdue and clinches a spot in the Big Ten title game",
-   "summary": "",
-   "section": "sports",
-   "independent_sources": 2,
-   "agreement": 0.4,
-   "cross_spectrum": false,
-   "sources": [
-    {
-     "outlet": "ABC News",
-     "org": "Associated Press",
-     "lean": "lean-left",
-     "title": "Becker helps No. 12 Indiana beat rival Purdue 41-14",
-     "link": "https://abcnews.com/Sports/wireStory/becker-helps-12-indiana-beat-rival-purdue-41-138508038",
-     "when": "2026-11-29T04:00:20+00:00",
-     "kind": "rss"
-    },
-    {
-     "outlet": "ABC News",
-     "org": "Associated Press",
-     "lean": "lean-left",
-     "title": "No. 12 Indiana gets the breaks it needs to survive the waiting game and return to Big Ten title game",
-     "link": "https://abcnews.com/Sports/wireStory/12-indiana-gets-breaks-survive-waiting-game-return-138509894",
-     "when": "2026-11-29T06:13:21+00:00",
-     "kind": "rss"
-    },
-    {
-     "outlet": "ESPN",
-     "org": "Disney",
-     "lean": "lean-left",
-     "title": "Indiana routs Purdue, then clinches Big Ten title game berth after tense wait",
-     "link": "https://www.espn.com/college-football/story/_/id/50629650/indiana-routs-purdue-later-clinches-big-ten-title-game-berth",
-     "when": "2026-11-29T05:19:23+00:00",
-     "kind": "rss"
-    }
-   ]
-  },
-  {
-   "id": "20f311c984",
-   "headline": "Top-ranked 2027 basketball recruit Beckham Black commits to Texas",
-   "summary": "",
-   "section": "sports",
-   "independent_sources": 2,
-   "agreement": 0.45,
-   "cross_spectrum": false,
-   "sources": [
-    {
-     "outlet": "CBS Sports",
-     "org": "Paramount",
-     "lean": "lean-left",
-     "title": "Texas lands No. 1 overall prospect Beckham Black as Longhorns continue recruiting momentum under Sean Miller",
-     "link": "https://www.cbssports.com/college-basketball/news/beckham-black-commitment-texas-longhorns-sean-miller-no-1-2027-recruting/",
-     "when": "2026-11-29T02:00:32+00:00",
-     "kind": "rss"
-    },
-    {
-     "outlet": "ESPN",
-     "org": "Disney",
-     "lean": "lean-left",
-     "title": "Black, No. 1 senior prospect, commits to Texas, will team up with Spears",
-     "link": "https://www.espn.com/mens-college-basketball/story/_/id/50628422/no-1-overall-senior-prospect-beckham-black-commits-texas",
-     "when": "2026-11-29T05:19:24+00:00",
-     "kind": "rss"
-    }
-   ]
-  },
-  {
-   "id": "a90ee2cd99",
-   "headline": "Washington Wizards fire head coach Brian Keefe",
-   "summary": "",
-   "section": "sports",
-   "independent_sources": 2,
-   "agreement": 0.52,
-   "cross_spectrum": false,
-   "sources": [
-    {
-     "outlet": "ABC News",
-     "org": "Associated Press",
-     "lean": "lean-left",
-     "title": "Wizards fire coach Brian Keefe after 7-13 start, name Adam Caporn interim coach",
-     "link": "https://abcnews.com/Sports/wireStory/wizards-fire-coach-brian-keefe-after-7-13-138508491",
-     "when": "2026-11-29T03:58:37+00:00",
-     "kind": "rss"
-    },
-    {
-     "outlet": "CBS Sports",
-     "org": "Paramount",
-     "lean": "lean-left",
-     "title": "Wizards fire Brian Keefe: Washington moves on from coach amid stretch of 10 losses in 13 games",
-     "link": "https://www.cbssports.com/nba/news/wizards-fire-coach-brian-keefe-trae-young-anthony-davis-aj-dybantsa/",
-     "when": "2026-11-29T04:21:06+00:00",
-     "kind": "rss"
-    }
-   ]
-  },
-  {
-   "id": "8131f4a51a",
-   "headline": "Mexico files formal complaint over U.S. DEA tip line for reporting cartel activity",
-   "summary": "",
-   "section": "world",
-   "independent_sources": 4,
-   "agreement": 0.49,
-   "cross_spectrum": false,
-   "sources": [
-    {
-     "outlet": "ABC News",
-     "org": "Associated Press",
-     "lean": "lean-left",
-     "title": "Mexico files formal complaint to US over DEA tip line",
-     "link": "https://abcnews.com/International/wireStory/mexico-files-formal-complaint-us-dea-tip-line-138484649",
-     "when": "2026-11-27T19:00:27+00:00",
-     "kind": "rss"
-    },
-    {
-     "outlet": "PBS News",
-     "org": "Associated Press",
-     "lean": "lean-left",
-     "title": "Mexico's government is slamming a DEA crime tip line as foreign interference. Others are thrilled.",
-     "link": "https://www.pbs.org/newshour/world/mexicos-government-is-slamming-a-dea-crime-tip-line-as-foreign-interference-others-are-thrilled",
-     "when": "2026-11-27T21:36:37+00:00",
-     "kind": "rss"
-    },
-    {
-     "outlet": "The Washington Post",
-     "org": "Washington Post",
-     "lean": "lean-left",
-     "title": "Mexico condemns DEA tip line asking people to report corrupt officials in Sinaloa",
-     "link": "https://www.washingtonpost.com/world/2026/11/27/mexico-condemns-dea-tip-line-asking-people-report-corrupt-officials-sinaloa/",
-     "when": "2026-11-27T20:47:01+00:00",
-     "kind": "rss"
-    },
-    {
-     "outlet": "CBS News",
-     "org": "Paramount",
-     "lean": "lean-left",
-     "title": "U.S. opens hotline for tips about cartels, angering Mexico",
-     "link": "https://www.cbsnews.com/news/us-opens-hotline-tips-cartels-angering-mexico/",
-     "when": "2026-11-27T19:30:24+00:00",
-     "kind": "rss"
-    },
-    {
-     "outlet": "Euronews",
-     "org": "Euronews",
-     "lean": "center",
-     "title": "US hotline to report cartel activities slammed as foreign interference by Mexico",
-     "link": "https://www.euronews.com/2026/11/28/us-hotline-to-report-cartel-activities-slammed-as-foreign-interference-by-mexico",
-     "when": "2026-11-28T08:39:14+00:00",
-     "kind": "rss"
-    }
-   ]
-  },
-  {
-   "id": "c06fc52607",
-   "headline": "Rallies in Austria, France and Italy call for an end to violence against women",
-   "summary": "",
-   "section": "world",
-   "independent_sources": 2,
-   "agreement": 0.42,
-   "cross_spectrum": false,
-   "sources": [
-    {
-     "outlet": "Euronews",
-     "org": "Euronews",
-     "lean": "center",
-     "title": "Demonstrators in Austria, France and Italy rally to end violence against women",
-     "link": "https://www.euronews.com/2026/11/28/demonstrators-in-austria-france-and-italy-rally-to-end-violence-against-women",
-     "when": "2026-11-28T19:59:13+00:00",
-     "kind": "rss"
-    },
-    {
-     "outlet": "Al Jazeera",
-     "org": "Al Jazeera",
-     "lean": "lean-left",
-     "title": "Men in Vienna rally against violence towards women",
-     "link": "https://www.aljazeera.com/news/2026/11/29/men-in-vienna-rally-against-violence-towards-women?traffic_source=rss",
-     "when": "2026-11-29T01:08:17+00:00",
-     "kind": "rss"
-    }
-   ]
-  },
-  {
-   "id": "9072a95d82",
-   "headline": "Iran calls on Iraq to reject U.S. involvement in cross-border trade",
-   "summary": "",
-   "section": "world",
-   "independent_sources": 2,
-   "agreement": 0.41,
-   "cross_spectrum": false,
-   "sources": [
-    {
-     "outlet": "The Straits Times",
-     "org": "Reuters",
-     "lean": "center",
-     "title": "Iran urges Iraq to reject US interference in cross-border trade",
-     "link": "https://www.straitstimes.com/world/middle-east/iran-urges-iraq-to-reject-us-interference-in-cross-border-trade",
-     "when": "2026-11-28T19:37:04+00:00",
-     "kind": "rss"
-    },
-    {
-     "outlet": "Al Jazeera",
-     "org": "Al Jazeera",
-     "lean": "lean-left",
-     "title": "Iran warns Iraq against becoming Trump\u2019s \u2018instrument\u2019 amid border crackdown",
-     "link": "https://www.aljazeera.com/news/2026/11/28/iran-warns-iraq-against-becoming-trumps-instrument-amid-border-crackdown?traffic_source=rss",
-     "when": "2026-11-28T23:57:47+00:00",
-     "kind": "rss"
-    }
-   ]
-  },
-  {
    "id": "b133ec6761",
    "headline": "Luke Humphries knocked out of the darts Players Championship Finals",
    "summary": "",
@@ -2165,59 +2051,30 @@
    ]
   },
   {
-   "id": "2b60ea1765",
-   "headline": "Somali American Uber driver dies after attack in Minneapolis",
+   "id": "772c2bb200",
+   "headline": "Saudi Arabia intercepts missiles as Houthis claim attacks on Riyadh airport, energy sites",
    "summary": "",
    "section": "world",
    "independent_sources": 2,
-   "agreement": 0.58,
+   "agreement": 0.5,
    "cross_spectrum": false,
    "sources": [
     {
-     "outlet": "CBS News",
-     "org": "Paramount",
-     "lean": "lean-left",
-     "title": "Somali American Uber driver dies after brutal attack in Minneapolis",
-     "link": "https://www.cbsnews.com/news/uber-driver-attacked-dies-mohamed-yusuf/",
-     "when": "2026-11-28T21:33:00+00:00",
-     "kind": "rss"
-    },
-    {
-     "outlet": "The Guardian",
-     "org": "Guardian Media Group",
-     "lean": "left",
-     "title": "Somali American Uber driver attacked in alleged hate crime has died, says Cair",
-     "link": "https://www.theguardian.com/us-news/2026/nov/28/minnesota-somali-uber-driver-death-cair",
-     "when": "2026-11-28T21:47:15+00:00",
-     "kind": "rss"
-    }
-   ]
-  },
-  {
-   "id": "2156ceea8d",
-   "headline": "Myanmar military airstrikes on a wedding venue kill dozens",
-   "summary": "",
-   "section": "world",
-   "independent_sources": 2,
-   "agreement": 0.41,
-   "cross_spectrum": false,
-   "sources": [
-    {
-     "outlet": "BBC News",
-     "org": "BBC",
-     "lean": "center",
-     "title": "Dozens killed in Myanmar military strikes on wedding venue and school",
-     "link": "https://www.bbc.co.uk/news/articles/cm752q30q5leo?at_medium=RSS&at_campaign=rss",
-     "when": "2026-11-28T16:53:20+00:00",
-     "kind": "rss"
-    },
-    {
-     "outlet": "The Guardian",
+     "outlet": "The Straits Times",
      "org": "AFP",
-     "lean": "left",
-     "title": "Myanmar military airstrikes on wedding and market kill at least 30",
-     "link": "https://www.theguardian.com/world/2026/nov/28/myanmar-military-airstrikes-on-wedding-and-market-kill-dozens",
-     "when": "2026-11-28T21:40:35+00:00",
+     "lean": "center",
+     "title": "Saudis, Houthis trade strikes targeting capitals",
+     "link": "https://www.straitstimes.com/world/middle-east/saudi-houthis-trade-strikes-targeting-capitals",
+     "when": "2026-11-28T05:40:00+00:00",
+     "kind": "rss"
+    },
+    {
+     "outlet": "The Straits Times",
+     "org": "Reuters",
+     "lean": "center",
+     "title": "Saudi Arabia intercepts missiles as Houthis claim attacks on Riyadh airport, energy sites",
+     "link": "https://www.straitstimes.com/world/middle-east/saudi-arabia-intercepts-missiles-as-houthis-claim-attacks-on-riyadh-airport-energy-sites",
+     "when": "2026-11-28T22:47:05+00:00",
      "kind": "rss"
     }
    ]
@@ -2252,64 +2109,6 @@
    ]
   },
   {
-   "id": "eb315da843",
-   "headline": "New Zealand beat England in Nations Championship rugby at Twickenham",
-   "summary": "",
-   "section": "sports",
-   "independent_sources": 2,
-   "agreement": 0.38,
-   "cross_spectrum": false,
-   "sources": [
-    {
-     "outlet": "The Independent",
-     "org": "Independent",
-     "lean": "lean-left",
-     "title": "New Zealand exploit familiar England flaw to gain Nations Championship revenge",
-     "link": "https://www.independent.co.uk/sport/rugby/rugby-union/england-new-zealand-result-score-all-blacks-nations-championship-b3093253.html",
-     "when": "2026-11-28T18:31:54+00:00",
-     "kind": "rss"
-    },
-    {
-     "outlet": "BBC Sport",
-     "org": "BBC",
-     "lean": "center",
-     "title": "All Blacks take revenge on untidy England in Twickenham rain",
-     "link": "https://www.bbc.co.uk/sport/rugby-union/articles/cw8dv76yvgn5o?at_medium=RSS&at_campaign=rss",
-     "when": "2026-11-28T18:36:33+00:00",
-     "kind": "rss"
-    }
-   ]
-  },
-  {
-   "id": "ff88f6499a",
-   "headline": "Los Angeles school district blocks Google's AI search on school devices",
-   "summary": "",
-   "section": "scitech",
-   "independent_sources": 2,
-   "agreement": 0.43,
-   "cross_spectrum": false,
-   "sources": [
-    {
-     "outlet": "New York Post",
-     "org": "Murdoch family (Fox Corp / News Corp)",
-     "lean": "lean-right",
-     "title": "California\u2019s biggest school district flips the bird to powerful tech giant over using its systems for students",
-     "link": "https://nypost.com/2026/11/27/tech/la-school-district-suspends-googles-ai-on-campus-devices/",
-     "when": "2026-11-27T18:41:38+00:00",
-     "kind": "rss"
-    },
-    {
-     "outlet": "Washington Examiner",
-     "org": "Clarity Media",
-     "lean": "right",
-     "title": "LA school district blocks Google\u2019s AI search on school devices and considers shutting down deal with company",
-     "link": "https://www.washingtonexaminer.com/policy/education/4816865/la-school-district-block-google-ai-search/",
-     "when": "2026-11-28T17:58:32+00:00",
-     "kind": "rss"
-    }
-   ]
-  },
-  {
    "id": "f896a92bf6",
    "headline": "New York Senate leader Andrea Stewart-Cousins dies at 76",
    "summary": "",
@@ -2334,6 +2133,35 @@
      "title": "Bipartisan lawmakers mourn 'trailblazer' New York state Sen. Stewart-Cousins",
      "link": "https://thehill.com/homenews/state-watch/6246105-new-york-senate-leader-death-tributes/",
      "when": "2026-11-28T17:56:01+00:00",
+     "kind": "rss"
+    }
+   ]
+  },
+  {
+   "id": "144651e0bb",
+   "headline": "Two migrants die as more than 1,100 reach the Greek islands of Crete and Gavdos in two days",
+   "summary": "",
+   "section": "world",
+   "independent_sources": 2,
+   "agreement": 0.45,
+   "cross_spectrum": false,
+   "sources": [
+    {
+     "outlet": "The Straits Times",
+     "org": "Reuters",
+     "lean": "center",
+     "title": "Greece retrieves two dead migrants, rescues 41 near Crete",
+     "link": "https://www.straitstimes.com/world/europe/greece-retrieves-two-dead-migrants-rescues-41-near-crete",
+     "when": "2026-11-28T17:17:03+00:00",
+     "kind": "rss"
+    },
+    {
+     "outlet": "ABC News",
+     "org": "Associated Press",
+     "lean": "lean-left",
+     "title": "More than 1,200 migrants reach the Greek islands of Crete and Gavdos in 2 days, with 2 reported dead",
+     "link": "https://abcnews.com/International/wireStory/1100-migrants-reach-greek-islands-crete-gavdos-2-138499138",
+     "when": "2026-11-28T17:46:59+00:00",
      "kind": "rss"
     }
    ]
@@ -2368,12 +2196,79 @@
    ]
   },
   {
+   "id": "27efa1a6a1",
+   "headline": "Mexico files formal complaint over U.S. DEA tip line for reporting cartel activity",
+   "summary": "",
+   "section": "world",
+   "independent_sources": 2,
+   "agreement": 0.44,
+   "cross_spectrum": false,
+   "sources": [
+    {
+     "outlet": "The Washington Post",
+     "org": "Washington Post",
+     "lean": "lean-left",
+     "title": "Mexico condemns DEA tip line asking people to report corrupt officials in Sinaloa",
+     "link": "https://www.washingtonpost.com/world/2026/11/27/mexico-condemns-dea-tip-line-asking-people-report-corrupt-officials-sinaloa/",
+     "when": "2026-11-27T20:47:01+00:00",
+     "kind": "rss"
+    },
+    {
+     "outlet": "PBS News",
+     "org": "Associated Press",
+     "lean": "lean-left",
+     "title": "Mexico's government is slamming a DEA crime tip line as foreign interference. Others are thrilled.",
+     "link": "https://www.pbs.org/newshour/world/mexicos-government-is-slamming-a-dea-crime-tip-line-as-foreign-interference-others-are-thrilled",
+     "when": "2026-11-27T21:36:37+00:00",
+     "kind": "rss"
+    },
+    {
+     "outlet": "The Daily Caller",
+     "org": "Associated Press",
+     "lean": "right",
+     "title": "Mexican President Blasts DEA, Says New Narcoterrorism Hotline Is \u2018Interference\u2019 In Her Country\u2019s Affairs",
+     "link": "https://dailycaller.com/2026/11/28/new-united-states-drug-enforcement-agency-tip-line-mexico-prompts-diplomatic-rebuke-claudia-sheinbaum",
+     "when": "2026-11-28T16:32:52+00:00",
+     "kind": "rss"
+    }
+   ]
+  },
+  {
+   "id": "115f626ff7",
+   "headline": "Catherine, Princess of Wales, releases documentary film about her cancer recovery",
+   "summary": "",
+   "section": "more",
+   "independent_sources": 2,
+   "agreement": 0.62,
+   "cross_spectrum": false,
+   "sources": [
+    {
+     "outlet": "The Straits Times",
+     "org": "Associated Press",
+     "lean": "center",
+     "title": "Princess Kate takes to the mountains to face mortality in film about cancer recovery",
+     "link": "https://www.straitstimes.com/world/europe/princess-kate-takes-to-the-mountains-to-face-mortality-in-film-about-cancer-recovery",
+     "when": "2026-11-28T08:35:57+00:00",
+     "kind": "rss"
+    },
+    {
+     "outlet": "The Washington Post",
+     "org": "Washington Post",
+     "lean": "lean-left",
+     "title": "Princess Kate\u2019s new film talks about cancer and mortality. Here\u2019s what to know.",
+     "link": "https://www.washingtonpost.com/entertainment/tv/2026/11/28/princess-kates-new-film-talks-about-cancer-mortality-heres-what-know/",
+     "when": "2026-11-28T15:31:45+00:00",
+     "kind": "rss"
+    }
+   ]
+  },
+  {
    "id": "7b8655f5cc",
    "headline": "Spain beat Great Britain to reach the Davis Cup final",
    "summary": "",
    "section": "sports",
    "independent_sources": 2,
-   "agreement": 0.59,
+   "agreement": 0.58,
    "cross_spectrum": false,
    "sources": [
     {
@@ -2426,59 +2321,30 @@
    ]
   },
   {
-   "id": "6b38497d46",
-   "headline": "Capsized tanker carrying 7,000 tonnes of diesel to be towed away from Ibiza",
+   "id": "29bb6b56ba",
+   "headline": "Credit rating agency S&P may downgrade France's credit rating",
    "summary": "",
    "section": "world",
    "independent_sources": 2,
-   "agreement": 0.66,
+   "agreement": 0.47,
    "cross_spectrum": false,
    "sources": [
     {
-     "outlet": "BBC News",
-     "org": "BBC",
+     "outlet": "France 24",
+     "org": "France Medias Monde",
      "lean": "center",
-     "title": "Capsized tanker carrying 7,000 tonnes of diesel to be towed away from Ibiza",
-     "link": "https://www.bbc.co.uk/news/articles/cvrlgz6g0ekgo?at_medium=RSS&at_campaign=rss",
-     "when": "2026-11-27T20:34:45+00:00",
+     "title": "Credit rating agency S&P may downgrade France's credit rating",
+     "link": "https://www.france24.com/en/credit-rating-agency-s-p-may-downgrade-france-s-credit-rating",
+     "when": "2026-11-28T12:35:48+00:00",
      "kind": "rss"
     },
     {
      "outlet": "Euronews",
      "org": "Euronews",
      "lean": "center",
-     "title": "Capsized tanker carrying 7,000 tonnes of diesel in Spain to be towed \u2018immediately\u2019 amid spill fears",
-     "link": "https://www.euronews.com/2026/11/28/capsized-tanker-carrying-7000-tonnes-of-diesel-in-spain-to-be-towed-immediately-amid-spill",
-     "when": "2026-11-28T12:35:55+00:00",
-     "kind": "rss"
-    }
-   ]
-  },
-  {
-   "id": "135a13afb7",
-   "headline": "Chelsea fans chant at defender Wesley Fofana during another defeat",
-   "summary": "",
-   "section": "sports",
-   "independent_sources": 2,
-   "agreement": 0.54,
-   "cross_spectrum": false,
-   "sources": [
-    {
-     "outlet": "BBC Sport",
-     "org": "BBC",
-     "lean": "center",
-     "title": "'You're not welcome here' - fans turn on Fofana as Chelsea lose again",
-     "link": "https://www.bbc.co.uk/sport/football/articles/cmqlqeqd4wg5o?at_medium=RSS&at_campaign=rss",
-     "when": "2026-11-27T21:31:54+00:00",
-     "kind": "rss"
-    },
-    {
-     "outlet": "The Independent",
-     "org": "Independent",
-     "lean": "lean-left",
-     "title": "Xabi Alonso responds as Chelsea fans tell Wesley Fofana \u2018you\u2019re not welcome here\u2019",
-     "link": "https://www.independent.co.uk/sport/football/wesley-fofana-chelsea-fans-chant-xabi-alonso-b3093148.html",
-     "when": "2026-11-28T10:05:11+00:00",
+     "title": "France's credit outlook cut to negative by S&P, economy minister calls it 'warning'",
+     "link": "https://www.euronews.com/2026/11/28/frances-credit-outlook-cut-to-negative-by-sp-economy-minister-calls-it-warning",
+     "when": "2026-11-28T13:22:35+00:00",
      "kind": "rss"
     }
    ]
@@ -2489,7 +2355,7 @@
    "summary": "",
    "section": "world",
    "independent_sources": 2,
-   "agreement": 0.37,
+   "agreement": 0.38,
    "cross_spectrum": false,
    "sources": [
     {
@@ -2508,6 +2374,64 @@
      "title": "Italy issues warning to Zelenskyy after Ukrainian attack on Russian ships in Libya",
      "link": "https://news.sky.com/story/keep-russia-ukraine-war-out-of-the-mediterranean-italys-giorgia-meloni-tells-volodymyr-zelenskyy-13617434",
      "when": "2026-11-28T10:01:00+00:00",
+     "kind": "rss"
+    }
+   ]
+  },
+  {
+   "id": "43b2792bd8",
+   "headline": "U.S. military says it fired on a ship trying to breach its blockade of Iranian ports",
+   "summary": "",
+   "section": "world",
+   "independent_sources": 2,
+   "agreement": 0.5,
+   "cross_spectrum": false,
+   "sources": [
+    {
+     "outlet": "RT\u00c9 News",
+     "org": "RTE",
+     "lean": "center",
+     "title": "US military says it fired on ship violating Iran blockade",
+     "link": "https://www.rte.ie/news/middle-east/2026/1128/1600973-us-iran/",
+     "when": "2026-11-28T00:33:19+00:00",
+     "kind": "rss"
+    },
+    {
+     "outlet": "Euronews",
+     "org": "Euronews",
+     "lean": "center",
+     "title": "US military fires at a ship that violated blockade of Iranian ports",
+     "link": "https://www.euronews.com/2026/11/28/us-military-fires-at-a-ship-that-violated-blockade-of-iranian-ports",
+     "when": "2026-11-28T06:55:55+00:00",
+     "kind": "rss"
+    }
+   ]
+  },
+  {
+   "id": "44156a5df0",
+   "headline": "Two American Airlines jets clip wings at Reagan National Airport",
+   "summary": "",
+   "section": "world",
+   "independent_sources": 2,
+   "agreement": 0.79,
+   "cross_spectrum": false,
+   "sources": [
+    {
+     "outlet": "CBS News",
+     "org": "Paramount",
+     "lean": "lean-left",
+     "title": "2 American Airlines jets clip wings on tarmac of Reagan Airport",
+     "link": "https://www.cbsnews.com/news/american-airlines-jets-clip-wings-reagan-airport/",
+     "when": "2026-11-28T01:05:00+00:00",
+     "kind": "rss"
+    },
+    {
+     "outlet": "The Straits Times",
+     "org": "New York Times",
+     "lean": "center",
+     "title": "2 American Airlines jets clip wings at Washington\u2019s Reagan airport",
+     "link": "https://www.straitstimes.com/world/united-states/2-american-airlines-jets-clip-wings-at-washingtons-reagan-airport",
+     "when": "2026-11-28T05:55:00+00:00",
      "kind": "rss"
     }
    ]
@@ -2569,52 +2493,9 @@
      "kind": "rss"
     }
    ]
-  },
-  {
-   "id": "59a3831e55",
-   "headline": "Satellite data shows land sinking in several African coastal cities",
-   "summary": "",
-   "section": "scitech",
-   "independent_sources": 2,
-   "agreement": 0.38,
-   "cross_spectrum": false,
-   "sources": [
-    {
-     "outlet": "Phys.org",
-     "org": "Science X",
-     "lean": "na",
-     "title": "Satellite maps reveal sinking land could worsen flooding across Africa's coastal cities by 2050",
-     "link": "https://phys.org/news/2026-11-satellite-reveal-worsen-africa-coastal.html",
-     "when": "2026-11-27T19:00:08+00:00",
-     "kind": "rss"
-    },
-    {
-     "outlet": "BBC News",
-     "org": "BBC",
-     "lean": "center",
-     "title": "New satellite data shows how fast some African cities are sinking",
-     "link": "https://www.bbc.co.uk/news/articles/cq074p95z4llo?at_medium=RSS&at_campaign=rss",
-     "when": "2026-11-27T19:03:18+00:00",
-     "kind": "rss"
-    }
-   ]
   }
  ],
  "dropped_anonymous_or_weak": [
-  {
-   "reason": "anonymous or rumour attribution: Eurogamer: \"Rumoured\"; Push Square: \"leaked\"",
-   "headline": "Marvel's Iron Man might be planning to rear its head at The Game Awards, if EA Motive's updated website is any indication",
-   "sources": [
-    [
-     "Eurogamer",
-     "https://www.eurogamer.net/iron-man-game-awards-ea-motive"
-    ],
-    [
-     "Push Square",
-     "https://www.pushsquare.com/news/2026/11/iron-man-ps5-devs-website-updated-before-the-game-awards"
-    ]
-   ]
-  },
   {
    "reason": "anonymous or rumour attribution: Fox News: \"reportedly\"; The Daily Caller: \"Reportedly\"",
    "headline": "Taliban reportedly strips women of their names in Afghan province, now being called 'goat' or 'grandmother'",
@@ -2630,20 +2511,6 @@
     [
      "The Daily Caller",
      "https://dailycaller.com/2026/11/28/taliban-ban-women-names-women-called-goat-cow-afghanistan"
-    ]
-   ]
-  },
-  {
-   "reason": "anonymous or rumour attribution: ABC News: \"person familiar with\"; CBS News: \"multiple sources told\"",
-   "headline": "U.S. Air Force cloud platform breached by hackers, report says",
-   "sources": [
-    [
-     "CBS News",
-     "https://www.cbsnews.com/news/u-s-air-force-cloud-platform-breached-by-hackers/"
-    ],
-    [
-     "ABC News",
-     "https://abcnews.com/Technology/wireStory/hackers-air-force-cloud-computing-system-critical-parts-138501478"
     ]
    ]
   },
@@ -2684,20 +2551,6 @@
    ]
   },
   {
-   "reason": "anonymous or rumour attribution: Euronews: \"leak\"",
-   "headline": "Credit rating agency S&P may downgrade France's credit rating",
-   "sources": [
-    [
-     "France 24",
-     "https://www.france24.com/en/credit-rating-agency-s-p-may-downgrade-france-s-credit-rating"
-    ],
-    [
-     "Euronews",
-     "https://www.euronews.com/2026/11/28/frances-credit-outlook-cut-to-negative-by-sp-economy-minister-calls-it-warning"
-    ]
-   ]
-  },
-  {
    "reason": "anonymous or rumour attribution: New York Post: \"according to reports\"",
    "headline": "Arizona father arrested in toddler\u2019s Thanksgiving Day drowning",
    "sources": [
@@ -2732,143 +2585,9 @@
      "https://www.independent.co.uk/news/world/middle-east/iran-war-starlink-attacks-us-forces-elon-musk-b3093360.html"
     ]
    ]
-  },
-  {
-   "reason": "anonymous or rumour attribution: CBS Sports: \", per\"; ESPN: \"Sources:\"",
-   "headline": "Carson Benge agrees to eight-year, $130 million extension as Mets lock up another young outfielder, per report",
-   "sources": [
-    [
-     "CBS Sports",
-     "https://www.cbssports.com/mlb/news/carson-benge-new-york-mets-contract-extension/"
-    ],
-    [
-     "ESPN",
-     "https://www.espn.com/mlb/story/_/id/50626450/sources-mets-extend-carson-benge-8-year-130m-deal"
-    ]
-   ]
   }
  ],
  "dropped_single_source": [
-  {
-   "outlet": "BBC News",
-   "title": "Weary of war but with no sign of backing down, Kyiv faces another punishing winter",
-   "link": "https://www.bbc.co.uk/news/articles/c3pw4yrr8kz9o?at_medium=RSS&at_campaign=rss"
-  },
-  {
-   "outlet": "The Daily Caller",
-   "title": "GOP Senator Deb Fischer\u2019s Late Husband Died By Suicide",
-   "link": "https://dailycaller.com/2026/11/27/deb-fischer-husband-bruce-died-suicide"
-  },
-  {
-   "outlet": "Fox News",
-   "title": "AI bionic eye breakthrough could help restore sight",
-   "link": "https://www.foxnews.com/tech/ai-bionic-eye-breakthrough-restore-sight"
-  },
-  {
-   "outlet": "Euronews",
-   "title": "Estonia will close border with Russia 'to secure Europe,' foreign minister says during Baku visit",
-   "link": "https://www.euronews.com/2026/11/27/estonia-will-close-border-with-russia-to-secure-europe-foreign-minister-says-during-baku-v"
-  },
-  {
-   "outlet": "New York Post",
-   "title": "Your job could be raising your dementia risk, even if it keeps you active: study",
-   "link": "https://nypost.com/2026/11/27/health/your-manual-labor-job-could-be-raising-your-dementia-risk/"
-  },
-  {
-   "outlet": "CBC News",
-   "title": "'Breast bowl' from Marie-Antoinette's pleasure dairy sets new record at auction",
-   "link": "https://www.cbc.ca/news/entertainment/auction-breast-bowl-jatte-teton-marie-antoinette-9.7438830?cmp=rss"
-  },
-  {
-   "outlet": "The Washington Post",
-   "title": "\u2018GTA VI\u2019 release has swept PlayStation 5 off the shelves worldwide",
-   "link": "https://www.washingtonpost.com/world/2026/11/27/gta-vi-release-has-swept-playstation-5-off-shelves-worldwide/"
-  },
-  {
-   "outlet": "Dexerto",
-   "title": "New dad defends playing GTA 6 at hospital while wife is in labor",
-   "link": "https://www.dexerto.com/gta/new-dad-defends-playing-gta-6-at-hospital-while-wife-is-in-labor-3431772/"
-  },
-  {
-   "outlet": "CBC News",
-   "title": "Religious health-care facilities can continue to ban MAID on site, B.C. Supreme Court rules",
-   "link": "https://www.cbc.ca/news/canada/british-columbia/court-dismisses-challenge-to-maid-ban-in-religious-health-care-facilities-9.7438902?cmp=rss"
-  },
-  {
-   "outlet": "Pure Xbox",
-   "title": "Hollow Knight: Silksong's Sea of Sorrow DLC Is Coming To Xbox Next Month, And It's Free",
-   "link": "https://www.purexbox.com/news/2026/11/hollow-knight-silksongs-sea-of-sorrow-dlc-is-coming-to-xbox-next-month-and-its-free"
-  },
-  {
-   "outlet": "Phys.org",
-   "title": "How mammals zigzagged their way to modern posture",
-   "link": "https://phys.org/news/2026-11-mammals-zigzagged-modern-posture.html"
-  },
-  {
-   "outlet": "Eurogamer",
-   "title": "Yooka-Laylee studio explains upcoming Definitive Edition's absence on Xbox to 'frustrated' fans",
-   "link": "https://www.eurogamer.net/yooka-laylee-skipping-xbox-costs"
-  },
-  {
-   "outlet": "Phys.org",
-   "title": "Carbon storage wells linked to earthquakes near Canadian city",
-   "link": "https://phys.org/news/2026-11-carbon-storage-wells-linked-earthquakes.html"
-  },
-  {
-   "outlet": "Eurogamer",
-   "title": "After drawing ire for selling new Mass Effect merch following BioWare closure, EA is now flogging new Dragon Age tat too",
-   "link": "https://www.eurogamer.net/dragon-age-mass-effect-bioware-closure-ea-new-merchandise"
-  },
-  {
-   "outlet": "Fox News",
-   "title": "Tiny English village battles government over migrant housing plan amid crime fears for women",
-   "link": "https://www.foxnews.com/world/tiny-english-village-battles-government-over-migrant-housing-plan-amid-crime-fears-women"
-  },
-  {
-   "outlet": "The Daily Caller",
-   "title": "Pro-2A Group Takes Blue State, Capital City To Task For Restricting Visitors\u2019 Gun Rights",
-   "link": "https://dailycaller.com/2026/11/27/pro-2a-group-wallops-blue-state-and-its-capital-in-court-for-restricting-visitors-gun-rights"
-  },
-  {
-   "outlet": "Phys.org",
-   "title": "Antarctic sea ice extent hits new low",
-   "link": "https://phys.org/news/2026-11-antarctic-sea-ice-extent.html"
-  },
-  {
-   "outlet": "The Globe and Mail",
-   "title": "Researchers find evidence of deepest explosive volcanic eruption on Earth",
-   "link": "https://www.theglobeandmail.com/world/article-deepest-explosive-volcanic-eruption-pacific-ocean-mariana-trench-jason/"
-  },
-  {
-   "outlet": "Eurogamer",
-   "title": "Digital Extremes says Warframe's imminent Tau update is practically big enough to be a sequel as it reveals new details, including dog walking",
-   "link": "https://www.eurogamer.net/warframe-tau-dev-stream-december-9th"
-  },
-  {
-   "outlet": "Phys.org",
-   "title": "Income inequality is rising while becoming more similar across countries",
-   "link": "https://phys.org/news/2026-11-income-inequality-similar-countries.html"
-  },
-  {
-   "outlet": "New York Post",
-   "title": "Boy went to hospital with stomach pain \u2014 doctors found a \u2018fetal skeleton\u2019 growing inside his belly",
-   "link": "https://nypost.com/2026/11/27/health/doctors-find-fetal-skeleton-growing-inside-boys-belly/"
-  },
-  {
-   "outlet": "The Washington Post",
-   "title": "After heavy strikes by Iran, U.S. naval base in Bahrain faces uncertain future",
-   "link": "https://www.washingtonpost.com/world/2026/11/27/after-heavy-strikes-by-iran-major-us-naval-base-bahrain-faces-uncertain-future/"
-  },
-  {
-   "outlet": "Phys.org",
-   "title": "Hera reveals stadium-sized asteroid crater from spacecraft impact",
-   "link": "https://phys.org/news/2026-11-hera-reveals-stadium-sized-asteroid.html"
-  },
-  {
-   "outlet": "Dexerto",
-   "title": "Roblox YouTuber IBella diagnosed with breast cancer at just 21 years old",
-   "link": "https://www.dexerto.com/youtube/roblox-youtuber-ibella-diagnosed-with-breast-cancer-at-just-21-years-old-3431861/"
-  },
   {
    "outlet": "Phys.org",
    "title": "Melting Barents Sea ice gives Eastern Europe's farmers a spring boost",
@@ -2938,11 +2657,6 @@
    "outlet": "PBS News",
    "title": "Protesters take to the streets in Puerto Rico's capital as standard of living deteriorates",
    "link": "https://www.pbs.org/newshour/nation/protesters-take-to-the-streets-in-puerto-ricos-capital-as-standard-of-living-deteriorates"
-  },
-  {
-   "outlet": "NBC News",
-   "title": "Zohran Mamdani has successful surgery for torn Achilles and will make full recovery, staff says",
-   "link": "https://www.nbcnews.com/news/us-news/zohran-mamdani-surgery-torn-achilles-successful-ll-make-full-recovery-rcna611501"
   },
   {
    "outlet": "Phys.org",
@@ -3136,11 +2850,6 @@
   },
   {
    "outlet": "The Guardian",
-   "title": "Yuri and I used to play football together. Then I spotted his name among Russia\u2019s war dead",
-   "link": "https://www.theguardian.com/world/2026/nov/28/yuri-football-together-russia-war-dead-ukraine"
-  },
-  {
-   "outlet": "The Guardian",
    "title": "La succession: France\u2019s wealthiest family said to be battling over who will take over LVMH",
    "link": "https://www.theguardian.com/business/2026/nov/28/french-succession-bernard-arnault-lvmh"
   },
@@ -3158,11 +2867,6 @@
    "outlet": "The Straits Times",
    "title": "Moment of truth for maritime industry at London meet",
    "link": "https://www.straitstimes.com/world/moment-of-truth-for-maritime-industry-at-london-meet"
-  },
-  {
-   "outlet": "The Straits Times",
-   "title": "Saudis, Houthis trade strikes targeting capitals",
-   "link": "https://www.straitstimes.com/world/middle-east/saudi-houthis-trade-strikes-targeting-capitals"
   },
   {
    "outlet": "Euronews",
@@ -3220,29 +2924,14 @@
    "link": "https://www.rte.ie/news/world/2026/1128/1600869-russia-charity-conscription/"
   },
   {
-   "outlet": "The Independent",
-   "title": "How Liverpool finally unlocked Alexander Isak to solve big problem",
-   "link": "https://www.independent.co.uk/sport/football/alexander-isak-liverpool-everton-merseyside-derby-iraola-b3092939.html"
-  },
-  {
    "outlet": "Euronews",
    "title": "How sifting through sewage could help scientists spot the next pandemic",
    "link": "https://www.euronews.com/2026/11/28/how-sifting-through-sewage-could-help-scientists-spot-the-next-pandemic"
   },
   {
-   "outlet": "The Independent",
-   "title": "Liam Dawson backs Adil Rashid amid battle for England spin spots",
-   "link": "https://www.independent.co.uk/sport/cricket/liam-dawson-adil-rashid-england-sydney-brendon-mccullum-b3093123.html"
-  },
-  {
    "outlet": "The Straits Times",
    "title": "Iran\u2019s flogging of singer was warning from anxious hardliners, insiders say",
    "link": "https://www.straitstimes.com/world/middle-east/irans-flogging-of-singer-was-warning-from-anxious-hardliners-insiders-say"
-  },
-  {
-   "outlet": "BBC News",
-   "title": "Butcher blames costs for closure after 127 years",
-   "link": "https://www.bbc.co.uk/news/articles/cqe9k3m9mvexo?at_medium=RSS&at_campaign=rss"
   },
   {
    "outlet": "BBC News",
@@ -3255,19 +2944,9 @@
    "link": "https://www.bbc.co.uk/news/articles/cv0l36eeky32o?at_medium=RSS&at_campaign=rss"
   },
   {
-   "outlet": "The Independent",
-   "title": "Press Association Sport Trivia (29/11/26)",
-   "link": "https://www.independent.co.uk/sport/ryan-giggs-sky-sports-great-britain-manchester-united-joseph-parker-b3093126.html"
-  },
-  {
    "outlet": "Euronews",
    "title": "France to create strategic rare earth reserves, with resilience coming at a cost",
    "link": "https://www.euronews.com/2026/11/28/france-to-create-strategic-rare-earth-reserves-with-resilience-coming-at-a-cost"
-  },
-  {
-   "outlet": "The Straits Times",
-   "title": "Vote in Spain may oust a hero of the global left",
-   "link": "https://www.straitstimes.com/world/europe/vote-in-spain-may-oust-a-hero-of-the-global-left"
   },
   {
    "outlet": "BBC Sport",
@@ -3298,11 +2977,6 @@
    "outlet": "The Independent",
    "title": "South Sudan: Addicted to Aid - How conflict and foreign money left the world\u2019s youngest nation unable to stand on its own",
    "link": "https://www.independent.co.uk/tv/news/south-sudan-conflict-foreign-aid-video-b3092872.html"
-  },
-  {
-   "outlet": "Gematsu",
-   "title": "The Eminence in Shadow: Phantom Echoes launches May 13, 2027",
-   "link": "https://www.gematsu.com/2026/11/the-eminence-in-shadow-phantom-echoes-launches-may-13-2027"
   },
   {
    "outlet": "The Independent",
@@ -3355,6 +3029,11 @@
    "link": "https://www.straitstimes.com/world/middle-east/gadi-eisenkot-edging-closer-to-leading-israel-with-talks-progressing"
   },
   {
+   "outlet": "The Independent",
+   "title": "Xabi Alonso responds as Chelsea fans tell Wesley Fofana \u2018you\u2019re not welcome here\u2019",
+   "link": "https://www.independent.co.uk/sport/football/wesley-fofana-chelsea-fans-chant-xabi-alonso-b3093148.html"
+  },
+  {
    "outlet": "The Daily Wire",
    "title": "NFL Players Use \u2018My Cause My Cleats\u2019 Campaign To Bring Faith To The Field",
    "link": "https://www.dailywire.com/news/nfl-players-use-my-cause-my-cleats-campaign-to-bring-faith-to-the-field"
@@ -3362,17 +3041,12 @@
   {
    "outlet": "The Independent",
    "title": "AI agent orders pizza with no bank card in UK first",
-   "link": "https://www.independent.co.uk/tech/ai-pizza-papa-johns-cardless-b3093153.html"
+   "link": "https://www.the-independent.com/tech/ai-pizza-papa-johns-cardless-b3093153.html"
   },
   {
    "outlet": "Eurogamer",
    "title": "ArcheAge Chronicles developer XL Games faces major layoffs and possible closure after disappointing sales",
    "link": "https://www.eurogamer.net/archeage-chronicles-xl-games-restructuring-layoffs-closure"
-  },
-  {
-   "outlet": "France 24",
-   "title": "Syrian Kurds protest against Baghdad leader's moves to assert central control",
-   "link": "https://www.france24.com/en/syrian-kurds-protest-against-baghdad-leader-s-moves-to-assert-central-control"
   },
   {
    "outlet": "The Independent",
@@ -3388,11 +3062,6 @@
    "outlet": "PC Gamer",
    "title": "The cancelled Doom 4 was 'actually a fun game', according to a former id Software developer, but it had one big problem",
    "link": "https://www.pcgamer.com/games/fps/the-cancelled-doom-4-was-actually-a-fun-game-according-to-a-former-id-software-developer-but-it-had-one-big-problem/"
-  },
-  {
-   "outlet": "France 24",
-   "title": "France holds nationwide protests against violence towards women",
-   "link": "https://www.france24.com/en/france/20261128-france-holds-nationwide-protests-against-violence-towards-women"
   },
   {
    "outlet": "The Washington Post",
@@ -3413,11 +3082,6 @@
    "outlet": "Los Angeles Times",
    "title": "Caltech's 90-year hold on NASA's Jet Propulsion Laboratory faces challenge",
    "link": "https://www.latimes.com/science/story/2026-11-28/race-for-control-of-nasas-jpl-is-on"
-  },
-  {
-   "outlet": "ESPN",
-   "title": "A must-listen: KC Concepcion's powerful message on stuttering",
-   "link": "https://www.espn.com/nfl/story/_/id/50608001/cleveland-browns-kc-concepcion-message-stuttering"
   },
   {
    "outlet": "The New York Times",
@@ -3490,6 +3154,11 @@
    "link": "https://www.dw.com/en/ai-data-centers-in-space-millions-of-satellites-and-so-many-unknowns/a-80080166?maca=en-rss-en-world-4025-rdf"
   },
   {
+   "outlet": "Euronews",
+   "title": "Capsized tanker carrying 7,000 tonnes of diesel in Spain to be towed \u2018immediately\u2019 amid spill fears",
+   "link": "https://www.euronews.com/2026/11/28/capsized-tanker-carrying-7000-tonnes-of-diesel-in-spain-to-be-towed-immediately-amid-spill"
+  },
+  {
    "outlet": "NPR",
    "title": "Did AI just solve a century-old math problem? Mathematicians are trying to find out",
    "link": "https://www.npr.org/2026/11/28/nx-s1-6053019/did-ai-just-solve-a-century-old-math-problem-mathematicians-are-trying-to-find-out"
@@ -3555,6 +3224,11 @@
    "link": "https://www.independent.co.uk/news/world/americas/crime/florida-shooting-husband-thanksgiving-arrest-b3093066.html"
   },
   {
+   "outlet": "Fox News",
+   "title": "Zelenskyy compares Putin to Hitler as Trump pushes to end Ukraine war: 'He's an aggressor and a killer'",
+   "link": "https://www.foxnews.com/world/zelenskyy-compares-putin-hitler-trump-pushes-end-ukraine-war-aggressor-killer"
+  },
+  {
    "outlet": "ScienceDaily",
    "title": "MIT scientists discover a hidden switch that helps colon cancer spread",
    "link": "https://www.sciencedaily.com/releases/2026/11/261126063326.htm"
@@ -3610,9 +3284,19 @@
    "link": "https://www.pcgamer.com/gaming-industry/game-development/team-ninja-producer-says-the-nioh-studio-uses-ai-to-streamline-certain-workflows-but-insists-deciding-how-to-craft-the-game-and-what-makes-it-enjoyable-must-be-done-by-humans/"
   },
   {
+   "outlet": "Fox News",
+   "title": "Doctors uncover well-formed fetal skeleton inside 10-year-old boy suffering from stomach pain",
+   "link": "https://www.foxnews.com/health/doctors-uncover-well-formed-fetal-skeleton-inside-10-year-old-boy-suffering-stomach-pain"
+  },
+  {
    "outlet": "TheGamer",
    "title": "GTA 6 Players Who Hate Lucia Are \u201cIdiots,\u201d Says Ned Luke",
    "link": "https://www.thegamer.com/grand-theft-auto-6-michael-actor-ned-luke-defends-lucia/"
+  },
+  {
+   "outlet": "France 24",
+   "title": "Taipei's Kuomintang mayor Chiang Wan-an re-elected in tight election race",
+   "link": "https://www.france24.com/en/taipei-s-kuomintang-mayor-re-elected-in-tight-election-race"
   },
   {
    "outlet": "Euronews",
@@ -3700,6 +3384,16 @@
    "link": "https://nypost.com/2026/11/28/health/10-things-that-matter-more-for-aging-than-perfect-bloodwork/"
   },
   {
+   "outlet": "France 24",
+   "title": "Protesters against gender-based violence denounce 149 femicides in France",
+   "link": "https://www.france24.com/en/protesters-blame-french-government-for-structural-issues-fueling-gender-based-violence"
+  },
+  {
+   "outlet": "PBS News",
+   "title": "ACLU seeks court order blocking Trump administration's efforts to unmask ICE critics on social media",
+   "link": "https://www.pbs.org/newshour/nation/aclu-seeks-court-order-blocking-trump-administrations-efforts-to-unmask-ice-critics-on-social-media"
+  },
+  {
    "outlet": "The New York Times",
    "title": "A Critic of Beijing Falls Short in Taiwan\u2019s Key Mayoral Election",
    "link": "https://www.nytimes.com/2026/11/28/world/asia/taiwan-election-taipei-china.html"
@@ -3736,11 +3430,6 @@
   },
   {
    "outlet": "The Guardian",
-   "title": "Judges \u2018should always\u2019 tell jurors to disregard rape myths, new guidance for England and Wales says",
-   "link": "https://www.theguardian.com/law/2026/nov/28/judges-updated-guidance-rape-myths-jurors-trials"
-  },
-  {
-   "outlet": "The Guardian",
    "title": "Trump crackdown shatters US hopes for Guatemalans displaced by climate crisis",
    "link": "https://www.theguardian.com/world/2026/nov/28/guatemala-climate-crisis-trump-deportation-crackdown"
   },
@@ -3751,7 +3440,7 @@
   },
   {
    "outlet": "BBC News",
-   "title": "Burnham's No 10 influencer row shows reach matters - but so does scrutiny",
+   "title": "Burnham's No 10 influencer row shows reach matters, but so does scrutiny",
    "link": "https://www.bbc.co.uk/news/articles/c6074pyreg2eo?at_medium=RSS&at_campaign=rss"
   },
   {
@@ -3765,19 +3454,14 @@
    "link": "https://www.foxnews.com/sports/michigan-jim-harbaugh-connor-stalions-sign-stealing"
   },
   {
+   "outlet": "Euronews",
+   "title": "Two migrants die as more than 1,100 reach Greek islands in two days",
+   "link": "https://www.euronews.com/2026/11/28/two-migrants-die-as-more-than-1100-reach-greek-islands-in-two-days"
+  },
+  {
    "outlet": "TechCrunch",
    "title": "This new sports app is designed specifically for women\u2019s sports",
    "link": "https://techcrunch.com/2026/11/28/this-new-sports-app-is-designed-specifically-for-womens-sports/"
-  },
-  {
-   "outlet": "ESPN",
-   "title": "The Playbook: Shadow Reports, lineup locks and projected scores for Week 12",
-   "link": "https://www.espn.com/fantasy/football/story/_/id/50572372/fantasy-playbook-projections-lineup-locks-week-12-shadow"
-  },
-  {
-   "outlet": "ESPN",
-   "title": "Inactives watch: Flowers in, Purdy out, Bowers questionable and more",
-   "link": "https://www.espn.com/fantasy/football/story/_/page/FFSundayInactives-50595780/fantasy-football-injuries-nfl-week-12-inactive-active"
   },
   {
    "outlet": "Fox News",
@@ -3816,16 +3500,6 @@
   },
   {
    "outlet": "The Guardian",
-   "title": "Google told to cease building Belgian datacentre over lack of planning permit",
-   "link": "https://www.theguardian.com/world/2026/nov/27/belgian-authorities-order-google-to-halt-datacentre-construction-over-lack-of-permits"
-  },
-  {
-   "outlet": "ESPN",
-   "title": "Transfer rumors, news: Fernandes still looking for way out of Man United",
-   "link": "https://www.espn.com/soccer/story/_/id/50619950/transfer-rumors-news-fernandes-manchester-united"
-  },
-  {
-   "outlet": "The Guardian",
    "title": "Counter-terrorism police watching far-right group who pose as security guards",
    "link": "https://www.theguardian.com/uk-news/2026/nov/28/counter-terrorism-police-watching-far-right-group-who-pose-as-security-guards-british-security-uk"
   },
@@ -3843,11 +3517,6 @@
    "outlet": "IGN",
    "title": "Shrek 5 Teaser Reveals First Look at Updated Designs for Dragon and More Classic Characters",
    "link": "https://www.ign.com/articles/shrek-5-teaser-reveals-first-look-at-updated-designs-for-dragon-and-more-classic-characters"
-  },
-  {
-   "outlet": "The Independent",
-   "title": "Arsenal vs Man City betting offer: 50/1 on Arsenal to win to nil with Coral",
-   "link": "https://www.independent.co.uk/sport/arsenal-vs-man-city-betting-offer-free-bets-coral-2026-b3092632.html"
   },
   {
    "outlet": "BBC News",
@@ -3870,9 +3539,24 @@
    "link": "https://www.independent.co.uk/sport/rugby/rugby-union/wales-steve-tandy-japan-josh-adams-williams-b3093278.html"
   },
   {
+   "outlet": "ABC News",
+   "title": "Hackers got into the Air Force cloud computing system but critical parts not impacted",
+   "link": "https://abcnews.com/Technology/wireStory/hackers-air-force-cloud-computing-system-critical-parts-138501478"
+  },
+  {
    "outlet": "TheGamer",
    "title": "BioWare Website Saved By Mass Effect Fans Who Won\u2019t Let It Be \u201cErased\u201d",
    "link": "https://www.thegamer.com/bioware-official-studio-website-saved-mass-effect-fans/"
+  },
+  {
+   "outlet": "Rock Paper Shotgun",
+   "title": "Warframe is ready to welcome you to its second solar system, as its big free Tau update gets an early December release date",
+   "link": "https://www.rockpapershotgun.com/warframe-is-ready-to-welcome-you-to-its-second-solar-system-as-its-big-free-tau-update-gets-an-early-december-release-date"
+  },
+  {
+   "outlet": "Washington Examiner",
+   "title": "LA school district blocks Google\u2019s AI search on school devices and considers shutting down deal with company",
+   "link": "https://www.washingtonexaminer.com/policy/education/4816865/la-school-district-block-google-ai-search/"
   },
   {
    "outlet": "PC Gamer",
@@ -3935,6 +3619,11 @@
    "link": "https://www.pcgamer.com/games/grand-theft-auto/new-gta-6-money-glitch-stash-bag-dupe/"
   },
   {
+   "outlet": "The Independent",
+   "title": "New Zealand exploit familiar England flaw to gain Nations Championship revenge",
+   "link": "https://www.independent.co.uk/sport/rugby/rugby-union/england-new-zealand-result-score-all-blacks-nations-championship-b3093253.html"
+  },
+  {
    "outlet": "The Daily Caller",
    "title": "Argentina Bans Central Bank From Printing Money To Pay Its Bills",
    "link": "https://dailycaller.com/2026/11/28/argentina-javier-milei-vote-block-central-bank-printing-money-pay-government-bills"
@@ -3943,6 +3632,11 @@
    "outlet": "TheGamer",
    "title": "GTA 6's Jason And Lucia Actors Share Thank You Messages To Fans",
    "link": "https://www.thegamer.com/gta-6-jason-lucia-actors-share-thank-you-messages-nearly-a-decade/"
+  },
+  {
+   "outlet": "The Independent",
+   "title": "Relegation is coming for this embarrassment of a Manchester United team",
+   "link": "https://www.independent.co.uk/sport/football/man-utd-brentford-premier-league-result-relegation-pochettino-b3093281.html"
   },
   {
    "outlet": "The Globe and Mail",
@@ -3965,6 +3659,11 @@
    "link": "https://www.bbc.co.uk/sport/football/articles/c60rk07wp22vo?at_medium=RSS&at_campaign=rss"
   },
   {
+   "outlet": "Rock Paper Shotgun",
+   "title": "\"EA's always wanted everything to be a live service\": BioWare vet Mark Darrah on EA treating the Mass Effect dev as \"just an afterthought\"",
+   "link": "https://www.rockpapershotgun.com/eas-always-wanted-everything-to-be-a-live-service-bioware-vet-mark-darrah-on-ea-treating-the-mass-effect-dev-as-just-an-afterthought"
+  },
+  {
    "outlet": "The Independent",
    "title": "Flying Leeds achieve five-year Premier League first with win over Coventry",
    "link": "https://www.independent.co.uk/sport/football/leeds-coventry-premier-league-result-b3093263.html"
@@ -3985,19 +3684,9 @@
    "link": "https://www.france24.com/en/tv-shows/spotlight/20261128-pacman-of-the-french-presidential-race"
   },
   {
-   "outlet": "Al Jazeera",
-   "title": "Former minister arrested in Paraguay\u2019s latest Ueno Bank failure fallout",
-   "link": "https://www.aljazeera.com/news/2026/11/28/former-minister-arrested-in-paraguays-latest-ueno-bank-failure?traffic_source=rss"
-  },
-  {
    "outlet": "CBS Sports",
    "title": "Week 12 Fantasy Football sleepers start with Jaguars who could step up with Parker Washington injured",
    "link": "https://www.cbssports.com/fantasy/football/news/fantasy-football-2026-week-12-sleepers/"
-  },
-  {
-   "outlet": "BBC News",
-   "title": "Russell beats champion Antonelli to Qatar pole",
-   "link": "https://www.bbc.co.uk/sport/formula1/articles/ckz74rr521xpo?at_medium=RSS&at_campaign=rss"
   },
   {
    "outlet": "New York Post",
@@ -4085,11 +3774,6 @@
    "link": "https://www.cbssports.com/college-football/news/notre-dame-college-football-playoff-seed-bye-2026-bracket/"
   },
   {
-   "outlet": "New York Post",
-   "title": "Bondi Beach shooting survivor will return to site of terror attack to celebrate Hanukkah",
-   "link": "https://nypost.com/2026/11/28/us-news/bondi-beach-shooting-survivor-will-celebrate-hanukkah-at-site-of-terror-attack/"
-  },
-  {
    "outlet": "PBS News",
    "title": "South African citizen scientists uncover hidden urban world with hotels for solitary bees",
    "link": "https://www.pbs.org/newshour/science/south-african-citizen-scientists-uncover-hidden-urban-world-with-hotels-for-solitary-bees"
@@ -4120,19 +3804,9 @@
    "link": "https://thehill.com/homenews/campaign/6246240-dsa-ocasio-cortez-2028-potential-run/"
   },
   {
-   "outlet": "ESPN",
-   "title": "Agit Kabayel, Andy Cruz and Kenshiro Teraji headline six-fight title weekend",
-   "link": "https://www.espn.com/boxing/story/_/id/50546018/kabayel-cruz-teraji-boxing-fights-title"
-  },
-  {
    "outlet": "TechCrunch",
    "title": "Anthropic denies that Claude is \u2018trained to sabotage work\u2019",
    "link": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/"
-  },
-  {
-   "outlet": "New York Post",
-   "title": "Teen found dead in violent NYC juvenile lockup just 10 days after suffering brutal stabbing",
-   "link": "https://nypost.com/2026/11/28/us-news/boy-15-found-dead-at-brooklyns-crossroads-juvenile-center/"
   },
   {
    "outlet": "The Independent",
@@ -4143,11 +3817,6 @@
    "outlet": "The New York Times",
    "title": "Far-Right Vigilantes Have Inflamed France\u2019s Unrest, Officials Say",
    "link": "https://www.nytimes.com/2026/11/28/world/europe/france-right-gangs-unrest.html"
-  },
-  {
-   "outlet": "New York Post",
-   "title": "Shaken Manhattan Beach families reveal terror in the epicenter of large earthquake",
-   "link": "https://nypost.com/2026/11/28/us-news/manhattan-beach-residents-survey-shattered-homes-after-powerful-california-earthquake/"
   },
   {
    "outlet": "The New York Times",
@@ -4240,6 +3909,11 @@
    "link": "https://nypost.com/2026/11/28/us-news/virginia-football-coach-travis-turner-still-missing-one-year-after-vanishing/"
   },
   {
+   "outlet": "BBC Sport",
+   "title": "Russell looks to change 'rubbish' race performances",
+   "link": "https://www.bbc.co.uk/sport/formula1/articles/cm4gn96zpv81o?at_medium=RSS&at_campaign=rss"
+  },
+  {
    "outlet": "Polygon",
    "title": "Fortnite Officially Teases Its Biggest Live Event Yet with Surprise Guest",
    "link": "https://www.polygon.com/fortnite-out-of-time-event-teaser-captain-x-reveal/"
@@ -4263,6 +3937,11 @@
    "outlet": "BBC Sport",
    "title": "Slaughtneil 'dug deep into their souls' for victory",
    "link": "https://www.bbc.co.uk/sport/articles/c6dj1z2m8pvro?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "outlet": "NPR",
+   "title": "Taiwan's local elections could have big impact on geopolitics across the region",
+   "link": "https://www.npr.org/2026/11/28/nx-s1-6055631/taiwans-local-elections-could-have-big-impact-on-geopolitics-across-the-region"
   },
   {
    "outlet": "Kotaku",
@@ -4291,7 +3970,7 @@
   },
   {
    "outlet": "BBC Sport",
-   "title": "Selby, Williams and Wilson progress at UK Championship",
+   "title": "'Comedy of errors' as Selby wins UK Championship opener",
    "link": "https://www.bbc.co.uk/sport/snooker/articles/ckpqr55y9yj0o?at_medium=RSS&at_campaign=rss"
   },
   {
@@ -4335,16 +4014,6 @@
    "link": "https://www.independent.co.uk/news/world/americas/us-politics/trump-super-artificial-intelligence-fox-b3093332.html"
   },
   {
-   "outlet": "ESPN",
-   "title": "Men's Feast Week guide: Wichita State upsets UK, Louisville beats another top-15",
-   "link": "https://www.espn.com/mens-college-basketball/story/_/id/50575102/feast-week-matchups-analysis"
-  },
-  {
-   "outlet": "ESPN",
-   "title": "Women's Feast Week guide: Silva leads TCU to 10-0 start",
-   "link": "https://www.espn.com/womens-college-basketball/story/_/id/50513465/2026-womens-feast-week-thanksgiving-tournament-schedule"
-  },
-  {
    "outlet": "Rock Paper Shotgun",
    "title": "Subnautica 2 will be getting its first big update next week, introducing a leviathan that's too big for comfort, an amphibious mech suit and more",
    "link": "https://www.rockpapershotgun.com/subnautica-2-will-be-getting-its-first-big-update-next-week-introducing-a-leviathan-thats-too-big-for-comfort-an-amphibious-mech-suit-and-more"
@@ -4385,12 +4054,17 @@
    "link": "https://www.bbc.co.uk/sport/rugby-union/articles/cw987dn72d81o?at_medium=RSS&at_campaign=rss"
   },
   {
+   "outlet": "CBS Sports",
+   "title": "Carson Benge agrees to eight-year, $130 million extension as Mets lock up another young outfielder, per report",
+   "link": "https://www.cbssports.com/mlb/news/carson-benge-new-york-mets-contract-extension/"
+  },
+  {
    "outlet": "The Hill",
    "title": "Beshear floats Ossoff to replace Schumer as majority leader",
    "link": "https://thehill.com/homenews/senate/6246307-beshear-invokes-ossoff-senate-leader-race/"
   },
   {
-   "outlet": "BBC Sport",
+   "outlet": "BBC News",
    "title": "Kabayel stops injured Hysa to retain heavyweight title",
    "link": "https://www.bbc.co.uk/sport/boxing/articles/c60md4xz4r0eo?at_medium=RSS&at_campaign=rss"
   },
@@ -4398,11 +4072,6 @@
    "outlet": "Global News",
    "title": "Smith\u2019s pre-election plea for unity draws mixed reaction",
    "link": "https://globalnews.ca/news/12170359/smith-pre-election-unity-plea/"
-  },
-  {
-   "outlet": "The Guardian",
-   "title": "Bondi hero Ahmed al-Ahmed awarded highest civilian bravery honour",
-   "link": "https://www.theguardian.com/australia-news/2026/nov/29/bondi-hero-ahmed-al-ahmed-civilian-bravery-award-ntwnfb"
   },
   {
    "outlet": "BBC News",
@@ -4476,7 +4145,7 @@
   },
   {
    "outlet": "BBC News",
-   "title": "The Christmas menu 2026 makeover: From picky bits to pistachio tiramisu",
+   "title": "The Christmas menu 2026 makeover - from picky bits to pistachio tiramisu",
    "link": "https://www.bbc.co.uk/food/articles/cxe89zqpepvvo?at_medium=RSS&at_campaign=rss"
   },
   {
@@ -4500,11 +4169,6 @@
    "link": "https://www.bbc.co.uk/weather/articles/c9j3klnnv4kyo?at_medium=RSS&at_campaign=rss"
   },
   {
-   "outlet": "ESPN",
-   "title": "Palmeiras' triumph leaves South America wondering how to stop Brazil",
-   "link": "https://www.espn.com/soccer/story/_/id/50626687/palmeiras-copa-libertadores-brazil-dominance"
-  },
-  {
    "outlet": "ScienceDaily",
    "title": "Why damaged nerves struggle to heal may come down to a single protein",
    "link": "https://www.sciencedaily.com/releases/2026/11/261128005831.htm"
@@ -4523,6 +4187,11 @@
    "outlet": "New York Post",
    "title": "Minnesota Uber driver dies after lunatic strangles him, runs him over with his own car",
    "link": "https://nypost.com/2026/11/28/us-news/minnesota-uber-driver-dies-after-lunatic-strangles-him-runs-him-over-with-his-own-car/"
+  },
+  {
+   "outlet": "Push Square",
+   "title": "Iron Man PS5 Dev's Website Updated Before The Game Awards",
+   "link": "https://www.pushsquare.com/news/2026/11/iron-man-ps5-devs-website-updated-before-the-game-awards"
   },
   {
    "outlet": "PC Gamer",
@@ -4550,11 +4219,6 @@
    "link": "https://www.polygon.com/netflix-persona-tv-show-live-action/"
   },
   {
-   "outlet": "BBC News",
-   "title": "I can't picture myself getting married as a disabled woman",
-   "link": "https://www.bbc.co.uk/news/articles/crwy43ew9d27o?at_medium=RSS&at_campaign=rss"
-  },
-  {
    "outlet": "Washington Examiner",
    "title": "Ontario\u2019s Doug Ford calls for stronger self-defense laws after series of high-profile acts of violence",
    "link": "https://www.washingtonexaminer.com/news/world/4817023/ontario-doug-ford-stronger-self-defense-laws/"
@@ -4575,19 +4239,14 @@
    "link": "https://nypost.com/2026/11/28/us-news/south-bay-homeowners-survey-5-0-earthquake-wreckage/"
   },
   {
+   "outlet": "CBS Sports",
+   "title": "Texas lands No. 1 overall prospect Beckham Black as Longhorns continue recruiting momentum under Sean Miller",
+   "link": "https://www.cbssports.com/college-basketball/news/beckham-black-commitment-texas-longhorns-sean-miller-no-1-2027-recruting/"
+  },
+  {
    "outlet": "Fox News",
    "title": "Melee breaks out on the field after Penn State pulls off massive comeback over Maryland",
    "link": "https://www.foxnews.com/outkick-sports/melee-breaks-field-penn-state-pulls-massive-comeback-maryland"
-  },
-  {
-   "outlet": "New York Post",
-   "title": "Viral redheaded UCLA cheerleader helps honor Jim Hill before USC crushes Bruins",
-   "link": "https://nypost.com/2026/11/28/sports/viral-redheaded-ucla-cheerleader-helps-honor-jim-hill-before-usc-crushes-bruins/"
-  },
-  {
-   "outlet": "New York Post",
-   "title": "Giants still have everything in front of them after years of 10-game juncture being low point",
-   "link": "https://nypost.com/2026/11/28/sports/giants-still-have-everything-in-front-of-them-after-10-games/"
   },
   {
    "outlet": "The Straits Times",
@@ -4598,21 +4257,6 @@
    "outlet": "The Guardian",
    "title": "Greens could become Victoria\u2019s official opposition, leader says, as party doubles its numbers",
    "link": "https://www.theguardian.com/australia-news/2026/nov/29/greens-could-become-victoria-state-opposition-victorian-socialists-swing"
-  },
-  {
-   "outlet": "New York Post",
-   "title": "Steve Cohen\u2019s big moves setting up Mets for 2027 and beyond",
-   "link": "https://nypost.com/2026/11/28/sports/steve-cohens-big-moves-setting-up-mets-for-2027-and-beyond/"
-  },
-  {
-   "outlet": "BBC News",
-   "title": "Google halts 'illegal construction' of Belgian AI data centre",
-   "link": "https://www.bbc.co.uk/news/articles/c9m2jz4vnmreo?at_medium=RSS&at_campaign=rss"
-  },
-  {
-   "outlet": "New York Post",
-   "title": "Alex Vesia\u2019s wife posts cute announcement of $39M Mets deal and Dodgers fans are reeling",
-   "link": "https://nypost.com/2026/11/28/sports/alex-vesias-wife-posts-unique-announcement-of-39m-mets-deal-and-dodgers-fans-are-reeling/"
   },
   {
    "outlet": "New York Post",
@@ -4695,19 +4339,9 @@
    "link": "https://nypost.com/2026/11/28/sports/islanders-up-effort-in-win-over-flyers-that-still-had-sloppy-moments/"
   },
   {
-   "outlet": "ESPN",
-   "title": "Lakers taught important playoff lesson by Spurs: Co-stars matter",
-   "link": "https://www.espn.com/nba/story/_/id/50619806/lakers-spurs-luka-wemby-playoff-lesson-mvp"
-  },
-  {
    "outlet": "The Guardian",
    "title": "Coffee, office and photos with the police commissioner: Jess Wilson \u2018straight to work\u2019 after Victorian election win",
    "link": "https://www.theguardian.com/australia-news/2026/nov/29/coffee-office-and-photos-with-the-police-commissioner-jess-wilson-straight-to-work-after-victorian-election-win"
-  },
-  {
-   "outlet": "CBS News",
-   "title": "Father and son detectives team up to solve haunting cold case murder",
-   "link": "https://www.cbsnews.com/news/sarah-hunter-vermont-murder-david-morrison-48-hours/"
   },
   {
    "outlet": "ABC News",
@@ -4723,41 +4357,6 @@
    "outlet": "ABC News",
    "title": "Matas Buzelis scores 22 and makes go-ahead basket in final minute as Bulls beat Pacers 108-107",
    "link": "https://abcnews.com/Sports/wireStory/matas-buzelis-scores-22-makes-ahead-basket-final-138508221"
-  },
-  {
-   "outlet": "ABC News",
-   "title": "No. 7 Tennessee beats Vanderbilt 26-12, closing in on hosting a CFP game at Neyland",
-   "link": "https://abcnews.com/Sports/wireStory/7-tennessee-beats-vanderbilt-26-12-closing-hosting-138508220"
-  },
-  {
-   "outlet": "ABC News",
-   "title": "Marie-Anais\u2019 18 lead Abilene Christian past Dallas 106-62",
-   "link": "https://abcnews.com/Sports/wireStory/marie-anais-18-lead-abilene-christian-past-dallas-138508043"
-  },
-  {
-   "outlet": "ABC News",
-   "title": "Cooper's career-high 24 points leads Cal past Minnesota 66-54 handing Golden Gophers 1st loss",
-   "link": "https://abcnews.com/Sports/wireStory/coopers-career-high-24-points-leads-cal-past-138508040"
-  },
-  {
-   "outlet": "ABC News",
-   "title": "Kel\u2019el Ware scores career-high 30 points as the Bucks beat the Thunder 119-111",
-   "link": "https://abcnews.com/Sports/wireStory/kelel-ware-scores-career-high-30-points-bucks-138508039"
-  },
-  {
-   "outlet": "ABC News",
-   "title": "Backup QB Julian Dugger guides Washington State past San Diego State 20-14 in regular-season finale",
-   "link": "https://abcnews.com/Sports/wireStory/backup-qb-julian-dugger-guides-washington-state-past-138507855"
-  },
-  {
-   "outlet": "ABC News",
-   "title": "Jonathan Sanderson and Logan Duncomb score 15 apiece, Notre Dame beats Stonehill 70-51",
-   "link": "https://abcnews.com/Sports/wireStory/jonathan-sanderson-logan-duncomb-score-15-apiece-notre-138507854"
-  },
-  {
-   "outlet": "CBS News",
-   "title": "\"48 Hours\" show schedule",
-   "link": "https://www.cbsnews.com/48-hours/episode-schedule/"
   },
   {
    "outlet": "New York Post",
@@ -4786,6 +4385,11 @@
   },
   {
    "outlet": "New York Post",
+   "title": "Auburn likely gives fatal blow to Alabama\u2019s CFP hopes with upset in Iron Bowl classic",
+   "link": "https://nypost.com/2026/11/28/sports/auburn-likely-gives-fatal-blow-to-alabamas-cfp-hopes-with-upset-in-iron-bowl-classic/"
+  },
+  {
+   "outlet": "New York Post",
    "title": "St. John\u2019s needs to pass another key test before Big East schedule begins",
    "link": "https://nypost.com/2026/11/28/sports/st-johns-needs-to-pass-another-key-tests-before-big-east-schedule-begins/"
   },
@@ -4798,26 +4402,6 @@
    "outlet": "New York Post",
    "title": "Tot dies during routine dental work after unapproved anesthesia: suit",
    "link": "https://nypost.com/2026/11/29/us-news/tot-dies-during-routine-dental-work-after-unapproved-anesthesia-suit/"
-  },
-  {
-   "outlet": "CBS Sports",
-   "title": "Tomorrow's Top 25 Today: Alabama falls from top 10 as Auburn, Washington enter college football rankings",
-   "link": "https://www.cbssports.com/college-football/news/college-football-rankings-tomorrows-top-25-week-14-2026/"
-  },
-  {
-   "outlet": "ESPN",
-   "title": "Riley touts USC after routing UCLA: 'I don't believe there's 12 better teams'",
-   "link": "https://www.espn.com/college-football/story/_/id/50627172/usc-beats-rival-ucla-ending-magical-run-bruins-rout"
-  },
-  {
-   "outlet": "ESPN",
-   "title": "\ud83d\udc14 Michigan's Chick-fil-A meals catch fire after Ohio State blowout",
-   "link": "https://www.espn.com/college-football/story/_/id/50626144/michigan-chick-fil-fire-ohio-state-blowout"
-  },
-  {
-   "outlet": "ESPN",
-   "title": "Hellebuyck finally faces Jets for first time, backstops Devils' 2-1 win",
-   "link": "https://www.espn.com/nhl/story/_/id/50628980/hellebuyck-faces-jets-first-backstops-devils-win"
   },
   {
    "outlet": "BBC News",
@@ -4865,11 +4449,6 @@
    "link": "https://www.euronews.com/2026/11/29/book-a-botel-stay-in-europe-10-of-the-best-boat-hotels"
   },
   {
-   "outlet": "BBC News",
-   "title": "Harsh winter in Europe could drive energy prices 'even higher', agency boss warns",
-   "link": "https://www.bbc.co.uk/news/articles/cm3vgznnkdqdo?at_medium=RSS&at_campaign=rss"
-  },
-  {
    "outlet": "Euronews",
    "title": "Tens of thousands rally in Georgia to demand return to EU path",
    "link": "https://www.euronews.com/2026/11/29/tens-of-thousands-rally-in-georgia-to-demand-return-to-eu-path"
@@ -4885,7 +4464,7 @@
    "link": "https://www.nytimes.com/2026/11/29/world/asia/india-youth-jobs-exams-protests-jharkhand.html"
   },
   {
-   "outlet": "BBC News",
+   "outlet": "BBC Sport",
    "title": "Derby day arrives as Liverpool find belief again with Iraola",
    "link": "https://www.bbc.co.uk/sport/football/articles/cmn4k7vdqx4vo?at_medium=RSS&at_campaign=rss"
   },
@@ -4903,6 +4482,11 @@
    "outlet": "ABC News",
    "title": "No. 25 Louisville routs Creighton 96-69 to win the Players Era 16 title",
    "link": "https://abcnews.com/Sports/wireStory/25-louisville-routs-creighton-96-69-win-players-138509984"
+  },
+  {
+   "outlet": "ABC News",
+   "title": "No. 12 Indiana gets the breaks it needs to survive the waiting game and return to Big Ten title game",
+   "link": "https://abcnews.com/Sports/wireStory/12-indiana-gets-breaks-survive-waiting-game-return-138509894"
   },
   {
    "outlet": "ABC News",
@@ -4955,14 +4539,154 @@
    "link": "https://abcnews.com/Sports/wireStory/rockets-rout-short-handed-76ers-131-93-alperen-138508672"
   },
   {
+   "outlet": "CBS Sports",
+   "title": "College football Week 13 overreactions: Kalen DeBoer's Alabama honeymoon is officially over",
+   "link": "https://www.cbssports.com/college-football/news/college-football-overreactions-week-13-kalen-deboer-alabama-honeymoon-over/"
+  },
+  {
    "outlet": "BBC News",
    "title": "Arsenal v Man City: The title showdown that probably doesn't matter",
    "link": "https://www.bbc.co.uk/sport/football/articles/ck9q8yj9893do?at_medium=RSS&at_campaign=rss"
   },
   {
+   "outlet": "New York Post",
+   "title": "North Carolina driver yanked out of home by police after flashing lights to warn motorists of parked cop",
+   "link": "https://nypost.com/2026/11/29/us-news/north-carolina-driver-hailey-brown-arrested-after-flashing-car-lights-to-warn-motorists-of-parked-cop/"
+  },
+  {
+   "outlet": "BBC News",
+   "title": "Harsh winter in Europe could drive energy prices 'even higher', agency boss warns",
+   "link": "https://www.bbc.co.uk/news/articles/cm3vgznnkdqdo?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "outlet": "The Guardian",
+   "title": "Teachers\u2019 pensions stopped as transfer to new administrator unleashes chaos",
+   "link": "https://www.theguardian.com/money/2026/nov/29/teachers-pensions-stopped-new-administrator-england-wales-scheme-chaos-tata"
+  },
+  {
+   "outlet": "The Guardian",
+   "title": "\u2018Historic moment\u2019 as Europe to decide on continent\u2019s first human space programme",
+   "link": "https://www.theguardian.com/science/2026/nov/29/europe-continents-first-human-space-programme-esa-nasa"
+  },
+  {
+   "outlet": "CBS Sports",
+   "title": "Tomorrow's Top 25 Today: Alabama falls from top 10 as Auburn, Washington enter college football rankings",
+   "link": "https://www.cbssports.com/college-football/news/college-football-rankings-tomorrows-top-25-week-14-2026/"
+  },
+  {
+   "outlet": "The Independent",
+   "title": "The ICC came up short in vetting judicial candidates, AP reporting finds",
+   "link": "https://www.independent.co.uk/news/world/europe/netherlands-icc-washington-two-united-states-b3093372.html"
+  },
+  {
    "outlet": "ABC News",
-   "title": "Zelenskyy urges the US to pressure Putin, calling Trump\u2019s 'my friend' remark strange",
-   "link": "https://abcnews.com/International/wireStory/zelenskyy-urges-us-pressure-putin-calling-trumps-friend-138478386"
+   "title": "Murphy, Reichle help Oregon State close out regular season with 38-10 romp over Fresno State",
+   "link": "https://abcnews.com/Sports/wireStory/murphy-reichle-oregon-state-close-regular-season-38-138510445"
+  },
+  {
+   "outlet": "ABC News",
+   "title": "McCae Hillstead throws for 326 yards and a TD, Utah State beats Texas State 37-31",
+   "link": "https://abcnews.com/Sports/wireStory/mccae-hillstead-throws-326-yards-td-utah-state-138510444"
+  },
+  {
+   "outlet": "ABC News",
+   "title": "Dallas blows 2-goal lead, beats Portland 5-3 in penalty shootout to sweep first-round series",
+   "link": "https://abcnews.com/Sports/wireStory/dallas-blows-2-goal-lead-beats-portland-5-138510443"
+  },
+  {
+   "outlet": "ABC News",
+   "title": "Leon Draisaitl scores overtime goal to lift Edmonton Oilers to 3-2 win over Seattle Kraken",
+   "link": "https://abcnews.com/Sports/wireStory/leon-draisaitl-scores-overtime-goal-lift-edmonton-oilers-138510349"
+  },
+  {
+   "outlet": "ABC News",
+   "title": "Dimas hits 50-yard field goal as time expires and No. 17 Houston stuns Baylor 30-27",
+   "link": "https://abcnews.com/Sports/wireStory/dimas-hits-50-yard-field-goal-time-expires-138510258"
+  },
+  {
+   "outlet": "CBS News",
+   "title": "\"48 Hours\" show schedule",
+   "link": "https://www.cbsnews.com/48-hours/episode-schedule/"
+  },
+  {
+   "outlet": "CBS News",
+   "title": "Father and son detectives team up to solve haunting cold case murder",
+   "link": "https://www.cbsnews.com/news/sarah-hunter-vermont-murder-david-morrison-48-hours/"
+  },
+  {
+   "outlet": "New York Post",
+   "title": "Mikel Brown Jr.\u2019s now freed up to play back-to-back games for Nets",
+   "link": "https://nypost.com/2026/11/29/sports/mikel-brown-jr-s-now-freed-up-to-play-back-to-back-games-for-nets/"
+  },
+  {
+   "outlet": "BBC News",
+   "title": "How to cut the cost of Christmas, from dinners to days out",
+   "link": "https://www.bbc.co.uk/news/articles/cqn70d8n50jxo?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "outlet": "New York Post",
+   "title": "Thanksgiving flight disruptions could persist through Tuesday with 50,000-plus daily flights ahead",
+   "link": "https://nypost.com/2026/11/29/us-news/thanksgiving-flight-delays-could-persist-through-tuesday-transportation-secretary-sean-duffy-warns/"
+  },
+  {
+   "outlet": "Al Jazeera",
+   "title": "Alaves defeat Real Madrid 2-1 as Jude Bellingham is sent off in La Liga",
+   "link": "https://www.aljazeera.com/sports/2026/11/29/real-madrid-defeated-by-alaves-2-1-as-jude-bellingham-is-sent-off-in-la?traffic_source=rss"
+  },
+  {
+   "outlet": "New York Post",
+   "title": "Giants need to take care of business vs. Colts \u2014 no excuses",
+   "link": "https://nypost.com/2026/11/29/sports/giants-need-to-take-care-of-business-against-the-colts-no-excuses/"
+  },
+  {
+   "outlet": "BBC News",
+   "title": "Independent shops pin hopes on Christmas events",
+   "link": "https://www.bbc.co.uk/news/articles/ckregvpv2de5o?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "outlet": "ABC News",
+   "title": "Nicolai von Dellingshausen holds his nerve to win Australian PGA title",
+   "link": "https://abcnews.com/Sports/wireStory/nicolai-von-dellingshausen-holds-nerve-win-australian-pga-138510632"
+  },
+  {
+   "outlet": "ABC News",
+   "title": "Olvera-Harle kicks a 43-yard FG with 8 seconds left, Hawaii beats Sacramento State 16-13",
+   "link": "https://abcnews.com/Sports/wireStory/olvera-harle-kicks-43-yard-fg-8-seconds-138510542"
+  },
+  {
+   "outlet": "New York Post",
+   "title": "Jets, Aaron Glenn have chance to end some frustrating milestones",
+   "link": "https://nypost.com/2026/11/29/sports/jets-aaron-glenn-have-chance-to-end-some-frustrating-milestones/"
+  },
+  {
+   "outlet": "New York Post",
+   "title": "Why NBA Cup elimination may be best thing for Knicks",
+   "link": "https://nypost.com/2026/11/29/sports/why-nba-cup-elimination-may-be-best-thing-for-knicks/"
+  },
+  {
+   "outlet": "New York Post",
+   "title": "ICE agent Gregory Morgan faces 6 years in prison in case that could open \u2018floodgates\u2019 for prosecutions, lawyers warn",
+   "link": "https://nypost.com/2026/11/29/us-news/ice-agent-gregory-morgan-faces-six-years-in-prison-in-case-that-could-open-floodgates-for-prosecutions-lawyers-warn/"
+  },
+  {
+   "outlet": "Al Jazeera",
+   "title": "Qatar GP: Russell on pole ahead of frustrated Mercedes teammate Antonelli",
+   "link": "https://www.aljazeera.com/sports/2026/11/29/qatar-gp-russell-on-pole-ahead-of-frustrated-mercedes-teammate-antonelli?traffic_source=rss"
+  },
+  {
+   "outlet": "The Independent",
+   "title": "Inside the mind games that will decide Arsenal v Man City",
+   "link": "https://www.independent.co.uk/sport/football/arsenal-man-city-mikel-arteta-david-raya-maresca-b3091973.html"
+  },
+  {
+   "outlet": "The Independent",
+   "title": "How Arsenal can expose Man City\u2019s clear weakness to tighten grip on title",
+   "link": "https://www.independent.co.uk/sport/football/man-city-arsenal-enzo-fernandez-declan-rice-bruno-guimaraes-b3091581.html"
+  },
+  {
+   "outlet": "The Independent",
+   "title": "How Liverpool finally unlocked Alexander Isak to solve big problem",
+   "link": "https://www.independent.co.uk/sport/football/alexander-isak-liverpool-everton-merseyside-derby-iraola-b3092939.html"
   },
   {
    "outlet": "New York Post",
@@ -4980,6 +4704,11 @@
    "link": "https://www.bbc.co.uk/news/articles/cvwy08g70ldko?at_medium=RSS&at_campaign=rss"
   },
   {
+   "outlet": "The Straits Times",
+   "title": "Vote in Spain may oust a hero of the global left",
+   "link": "https://www.straitstimes.com/world/europe/vote-in-spain-may-oust-a-hero-of-the-global-left"
+  },
+  {
    "outlet": "CBC News",
    "title": "Melania Trump says she helped another group of children return to Ukraine. The reality is more complicated",
    "link": "https://www.cbc.ca/news/world/ukraine-russia-children-return-9.7438984?cmp=rss"
@@ -4995,19 +4724,19 @@
    "link": "https://www.latimes.com/politics/story/2026-11-28/supreme-court-at-crossroads-over-gun-rights-assault-weapons"
   },
   {
+   "outlet": "The Guardian",
+   "title": "Google told to cease building Belgian datacentre over lack of planning permit",
+   "link": "https://www.theguardian.com/world/2026/nov/27/belgian-authorities-order-google-to-halt-datacentre-construction-over-lack-of-permits"
+  },
+  {
    "outlet": "The Independent",
-   "title": "Relegation is coming for this embarrassment of a Manchester United team",
-   "link": "https://www.independent.co.uk/sport/football/man-utd-brentford-premier-league-result-relegation-pochettino-b3093281.html"
+   "title": "Arsenal vs Man City betting offer: 50/1 on Arsenal to win to nil with Coral",
+   "link": "https://www.independent.co.uk/sport/arsenal-vs-man-city-betting-offer-free-bets-coral-2026-b3092632.html"
   },
   {
    "outlet": "Washington Examiner",
    "title": "Blue-state governor tells constituents to set up Trump Accounts for their children",
    "link": "https://www.washingtonexaminer.com/policy/economy/4817028/blue-state-governor-set-up-trump-accounts/"
-  },
-  {
-   "outlet": "New York Post",
-   "title": "UCLA backs into Big Ten title game with a massive assist",
-   "link": "https://nypost.com/2026/11/28/sports/ucla-backs-into-big-ten-title-game-with-huge-assist/"
   }
  ]
 }
