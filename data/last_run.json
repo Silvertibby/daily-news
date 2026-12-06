@@ -1,53 +1,53 @@
 {
  "stats": {
-  "generated_utc": "2026-12-06T02:17:00.723806+00:00",
+  "generated_utc": "2026-12-06T04:58:14.481854+00:00",
   "edition": "2026-12-05",
-  "items_considered": 1083,
+  "items_considered": 995,
   "excluded_opinion_or_nonnews": {
-   "question-headline": 29,
-   "url": 122,
+   "question-headline": 28,
+   "url": 107,
    "title-label": 5,
-   "non-news": 88,
-   "live-or-takeaways": 14,
+   "non-news": 89,
+   "live-or-takeaways": 11,
    "stale-url-date": 1,
    "byline-analysis": 5,
-   "category": 11,
+   "category": 8,
    "curation": 0
   },
-  "excluded_total": 275,
-  "clusters": 759,
-  "published": 67,
-  "dropped_single_source": 677,
-  "dropped_anonymous_or_weak": 10,
-  "dropped_by_curation": 3,
-  "dropped_no_agreement": 14,
-  "x_posts_used": 6,
+  "excluded_total": 254,
+  "clusters": 698,
+  "published": 66,
+  "dropped_single_source": 618,
+  "dropped_anonymous_or_weak": 7,
+  "dropped_by_curation": 4,
+  "dropped_no_agreement": 15,
+  "x_posts_used": 7,
   "x_posts_rejected": [],
-  "x_sources_on_page": 6,
-  "cards_with_x": 4,
-  "videos_on_page": 3,
-  "videos_youtube": 1,
+  "x_sources_on_page": 7,
+  "cards_with_x": 5,
+  "videos_on_page": 2,
+  "videos_youtube": 0,
   "videos_x": 2,
   "top": 6,
   "sections": {
-   "tech": 8,
-   "world": 30,
+   "tech": 9,
+   "world": 27,
    "science": 1,
    "health": 3,
-   "gaming": 10,
-   "sports": 7,
+   "gaming": 8,
+   "sports": 10,
    "more": 2
   },
   "sections_including_front": {
-   "tech": 8,
-   "world": 36,
+   "tech": 9,
+   "world": 33,
    "science": 1,
    "health": 3,
-   "gaming": 10,
-   "sports": 7,
+   "gaming": 8,
+   "sports": 10,
    "more": 2
   },
-  "cross_spectrum": 15,
+  "cross_spectrum": 12,
   "feeds_failed": [
    {
     "outlet": "The Independent",
@@ -56,23 +56,15 @@
     "error": "no entries",
     "entries": 0,
     "kept": 0
-   },
-   {
-    "outlet": "ESPN",
-    "url": "https://www.espn.com/espn/rss/news",
-    "section": "sports",
-    "error": "HTTP 202",
-    "entries": 0,
-    "kept": 0
    }
   ],
-  "feeds_ok": 117,
+  "feeds_ok": 118,
   "feeds_total": 119
  },
  "published": [
   {
    "id": "029d19c889",
-   "headline": "US Army executes Fort Hood shooter Nidal Hasan by firing squad",
+   "headline": "U.S. military executes Fort Hood shooter by firing squad",
    "summary": "",
    "section": "world",
    "independent_sources": 19,
@@ -81,39 +73,6 @@
    "tech_boost": 0.0,
    "video": null,
    "sources": [
-    {
-     "outlet": "The Daily Wire",
-     "org": "Daily Wire",
-     "lean": "right",
-     "title": "SCOTUS Rules On Last-Minute Bid To Spare Fort Hood Terrorist From Firing Squad",
-     "link": "https://www.dailywire.com/news/scotus-rules-on-last-minute-bid-to-spare-fort-hood-terrorist-from-firing-squad",
-     "when": "2026-12-04T14:32:43+00:00",
-     "kind": "rss",
-     "official": false,
-     "xkind": null
-    },
-    {
-     "outlet": "The Daily Wire",
-     "org": "Daily Wire",
-     "lean": "right",
-     "title": "SCOTUS Rejects Last-Minute Plea From Fort Hood Terrorist Before Scheduled Execution",
-     "link": "https://www.dailywire.com/news/scotus-rejects-fort-hood-terrorist-again-minutes-before-scheduled-execution",
-     "when": "2026-12-05T13:02:45+00:00",
-     "kind": "rss",
-     "official": false,
-     "xkind": null
-    },
-    {
-     "outlet": "The Daily Wire",
-     "org": "Daily Wire",
-     "lean": "right",
-     "title": "Army Firing Squad Executes Muslim Fort Hood Terrorist",
-     "link": "https://www.dailywire.com/news/army-firing-squad-executes-muslim-fort-hood-terrorist",
-     "when": "2026-12-05T13:22:50+00:00",
-     "kind": "rss",
-     "official": false,
-     "xkind": null
-    },
     {
      "outlet": "The Globe and Mail",
      "org": "Globe and Mail",
@@ -269,45 +228,34 @@
      "xkind": null
     },
     {
+     "outlet": "The Daily Wire",
+     "org": "Daily Wire",
+     "lean": "right",
+     "title": "SCOTUS Rejects Last-Minute Plea From Fort Hood Terrorist Before Scheduled Execution",
+     "link": "https://www.dailywire.com/news/scotus-rejects-fort-hood-terrorist-again-minutes-before-scheduled-execution",
+     "when": "2026-12-05T13:02:45+00:00",
+     "kind": "rss",
+     "official": false,
+     "xkind": null
+    },
+    {
+     "outlet": "The Daily Wire",
+     "org": "Daily Wire",
+     "lean": "right",
+     "title": "Army Firing Squad Executes Muslim Fort Hood Terrorist",
+     "link": "https://www.dailywire.com/news/army-firing-squad-executes-muslim-fort-hood-terrorist",
+     "when": "2026-12-05T13:22:50+00:00",
+     "kind": "rss",
+     "official": false,
+     "xkind": null
+    },
+    {
      "outlet": "PBS News",
      "org": "Associated Press",
      "lean": "lean-left",
      "title": "Firing squad executes former Army Maj. Nidal Hasan at Fort Hood, where he killed 13 people",
      "link": "https://www.pbs.org/newshour/nation/army-firing-squad-is-set-to-execute-nidal-hasan-for-fatally-shooting-13-at-fort-hood",
      "when": "2026-12-05T15:52:19+00:00",
-     "kind": "rss",
-     "official": false,
-     "xkind": null
-    },
-    {
-     "outlet": "Washington Examiner",
-     "org": "Clarity Media",
-     "lean": "right",
-     "title": "Nidal Hasan lawyers appeal to Supreme Court to stay execution",
-     "link": "https://www.washingtonexaminer.com/news/supreme-court/4824299/nidal-hasan-lawyer-appeal-supreme-court-stay-execution/",
-     "when": "2026-12-05T17:31:14+00:00",
-     "kind": "rss",
-     "official": false,
-     "xkind": null
-    },
-    {
-     "outlet": "Washington Examiner",
-     "org": "Clarity Media",
-     "lean": "right",
-     "title": "Army executes Fort Hood shooter Nidal Hasan, the first military execution in 65 years",
-     "link": "https://www.washingtonexaminer.com/policy/defense/4823622/army-execute-nidal-hasan-first-military-execution-65-years/",
-     "when": "2026-12-05T19:28:33+00:00",
-     "kind": "rss",
-     "official": false,
-     "xkind": null
-    },
-    {
-     "outlet": "Washington Examiner",
-     "org": "Clarity Media",
-     "lean": "right",
-     "title": "Witnesses recount execution of Fort Hood shooter Nidal Hasan",
-     "link": "https://www.washingtonexaminer.com/news/crime/4824373/witnesses-recount-execution-fort-hood-shooter-nidal-hasan/",
-     "when": "2026-12-06T02:15:09+00:00",
      "kind": "rss",
      "official": false,
      "xkind": null
@@ -330,6 +278,39 @@
      "title": "Fort Hood shooter Nidal Hasan executed by firing squad",
      "link": "https://thehill.com/homenews/administration/6260650-nidal-hasan-executed-fort-hood/",
      "when": "2026-12-05T19:27:46+00:00",
+     "kind": "rss",
+     "official": false,
+     "xkind": null
+    },
+    {
+     "outlet": "The Hill",
+     "org": "Nexstar",
+     "lean": "center",
+     "title": "Fort Hood shooter's attorney calls execution a 'barbaric and politicized spectacle'",
+     "link": "https://thehill.com/homenews/administration/6261761-fort-hood-attorney-barbaric/",
+     "when": "2026-12-06T02:22:31+00:00",
+     "kind": "rss",
+     "official": false,
+     "xkind": null
+    },
+    {
+     "outlet": "Washington Examiner",
+     "org": "Clarity Media",
+     "lean": "right",
+     "title": "Army executes Fort Hood shooter Nidal Hasan, the first military execution in 65 years",
+     "link": "https://www.washingtonexaminer.com/policy/defense/4823622/army-execute-nidal-hasan-first-military-execution-65-years/",
+     "when": "2026-12-05T19:28:33+00:00",
+     "kind": "rss",
+     "official": false,
+     "xkind": null
+    },
+    {
+     "outlet": "Washington Examiner",
+     "org": "Clarity Media",
+     "lean": "right",
+     "title": "Witnesses recount execution of Fort Hood shooter Nidal Hasan",
+     "link": "https://www.washingtonexaminer.com/news/crime/4824373/witnesses-recount-execution-fort-hood-shooter-nidal-hasan/",
+     "when": "2026-12-06T02:15:09+00:00",
      "kind": "rss",
      "official": false,
      "xkind": null
@@ -429,7 +410,7 @@
    "headline": "MI6 chief warns of 'catastrophic risks' from AI and urges crisis hotlines and pre-release testing",
    "summary": "The head of Britain's MI6 spy agency said AI and rapid technological change bring unprecedented danger, called for international crisis hotlines including with China, and for AI systems to be tested before release.",
    "section": "tech",
-   "independent_sources": 13,
+   "independent_sources": 12,
    "agreement": 0.57,
    "cross_spectrum": true,
    "tech_boost": 1.5,
@@ -588,17 +569,6 @@
      "kind": "rss",
      "official": false,
      "xkind": null
-    },
-    {
-     "outlet": "The New York Times",
-     "org": "New York Times",
-     "lean": "lean-left",
-     "title": "Global Conflicts Are Merging, Making Them Harder to End, U.K. Spy Chief Says",
-     "link": "https://www.nytimes.com/2026/12/05/world/europe/mi6-chief-russia-iran-conflicts.html",
-     "when": "2026-12-05T23:31:49+00:00",
-     "kind": "rss",
-     "official": false,
-     "xkind": null
     }
    ]
   },
@@ -608,7 +578,7 @@
    "summary": "OpenAI and Anthropic published a joint statement on recent advances in cryptography. Both companies say their AI models helped find weaknesses in some widely used ways of protecting data, and that they are speeding up the move to stronger encryption.",
    "section": "tech",
    "independent_sources": 12,
-   "agreement": 0.62,
+   "agreement": 0.61,
    "cross_spectrum": true,
    "tech_boost": 1.5,
    "video": null,
@@ -874,7 +844,7 @@
      "lean": "lean-left",
      "title": "Insurgents Kill 8 Hostages in Attack on Mining Project in Pakistan",
      "link": "https://www.nytimes.com/2026/12/04/world/asia/insurgents-pakistan-balochistan-attack-mine.html",
-     "when": "2026-12-05T22:08:10+00:00",
+     "when": "2026-12-05T22:08:11+00:00",
      "kind": "rss",
      "official": false,
      "xkind": null
@@ -885,7 +855,7 @@
      "lean": "center",
      "title": "Three foreigners among eight killed in militant attack on Pakistan mine",
      "link": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss",
-     "when": "2026-12-05T23:09:51+00:00",
+     "when": "2026-12-06T03:21:21+00:00",
      "kind": "rss",
      "official": false,
      "xkind": null
@@ -953,7 +923,7 @@
    "summary": "",
    "section": "world",
    "independent_sources": 9,
-   "agreement": 0.68,
+   "agreement": 0.67,
    "cross_spectrum": true,
    "tech_boost": 0.0,
    "video": null,
@@ -1031,17 +1001,6 @@
      "title": "Luigi Mangione says he's 'not a hero,' apologizes for killing UnitedHealthcare CEO",
      "link": "https://www.pbs.org/newshour/nation/luigi-mangione-says-hes-not-a-hero-apologizes-for-killing-unitedhealthcare-ceo",
      "when": "2026-12-05T18:22:37+00:00",
-     "kind": "rss",
-     "official": false,
-     "xkind": null
-    },
-    {
-     "outlet": "Al Jazeera",
-     "org": "Associated Press",
-     "lean": "lean-left",
-     "title": "Luigi Mangione says he\u2019s \u2018not a hero\u2019 as he requests 25 year jail sentence",
-     "link": "https://www.aljazeera.com/news/2026/12/5/luigi-mangione-says-hes-not-a-hero-as-he-requests-25-year-jail-sentence?traffic_source=rss",
-     "when": "2026-12-05T19:35:28+00:00",
      "kind": "rss",
      "official": false,
      "xkind": null
@@ -1164,7 +1123,7 @@
      "lean": "lean-left",
      "title": "Downing of U.S. fighter jet under investigation as friendly fire incident",
      "link": "https://www.cbsnews.com/news/f-16-downed-strait-of-hormuz-pilot-rescued-iran/",
-     "when": "2026-12-05T22:49:08+00:00",
+     "when": "2026-12-05T22:49:00+00:00",
      "kind": "rss",
      "official": false,
      "xkind": null
@@ -1227,243 +1186,11 @@
    ]
   },
   {
-   "id": "ad72688bc3",
-   "headline": "Nvidia CEO Jensen Huang said 'I do not recall' or 'I don't know' more than 200 times in closed-door House interview",
-   "summary": "Transcript of Huang's December 1 interview with two House committees, released Friday, shows him repeatedly saying he did not recall or did not know, including on export controls and China. Nvidia has not disputed the transcript.",
-   "section": "tech",
-   "independent_sources": 8,
-   "agreement": 0.71,
-   "cross_spectrum": false,
-   "tech_boost": 1.5,
-   "video": {
-    "kind": "youtube",
-    "id": "xIQnopS8YyE",
-    "title": "Nvidia CEO Jensen Huang says his relationship with Alice Huang started in late 2024",
-    "channel": "The Straits Times",
-    "via": "The Straits Times",
-    "channel_role": "source",
-    "ratio": 0.56
-   },
-   "sources": [
-    {
-     "outlet": "The Straits Times",
-     "org": "Associated Press",
-     "lean": "center",
-     "title": "Jensen Huang said \u2018I do not recall\u2019 138 times and \u2018I don\u2019t know\u2019 122 times during testimony",
-     "link": "https://www.straitstimes.com/world/united-states/jensen-huang-said-i-do-not-recall-138-times-and-i-dont-know-122-times-during-testimony",
-     "when": "2026-12-05T01:15:00+00:00",
-     "kind": "rss",
-     "official": false,
-     "xkind": null
-    },
-    {
-     "outlet": "PBS News",
-     "org": "Associated Press",
-     "lean": "lean-left",
-     "title": "Nvidia CEO Huang said he did not know or could not recall more than 200 times in private interview",
-     "link": "https://www.pbs.org/newshour/politics/nvidia-ceo-huang-said-he-did-not-know-or-could-not-recall-more-than-200-times-in-private-interview",
-     "when": "2026-12-05T15:42:04+00:00",
-     "kind": "rss",
-     "official": false,
-     "xkind": null
-    },
-    {
-     "outlet": "BBC News",
-     "org": "BBC",
-     "lean": "center",
-     "title": "Huang said 'I do not recall' and 'I don't know' more than 250 times in closed-door testimony",
-     "link": "https://www.bbc.co.uk/news/articles/c3zxv7r15wpno?at_medium=RSS&at_campaign=rss",
-     "when": "2026-12-05T03:44:06+00:00",
-     "kind": "rss",
-     "official": false,
-     "xkind": null
-    },
-    {
-     "outlet": "NPR",
-     "org": "NPR",
-     "lean": "lean-left",
-     "title": "Nvidia's Huang said 'I do not recall' 138 times when questioned by the House",
-     "link": "https://www.npr.org/2026/12/04/nx-s1-6066030/jensen-huang-nvidia-house-testimony",
-     "when": "2026-12-05T03:49:54+00:00",
-     "kind": "rss",
-     "official": false,
-     "xkind": null
-    },
-    {
-     "outlet": "Gizmodo",
-     "org": "Keleops",
-     "lean": "lean-left",
-     "title": "If You Took a Shot Every Time Jensen Huang Said \u2018I Do Not Recall\u2019 to Congress, You\u2019d Be Dead Before Lunch",
-     "link": "https://gizmodo.com/if-you-took-a-shot-every-time-jensen-huang-said-i-do-not-recall-to-congress-youd-be-dead-before-lunch-2000849447",
-     "when": "2026-12-05T04:39:15+00:00",
-     "kind": "rss",
-     "official": false,
-     "xkind": null
-    },
-    {
-     "outlet": "Sky News",
-     "org": "Comcast",
-     "lean": "center",
-     "title": "Jensen Huang said 'I don't know' more than 100 times in closed-door testimony",
-     "link": "https://news.sky.com/story/jensen-huang-said-i-dont-know-more-than-100-times-in-closed-door-us-government-interview-13620164",
-     "when": "2026-12-05T07:21:00+00:00",
-     "kind": "rss",
-     "official": false,
-     "xkind": null
-    },
-    {
-     "outlet": "CNBC",
-     "org": "Comcast",
-     "lean": "center",
-     "title": "Nvidia CEO Huang told House lawmakers he couldn\u2019t recall key details about Megaspeed, closed-hearing transcripts show",
-     "link": "https://www.cnbc.com/2026/12/05/nvidia-ceo-huang-said-he-couldnt-recall-key-details-about-megaspeed.html",
-     "when": "2026-12-05T13:52:30+00:00",
-     "kind": "rss",
-     "official": false,
-     "xkind": null
-    },
-    {
-     "outlet": "The Next Web",
-     "org": "TNW",
-     "lean": "center",
-     "title": "Jensen Huang said \u2018I do not recall\u2019 138 times, House transcript shows",
-     "link": "https://thenextweb.com/news/jensen-huang-transcript-house-138-times-do-not-recall",
-     "when": "2026-12-05T16:42:52+00:00",
-     "kind": "rss",
-     "official": false,
-     "xkind": null
-    },
-    {
-     "outlet": "TechCrunch",
-     "org": "Yahoo",
-     "lean": "center",
-     "title": "Jensen Huang does not recall",
-     "link": "https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall/",
-     "when": "2026-12-05T16:45:11+00:00",
-     "kind": "rss",
-     "official": false,
-     "xkind": null
-    },
-    {
-     "outlet": "Select Committee on China on X (@ChinaSelect)",
-     "org": "U.S. House Select Committee on the CCP",
-     "lean": "na",
-     "title": "Today, Select Committee Chairman @RepMoolenaar and @HouseForeignGOP Chairman @RepBrianMast released the transcript of the December 1 transcribed interview with NVIDIA CEO Jensen Huang, conducted under oath before the Chairmen and Ranking Members of both committees.",
-     "link": "https://x.com/ChinaSelect/status/2129025538693960016",
-     "when": "2026-12-05T01:30:18+00:00",
-     "kind": "x",
-     "official": true,
-     "xkind": "official"
-    }
-   ]
-  },
-  {
-   "id": "a7d4a94160",
-   "headline": "Trump renames California national forest after John Wayne days after airport removal",
-   "summary": "",
-   "section": "world",
-   "independent_sources": 7,
-   "agreement": 0.76,
-   "cross_spectrum": true,
-   "tech_boost": 0.0,
-   "video": null,
-   "sources": [
-    {
-     "outlet": "Los Angeles Times",
-     "org": "Los Angeles Times",
-     "lean": "lean-left",
-     "title": "Trump calls John Wayne Airport name change 'terrible' and hints at funding threat",
-     "link": "https://www.latimes.com/politics/story/2026-12-04/trump-calls-john-wayne-airport-name-change-terrible-hints-at-funding-threat",
-     "when": "2026-12-04T16:59:25+00:00",
-     "kind": "rss",
-     "official": false,
-     "xkind": null
-    },
-    {
-     "outlet": "The Daily Wire",
-     "org": "Daily Wire",
-     "lean": "right",
-     "title": "Trump Gives John Wayne A Mountain And Forest After Airport Fight",
-     "link": "https://www.dailywire.com/news/trump-gives-john-wayne-a-mountain-and-forest-after-airport-fight",
-     "when": "2026-12-04T20:06:37+00:00",
-     "kind": "rss",
-     "official": false,
-     "xkind": null
-    },
-    {
-     "outlet": "The Straits Times",
-     "org": "Associated Press",
-     "lean": "center",
-     "title": "Trump renames California forest after John Wayne days after removal of actor\u2019s name from airport",
-     "link": "https://www.straitstimes.com/world/united-states/trump-renames-california-forest-after-john-wayne-days-after-removal-of-actors-name-from-airport",
-     "when": "2026-12-05T03:15:00+00:00",
-     "kind": "rss",
-     "official": false,
-     "xkind": null
-    },
-    {
-     "outlet": "PBS News",
-     "org": "Associated Press",
-     "lean": "lean-left",
-     "title": "Trump renames California national forest after John Wayne days after airport removal",
-     "link": "https://www.pbs.org/newshour/nation/trump-renames-california-national-forest-after-john-wayne-days-after-airport-removal",
-     "when": "2026-12-05T17:13:08+00:00",
-     "kind": "rss",
-     "official": false,
-     "xkind": null
-    },
-    {
-     "outlet": "The Daily Caller",
-     "org": "Daily Caller",
-     "lean": "right",
-     "title": "Trump To Rename Forest And Mountain After John Wayne, Whose Name Was Just Stripped From Airport: REPORT",
-     "link": "https://dailycaller.com/2026/12/05/trump-john-wayne-national-forest-executive-order-orange-county-airport",
-     "when": "2026-12-05T14:05:55+00:00",
-     "kind": "rss",
-     "official": false,
-     "xkind": null
-    },
-    {
-     "outlet": "The Independent",
-     "org": "Independent",
-     "lean": "lean-left",
-     "title": "Trump renames national forest after John Wayne in response to airport name change",
-     "link": "https://www.independent.co.uk/news/world/americas/us-politics/trump-john-wayne-forest-airport-name-change-b3097315.html",
-     "when": "2026-12-05T15:54:55+00:00",
-     "kind": "rss",
-     "official": false,
-     "xkind": null
-    },
-    {
-     "outlet": "BBC News",
-     "org": "BBC",
-     "lean": "center",
-     "title": "Trump renames California forest after film star John Wayne",
-     "link": "https://www.bbc.co.uk/news/articles/c67423j09vwzo?at_medium=RSS&at_campaign=rss",
-     "when": "2026-12-05T16:59:38+00:00",
-     "kind": "rss",
-     "official": false,
-     "xkind": null
-    },
-    {
-     "outlet": "Fox News",
-     "org": "Murdoch family (Fox Corp / News Corp)",
-     "lean": "right",
-     "title": "Trump\u2019s transportation chief Sean Duffy orders FAA to protect John Wayne Airport name in California",
-     "link": "https://www.foxnews.com/politics/trumps-transportation-chief-sean-duffy-orders-faa-protect-john-wayne-airport-name-california",
-     "when": "2026-12-06T01:52:45+00:00",
-     "kind": "rss",
-     "official": false,
-     "xkind": null
-    }
-   ]
-  },
-  {
    "id": "c30d7f98ee",
    "headline": "Trump names Mike Waltz as new White House press secretary",
    "summary": "",
    "section": "world",
-   "independent_sources": 7,
+   "independent_sources": 8,
    "agreement": 0.86,
    "cross_spectrum": true,
    "tech_boost": 0.0,
@@ -1530,7 +1257,7 @@
      "lean": "lean-left",
      "title": "Trump names Mike Waltz as White House press secretary",
      "link": "https://www.cbsnews.com/news/trump-mike-waltz-white-house-press-secretary/",
-     "when": "2026-12-05T19:43:19+00:00",
+     "when": "2026-12-06T03:13:00+00:00",
      "kind": "rss",
      "official": false,
      "xkind": null
@@ -1611,82 +1338,104 @@
      "kind": "rss",
      "official": false,
      "xkind": null
+    },
+    {
+     "outlet": "The Straits Times",
+     "org": "Associated Press",
+     "lean": "center",
+     "title": "Mike Waltz vows to be a fighter for Trump as the next press secretary",
+     "link": "https://www.straitstimes.com/world/united-states/mike-waltz-vows-to-be-a-fighter-for-trump-as-the-next-press-secretary",
+     "when": "2026-12-06T04:05:00+00:00",
+     "kind": "rss",
+     "official": false,
+     "xkind": null
     }
    ]
   },
   {
-   "id": "bf19ff920e",
-   "headline": "Nvidia misses 10-Q deadline after finding 'material weaknesses' in internal controls",
-   "summary": "Nvidia delayed its quarterly filing, saying it found material weaknesses in internal controls tied to senior management not disclosing certain relationships. Its shares fell sharply.",
+   "id": "b619380bf1",
+   "headline": "Nvidia CEO Jensen Huang said 'I do not recall' or 'I don't know' more than 200 times in closed-door House interview",
+   "summary": "Transcript of Huang's December 1 interview with two House committees, released Friday, shows him repeatedly saying he did not recall or did not know, including on export controls and China. Nvidia has not disputed the transcript.",
    "section": "tech",
-   "independent_sources": 5,
-   "agreement": 0.64,
-   "cross_spectrum": true,
+   "independent_sources": 8,
+   "agreement": 0.36,
+   "cross_spectrum": false,
    "tech_boost": 1.5,
    "video": null,
    "sources": [
     {
-     "outlet": "New York Post",
-     "org": "Reuters",
-     "lean": "lean-right",
-     "title": "Nvidia shares plunge 8% after warning quarterly filing will be further delayed",
-     "link": "https://nypost.com/2026/12/04/business/nvidia-shares-plunge-8-on-report-quarterly-filing-will-be-further-delayed/",
-     "when": "2026-12-04T16:17:15+00:00",
-     "kind": "rss",
-     "official": false,
-     "xkind": null
-    },
-    {
-     "outlet": "The Next Web",
-     "org": "TNW",
+     "outlet": "CNBC",
+     "org": "Comcast",
      "lean": "center",
-     "title": "Nvidia misses 10-Q deadline after finding \u2018material weaknesses\u2019 in controls",
-     "link": "https://thenextweb.com/news/nvidia-material-weaknesses-10-q-delay-puri-board-investigation",
-     "when": "2026-12-05T16:52:39+00:00",
+     "title": "Jensen Huang to testify at closed-door House Intelligence hearing Dec. 10, committee says",
+     "link": "https://www.cnbc.com/2026/12/04/jensen-huang-nvidia-testimony-congress-intelligence.html",
+     "when": "2026-12-04T22:49:55+00:00",
      "kind": "rss",
      "official": false,
      "xkind": null
     },
     {
-     "outlet": "The Information",
-     "org": "The Information",
-     "lean": "center",
-     "title": "Nvidia Delays Quarterly Filing, Citing \u2018Material Weaknesses\u2019 in Internal Controls",
-     "link": "https://www.theinformation.com/briefings/nvidia-delays-quarterly-filing-citing-material-weaknesses-internal-controls",
-     "when": "2026-12-04T22:34:39+00:00",
-     "kind": "rss",
-     "official": false,
-     "xkind": null
-    },
-    {
-     "outlet": "The Information",
-     "org": "The Information",
-     "lean": "center",
-     "title": "Nvidia Delays Quarterly Filing, Citing \u2018Material Weaknesses\u2019 in Internal Controls",
-     "link": "https://www.theinformation.com/articles/nvidia-delays-quarterly-filing-citing-material-weaknesses-internal-controls",
-     "when": "2026-12-05T20:13:34+00:00",
-     "kind": "rss",
-     "official": false,
-     "xkind": null
-    },
-    {
-     "outlet": "Gizmodo",
-     "org": "Keleops",
+     "outlet": "CBS News",
+     "org": "Paramount",
      "lean": "lean-left",
-     "title": "Nvidia Misses Deadline to File Quarterly Report Over \u2018Material Weaknesses\u2019 in Financial Reporting",
-     "link": "https://gizmodo.com/nvidia-misses-deadline-to-file-quarterly-report-over-material-weaknesses-in-financial-reporting-2000849397",
-     "when": "2026-12-04T23:41:42+00:00",
+     "title": "Read transcript of Jensen Huang's interview with House panels",
+     "link": "https://www.cbsnews.com/news/jensen-huang-nvidia-house-interview-transcript-read/",
+     "when": "2026-12-05T00:07:00+00:00",
      "kind": "rss",
      "official": false,
      "xkind": null
     },
     {
-     "outlet": "Gizmodo",
-     "org": "Keleops",
+     "outlet": "BBC News",
+     "org": "BBC",
+     "lean": "center",
+     "title": "Huang said 'I do not recall' and 'I don't know' more than 250 times in closed-door testimony",
+     "link": "https://www.bbc.co.uk/news/articles/c3zxv7r15wpno?at_medium=RSS&at_campaign=rss",
+     "when": "2026-12-05T03:44:06+00:00",
+     "kind": "rss",
+     "official": false,
+     "xkind": null
+    },
+    {
+     "outlet": "NPR",
+     "org": "NPR",
      "lean": "lean-left",
-     "title": "Nvidia Torches Another $400 Billion or So in Value as It Misses Quarterly SEC Deadline",
-     "link": "https://gizmodo.com/nvidia-torches-another-400-billion-or-so-in-value-as-it-misses-quarterly-sec-deadline-2000849358",
-     "when": "2026-12-05T00:19:20+00:00",
+     "title": "Nvidia's Huang said 'I do not recall' 138 times when questioned by the House",
+     "link": "https://www.npr.org/2026/12/04/nx-s1-6066030/jensen-huang-nvidia-house-testimony",
+     "when": "2026-12-05T03:49:54+00:00",
+     "kind": "rss",
+     "official": false,
+     "xkind": null
+    },
+    {
+     "outlet": "CBS News",
+     "org": "Paramount",
+     "lean": "lean-left",
+     "title": "Highlights from Nvidia CEO Jensen Huang's 12-hour House interview",
+     "link": "https://www.cbsnews.com/news/jensen-huang-transcript-release/",
+     "when": "2026-12-05T06:35:00+00:00",
+     "kind": "rss",
+     "official": false,
+     "xkind": null
+    },
+    {
+     "outlet": "Sky News",
+     "org": "Comcast",
+     "lean": "center",
+     "title": "Jensen Huang said 'I don't know' more than 100 times in closed-door testimony",
+     "link": "https://news.sky.com/story/jensen-huang-said-i-dont-know-more-than-100-times-in-closed-door-us-government-interview-13620164",
+     "when": "2026-12-05T07:21:00+00:00",
+     "kind": "rss",
+     "official": false,
+     "xkind": null
+    },
+    {
+     "outlet": "CNBC",
+     "org": "Comcast",
+     "lean": "center",
+     "title": "Nvidia CEO Huang told House lawmakers he couldn\u2019t recall key details about Megaspeed, closed-hearing transcripts show",
+     "link": "https://www.cnbc.com/2026/12/05/nvidia-ceo-huang-said-he-couldnt-recall-key-details-about-megaspeed.html",
+     "when": "2026-12-05T13:52:30+00:00",
      "kind": "rss",
      "official": false,
      "xkind": null
@@ -1695,20 +1444,132 @@
      "outlet": "PBS News",
      "org": "Associated Press",
      "lean": "lean-left",
-     "title": "Nvidia misses SEC deadline for quarterly report as it investigates CEO Jensen Huang's affairs",
-     "link": "https://www.pbs.org/newshour/economy/nvidia-misses-sec-deadline-for-quarterly-report-as-it-investigates-ceo-jensen-huangs-affairs",
-     "when": "2026-12-04T23:51:40+00:00",
+     "title": "Nvidia CEO Huang said he did not know or could not recall more than 200 times in private interview",
+     "link": "https://www.pbs.org/newshour/politics/nvidia-ceo-huang-said-he-did-not-know-or-could-not-recall-more-than-200-times-in-private-interview",
+     "when": "2026-12-05T15:42:04+00:00",
      "kind": "rss",
      "official": false,
      "xkind": null
     },
     {
-     "outlet": "The New York Times",
-     "org": "New York Times",
+     "outlet": "The Next Web",
+     "org": "TNW",
+     "lean": "center",
+     "title": "Jensen Huang said \u2018I do not recall\u2019 138 times, House transcript shows",
+     "link": "https://thenextweb.com/news/jensen-huang-transcript-house-138-times-do-not-recall",
+     "when": "2026-12-05T16:42:52+00:00",
+     "kind": "rss",
+     "official": false,
+     "xkind": null
+    },
+    {
+     "outlet": "TechCrunch",
+     "org": "Yahoo",
+     "lean": "center",
+     "title": "Jensen Huang does not recall",
+     "link": "https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall/",
+     "when": "2026-12-05T16:45:11+00:00",
+     "kind": "rss",
+     "official": false,
+     "xkind": null
+    },
+    {
+     "outlet": "Select Committee on China on X (@ChinaSelect)",
+     "org": "U.S. House Select Committee on the CCP",
+     "lean": "na",
+     "title": "Today, Select Committee Chairman @RepMoolenaar and @HouseForeignGOP Chairman @RepBrianMast released the transcript of the December 1 transcribed interview with NVIDIA CEO Jensen Huang, conducted under oath before the Chairmen and Ranking Members of both committees.",
+     "link": "https://x.com/ChinaSelect/status/2129025538693960016",
+     "when": "2026-12-05T01:30:18+00:00",
+     "kind": "x",
+     "official": true,
+     "xkind": "official"
+    }
+   ]
+  },
+  {
+   "id": "a7d4a94160",
+   "headline": "Trump renames California national forest after John Wayne days after airport removal",
+   "summary": "",
+   "section": "world",
+   "independent_sources": 7,
+   "agreement": 0.57,
+   "cross_spectrum": true,
+   "tech_boost": 0.0,
+   "video": null,
+   "sources": [
+    {
+     "outlet": "Los Angeles Times",
+     "org": "Los Angeles Times",
      "lean": "lean-left",
-     "title": "Nvidia Lays Out Internal Failures in Communications and Controls",
-     "link": "https://www.nytimes.com/2026/12/04/technology/nvidia-quarterly-deadline.html",
-     "when": "2026-12-04T23:56:41+00:00",
+     "title": "Trump calls John Wayne Airport name change 'terrible' and hints at funding threat",
+     "link": "https://www.latimes.com/politics/story/2026-12-04/trump-calls-john-wayne-airport-name-change-terrible-hints-at-funding-threat",
+     "when": "2026-12-04T16:59:25+00:00",
+     "kind": "rss",
+     "official": false,
+     "xkind": null
+    },
+    {
+     "outlet": "The Daily Wire",
+     "org": "Daily Wire",
+     "lean": "right",
+     "title": "Trump Gives John Wayne A Mountain And Forest After Airport Fight",
+     "link": "https://www.dailywire.com/news/trump-gives-john-wayne-a-mountain-and-forest-after-airport-fight",
+     "when": "2026-12-04T20:06:37+00:00",
+     "kind": "rss",
+     "official": false,
+     "xkind": null
+    },
+    {
+     "outlet": "The Daily Caller",
+     "org": "Daily Caller",
+     "lean": "right",
+     "title": "Trump To Rename Forest And Mountain After John Wayne, Whose Name Was Just Stripped From Airport: REPORT",
+     "link": "https://dailycaller.com/2026/12/05/trump-john-wayne-national-forest-executive-order-orange-county-airport",
+     "when": "2026-12-05T14:05:55+00:00",
+     "kind": "rss",
+     "official": false,
+     "xkind": null
+    },
+    {
+     "outlet": "The Independent",
+     "org": "Independent",
+     "lean": "lean-left",
+     "title": "Trump renames national forest after John Wayne in response to airport name change",
+     "link": "https://www.independent.co.uk/news/world/americas/us-politics/trump-john-wayne-forest-airport-name-change-b3097315.html",
+     "when": "2026-12-05T15:54:55+00:00",
+     "kind": "rss",
+     "official": false,
+     "xkind": null
+    },
+    {
+     "outlet": "BBC News",
+     "org": "BBC",
+     "lean": "center",
+     "title": "Trump renames California forest after film star John Wayne",
+     "link": "https://www.bbc.co.uk/news/articles/c67423j09vwzo?at_medium=RSS&at_campaign=rss",
+     "when": "2026-12-05T16:59:38+00:00",
+     "kind": "rss",
+     "official": false,
+     "xkind": null
+    },
+    {
+     "outlet": "PBS News",
+     "org": "Associated Press",
+     "lean": "lean-left",
+     "title": "Trump renames California national forest after John Wayne days after airport removal",
+     "link": "https://www.pbs.org/newshour/nation/trump-renames-california-national-forest-after-john-wayne-days-after-airport-removal",
+     "when": "2026-12-05T17:13:08+00:00",
+     "kind": "rss",
+     "official": false,
+     "xkind": null
+    },
+    {
+     "outlet": "Fox News",
+     "org": "Murdoch family (Fox Corp / News Corp)",
+     "lean": "right",
+     "title": "Trump\u2019s transportation chief Sean Duffy orders FAA to protect John Wayne Airport name in California",
+     "link": "https://www.foxnews.com/politics/trumps-transportation-chief-sean-duffy-orders-faa-protect-john-wayne-airport-name-california",
+     "when": "2026-12-06T01:52:45+00:00",
      "kind": "rss",
      "official": false,
      "xkind": null
@@ -1828,6 +1689,107 @@
    ]
   },
   {
+   "id": "e2aa3c7ce9",
+   "headline": "New Yorkers march across Brooklyn Bridge to honor Chinese chef killed on subway",
+   "summary": "",
+   "section": "world",
+   "independent_sources": 5,
+   "agreement": 0.45,
+   "cross_spectrum": true,
+   "tech_boost": 0.0,
+   "video": null,
+   "sources": [
+    {
+     "outlet": "The Straits Times",
+     "org": "New York Times",
+     "lean": "center",
+     "title": "Chinese immigrant who suffered severe head injuries after attack by teens in Brooklyn subway dies",
+     "link": "https://www.straitstimes.com/world/united-states/chinese-immigrant-who-suffered-severe-head-injuries-after-attack-by-teens-in-brooklyn-subway-dies",
+     "when": "2026-12-05T04:15:00+00:00",
+     "kind": "rss",
+     "official": false,
+     "xkind": null
+    },
+    {
+     "outlet": "The Independent",
+     "org": "Independent",
+     "lean": "lean-left",
+     "title": "New York chef who moved from China to support family dies after being beaten by teens on subway",
+     "link": "https://www.independent.co.uk/news/world/americas/liang-jie-cai-death-new-york-chef-china-subway-b3097268.html",
+     "when": "2026-12-05T11:37:36+00:00",
+     "kind": "rss",
+     "official": false,
+     "xkind": null
+    },
+    {
+     "outlet": "CBS News",
+     "org": "Paramount",
+     "lean": "lean-left",
+     "title": "Chef brutally beaten in subway assault dies, his family announces",
+     "link": "https://www.cbsnews.com/news/liang-jie-cai-brooklyn-subway-beating-victim-dies/",
+     "when": "2026-12-06T01:53:53+00:00",
+     "kind": "rss",
+     "official": false,
+     "xkind": null
+    },
+    {
+     "outlet": "The Independent",
+     "org": "Associated Press",
+     "lean": "lean-left",
+     "title": "New Yorkers march across Brooklyn Bridge to honor Chinese chef killed on subway",
+     "link": "https://www.independent.co.uk/news/world/americas/brooklyn-bridge-chinese-new-york-english-new-yorker-b3097421.html",
+     "when": "2026-12-05T21:52:30+00:00",
+     "kind": "rss",
+     "official": false,
+     "xkind": null
+    },
+    {
+     "outlet": "The Guardian",
+     "org": "Associated Press",
+     "lean": "left",
+     "title": "\u2018His life was not cheap\u2019: New York City march honors chef slain in subway attack",
+     "link": "https://www.theguardian.com/us-news/2026/dec/05/new-york-city-chef-subway-attack-march",
+     "when": "2026-12-05T22:36:01+00:00",
+     "kind": "rss",
+     "official": false,
+     "xkind": null
+    },
+    {
+     "outlet": "The Straits Times",
+     "org": "Associated Press",
+     "lean": "center",
+     "title": "New Yorkers march across Brooklyn Bridge to honour Chinese chef killed on subway",
+     "link": "https://www.straitstimes.com/world/united-states/new-yorkers-march-across-brooklyn-bridge-to-honour-chinese-chef-killed-on-subway",
+     "when": "2026-12-05T23:48:00+00:00",
+     "kind": "rss",
+     "official": false,
+     "xkind": null
+    },
+    {
+     "outlet": "Al Jazeera",
+     "org": "Associated Press",
+     "lean": "lean-left",
+     "title": "New Yorkers march to honour Chinese chef killed in subway attack",
+     "link": "https://www.aljazeera.com/news/2026/12/6/new-yorkers-march-to-honour-chinese-chef-killed-in-subway-attack?traffic_source=rss",
+     "when": "2026-12-06T01:04:55+00:00",
+     "kind": "rss",
+     "official": false,
+     "xkind": null
+    },
+    {
+     "outlet": "Fox News",
+     "org": "Murdoch family (Fox Corp / News Corp)",
+     "lean": "right",
+     "title": "Thousands march across Brooklyn Bridge, chant 'Where is Mamdani?' after chef's brutal death",
+     "link": "https://www.foxnews.com/us/thousands-march-brooklyn-bridge-chant-where-mamdani-after-chefs-brutal-death",
+     "when": "2026-12-06T00:34:51+00:00",
+     "kind": "rss",
+     "official": false,
+     "xkind": null
+    }
+   ]
+  },
+  {
    "id": "2e725ff88f",
    "headline": "Ex-Trump adviser John Bolton sentenced to 6 months for retaining classified documents",
    "summary": "",
@@ -1929,12 +1891,102 @@
    ]
   },
   {
-   "id": "93de04f9df",
-   "headline": "Planes drops leaflets over Havana calling for free elections",
+   "id": "bf19ff920e",
+   "headline": "Nvidia misses 10-Q deadline after finding 'material weaknesses' in internal controls",
+   "summary": "Nvidia delayed its quarterly filing, saying it found material weaknesses in internal controls tied to senior management not disclosing certain relationships. Its shares fell sharply.",
+   "section": "tech",
+   "independent_sources": 5,
+   "agreement": 0.63,
+   "cross_spectrum": false,
+   "tech_boost": 1.5,
+   "video": null,
+   "sources": [
+    {
+     "outlet": "The Information",
+     "org": "The Information",
+     "lean": "center",
+     "title": "Nvidia Delays Quarterly Filing, Citing \u2018Material Weaknesses\u2019 in Internal Controls",
+     "link": "https://www.theinformation.com/briefings/nvidia-delays-quarterly-filing-citing-material-weaknesses-internal-controls",
+     "when": "2026-12-04T22:34:39+00:00",
+     "kind": "rss",
+     "official": false,
+     "xkind": null
+    },
+    {
+     "outlet": "The Information",
+     "org": "The Information",
+     "lean": "center",
+     "title": "Nvidia Delays Quarterly Filing, Citing \u2018Material Weaknesses\u2019 in Internal Controls",
+     "link": "https://www.theinformation.com/articles/nvidia-delays-quarterly-filing-citing-material-weaknesses-internal-controls",
+     "when": "2026-12-05T20:13:34+00:00",
+     "kind": "rss",
+     "official": false,
+     "xkind": null
+    },
+    {
+     "outlet": "Gizmodo",
+     "org": "Keleops",
+     "lean": "lean-left",
+     "title": "Nvidia Misses Deadline to File Quarterly Report Over \u2018Material Weaknesses\u2019 in Financial Reporting",
+     "link": "https://gizmodo.com/nvidia-misses-deadline-to-file-quarterly-report-over-material-weaknesses-in-financial-reporting-2000849397",
+     "when": "2026-12-04T23:41:42+00:00",
+     "kind": "rss",
+     "official": false,
+     "xkind": null
+    },
+    {
+     "outlet": "Gizmodo",
+     "org": "Keleops",
+     "lean": "lean-left",
+     "title": "Nvidia Torches Another $400 Billion or So in Value as It Misses Quarterly SEC Deadline",
+     "link": "https://gizmodo.com/nvidia-torches-another-400-billion-or-so-in-value-as-it-misses-quarterly-sec-deadline-2000849358",
+     "when": "2026-12-05T00:19:20+00:00",
+     "kind": "rss",
+     "official": false,
+     "xkind": null
+    },
+    {
+     "outlet": "PBS News",
+     "org": "Associated Press",
+     "lean": "lean-left",
+     "title": "Nvidia misses SEC deadline for quarterly report as it investigates CEO Jensen Huang's affairs",
+     "link": "https://www.pbs.org/newshour/economy/nvidia-misses-sec-deadline-for-quarterly-report-as-it-investigates-ceo-jensen-huangs-affairs",
+     "when": "2026-12-04T23:51:40+00:00",
+     "kind": "rss",
+     "official": false,
+     "xkind": null
+    },
+    {
+     "outlet": "The New York Times",
+     "org": "New York Times",
+     "lean": "lean-left",
+     "title": "Nvidia Lays Out Internal Failures in Communications and Controls",
+     "link": "https://www.nytimes.com/2026/12/04/technology/nvidia-quarterly-deadline.html",
+     "when": "2026-12-04T23:56:41+00:00",
+     "kind": "rss",
+     "official": false,
+     "xkind": null
+    },
+    {
+     "outlet": "The Next Web",
+     "org": "TNW",
+     "lean": "center",
+     "title": "Nvidia misses 10-Q deadline after finding \u2018material weaknesses\u2019 in controls",
+     "link": "https://thenextweb.com/news/nvidia-material-weaknesses-10-q-delay-puri-board-investigation",
+     "when": "2026-12-05T16:52:39+00:00",
+     "kind": "rss",
+     "official": false,
+     "xkind": null
+    }
+   ]
+  },
+  {
+   "id": "706f0e6dab",
+   "headline": "Small Plane Drops Leaflets Calling for Overthrow of Cuba\u2019s Government in Havana",
    "summary": "",
    "section": "world",
    "independent_sources": 6,
-   "agreement": 0.63,
+   "agreement": 0.58,
    "cross_spectrum": false,
    "tech_boost": 0.0,
    "video": null,
@@ -1946,17 +1998,6 @@
      "title": "Planes drop leaflets over Havana calling for free Cuban elections",
      "link": "https://www.npr.org/2026/12/04/nx-s1-6065247/planes-drop-leaflets-cuba",
      "when": "2026-12-04T17:45:22+00:00",
-     "kind": "rss",
-     "official": false,
-     "xkind": null
-    },
-    {
-     "outlet": "ABC News",
-     "org": "Associated Press",
-     "lean": "lean-left",
-     "title": "Planes drops leaflets over Havana calling for free elections",
-     "link": "https://abcnews.com/International/wireStory/planes-drops-leaflets-havana-calling-free-elections-138667457",
-     "when": "2026-12-04T18:19:16+00:00",
      "kind": "rss",
      "official": false,
      "xkind": null
@@ -2041,56 +2082,78 @@
    ]
   },
   {
-   "id": "761f901a64",
-   "headline": "Fiona the hippo honored at memorial service in Cincinnati after her death",
+   "id": "96aaabb3aa",
+   "headline": "Mauricio Pochettino earns first Manchester United win after fan protest at training ground",
    "summary": "",
-   "section": "world",
+   "section": "sports",
    "independent_sources": 4,
-   "agreement": 0.49,
+   "agreement": 0.44,
    "cross_spectrum": true,
    "tech_boost": 0.0,
    "video": null,
    "sources": [
     {
+     "outlet": "Fox News",
+     "org": "syndicated:foxsports.com",
+     "lean": "right",
+     "title": "Manchester United Chaos As Game Delayed, Pochettino Talks Down Protesting Fans",
+     "link": "https://www.foxnews.com/sports/man-united-match-in-premier-league-game-delayed-after-chaotic-trainingground-protest-by-fans",
+     "when": "2026-12-05T17:01:20+00:00",
+     "kind": "rss",
+     "official": false,
+     "xkind": null
+    },
+    {
      "outlet": "The Independent",
      "org": "Independent",
      "lean": "lean-left",
-     "title": "Fiona the hippo honored at memorial service in Cincinnati after her death",
-     "link": "https://www.independent.co.uk/news/world/americas/fiona-hippo-memorial-service-cincinnati-zoo-b3097373.html",
-     "when": "2026-12-05T18:33:46+00:00",
+     "title": "This was the day Manchester United\u2019s crisis descended into all-out war",
+     "link": "https://www.independent.co.uk/sport/football/man-utd-protest-fans-bus-coventry-premier-league-b3097336.html",
+     "when": "2026-12-05T17:24:04+00:00",
      "kind": "rss",
      "official": false,
      "xkind": null
     },
     {
-     "outlet": "The Globe and Mail",
-     "org": "Globe and Mail",
-     "lean": "center",
-     "title": "Community remembers beloved Fiona the hippo at celebration of life",
-     "link": "https://www.theglobeandmail.com/world/article-community-remembers-beloved-fiona-the-hippo-at-celebration-of-life/",
-     "when": "2026-12-05T20:24:34+00:00",
+     "outlet": "The Independent",
+     "org": "Independent",
+     "lean": "lean-left",
+     "title": "How protesting Man United fans locked players inside training ground for three hours",
+     "link": "https://www.independent.co.uk/sport/football/man-utd-protest-bus-police-delay-coventry-b3097371.html",
+     "when": "2026-12-05T19:37:57+00:00",
      "kind": "rss",
      "official": false,
      "xkind": null
     },
     {
-     "outlet": "Fox News",
-     "org": "Murdoch family (Fox Corp / News Corp)",
-     "lean": "right",
-     "title": "Crowds gather in Cincinnati to honor Fiona the hippopotamus after habitat safety changes",
-     "link": "https://www.foxnews.com/us/crowds-gather-cincinnati-honor-fiona-hippopotamus-habitat-safety-changes",
-     "when": "2026-12-05T22:12:09+00:00",
+     "outlet": "The Independent",
+     "org": "Independent",
+     "lean": "lean-left",
+     "title": "Mauricio Pochettino feels Man Utd handled protest drama best they could",
+     "link": "https://www.independent.co.uk/sport/football/mauricio-pochettino-man-united-protests-b3097398.html",
+     "when": "2026-12-05T20:22:24+00:00",
      "kind": "rss",
      "official": false,
      "xkind": null
     },
     {
-     "outlet": "The Straits Times",
-     "org": "Associated Press",
-     "lean": "center",
-     "title": "Beloved Fiona the hippo remembered at memorial for the joy she brought to millions",
-     "link": "https://www.straitstimes.com/world/united-states/beloved-fiona-the-hippo-remembered-at-memorial-for-the-joy-she-brought-to-millions",
-     "when": "2026-12-05T23:44:00+00:00",
+     "outlet": "CBS Sports",
+     "org": "Paramount",
+     "lean": "lean-left",
+     "title": "Mauricio Pochettino earns first Manchester United win after fan protest at training ground",
+     "link": "https://www.cbssports.com/soccer/news/mauricio-pochettino-earns-first-manchester-united-win-after-fan-protest-training-ground/",
+     "when": "2026-12-05T19:48:23+00:00",
+     "kind": "rss",
+     "official": false,
+     "xkind": null
+    },
+    {
+     "outlet": "ESPN",
+     "org": "Disney",
+     "lean": "lean-left",
+     "title": "Man United stormed past Coventry, but one win won't stop fan protests",
+     "link": "https://www.espn.com/soccer/story/_/id/50693899/man-united-coventry-premier-league-fan-protests-carrington",
+     "when": "2026-12-06T01:38:46+00:00",
      "kind": "rss",
      "official": false,
      "xkind": null
@@ -2166,300 +2229,6 @@
    ]
   },
   {
-   "id": "0560a5815b",
-   "headline": "How protesting Man United fans locked players inside training ground for three hours",
-   "summary": "",
-   "section": "sports",
-   "independent_sources": 4,
-   "agreement": 0.45,
-   "cross_spectrum": true,
-   "tech_boost": 0.0,
-   "video": null,
-   "sources": [
-    {
-     "outlet": "Fox News",
-     "org": "syndicated:foxsports.com",
-     "lean": "right",
-     "title": "Manchester United Chaos As Game Delayed, Pochettino Talks Down Protesting Fans",
-     "link": "https://www.foxnews.com/sports/man-united-match-in-premier-league-game-delayed-after-chaotic-trainingground-protest-by-fans",
-     "when": "2026-12-05T17:01:20+00:00",
-     "kind": "rss",
-     "official": false,
-     "xkind": null
-    },
-    {
-     "outlet": "The Independent",
-     "org": "Independent",
-     "lean": "lean-left",
-     "title": "This was the day Manchester United\u2019s crisis descended into all-out war",
-     "link": "https://www.independent.co.uk/sport/football/man-utd-protest-fans-bus-coventry-premier-league-b3097336.html",
-     "when": "2026-12-05T17:24:04+00:00",
-     "kind": "rss",
-     "official": false,
-     "xkind": null
-    },
-    {
-     "outlet": "The Independent",
-     "org": "Independent",
-     "lean": "lean-left",
-     "title": "How protesting Man United fans locked players inside training ground for three hours",
-     "link": "https://www.independent.co.uk/sport/football/man-utd-protest-bus-police-delay-coventry-b3097371.html",
-     "when": "2026-12-05T19:37:57+00:00",
-     "kind": "rss",
-     "official": false,
-     "xkind": null
-    },
-    {
-     "outlet": "The Independent",
-     "org": "Independent",
-     "lean": "lean-left",
-     "title": "Mauricio Pochettino feels Man Utd handled protest drama best they could",
-     "link": "https://www.independent.co.uk/sport/football/mauricio-pochettino-man-united-protests-b3097398.html",
-     "when": "2026-12-05T20:22:24+00:00",
-     "kind": "rss",
-     "official": false,
-     "xkind": null
-    },
-    {
-     "outlet": "ABC News",
-     "org": "Associated Press",
-     "lean": "lean-left",
-     "title": "Protesting fans block Man United bus and forced delayed kickoff in Premier League game",
-     "link": "https://abcnews.com/Sports/wireStory/man-united-match-premier-league-game-delayed-after-138687520",
-     "when": "2026-12-05T19:14:26+00:00",
-     "kind": "rss",
-     "official": false,
-     "xkind": null
-    },
-    {
-     "outlet": "CBS Sports",
-     "org": "Paramount",
-     "lean": "lean-left",
-     "title": "Mauricio Pochettino earns first Manchester United win after fan protest at training ground",
-     "link": "https://www.cbssports.com/soccer/news/mauricio-pochettino-earns-first-manchester-united-win-after-fan-protest-training-ground/",
-     "when": "2026-12-05T19:48:23+00:00",
-     "kind": "rss",
-     "official": false,
-     "xkind": null
-    }
-   ]
-  },
-  {
-   "id": "56cc9ad3b6",
-   "headline": "Man Dies Hours After Eating A Cheesesteak. A Little-Known Allergy May Explain Why.",
-   "summary": "",
-   "section": "health",
-   "independent_sources": 4,
-   "agreement": 0.51,
-   "cross_spectrum": true,
-   "tech_boost": 0.0,
-   "video": null,
-   "sources": [
-    {
-     "outlet": "New York Post",
-     "org": "Murdoch family (Fox Corp / News Corp)",
-     "lean": "lean-right",
-     "title": "Man dies hours after eating a cheesesteak due to disease that\u2019s spiked 5,520%",
-     "link": "https://nypost.com/2026/12/04/health/man-dies-hours-after-eating-a-cheesesteak-due-disease-thats-spiked-5520/",
-     "when": "2026-12-04T17:03:31+00:00",
-     "kind": "rss",
-     "official": false,
-     "xkind": null
-    },
-    {
-     "outlet": "Fox News",
-     "org": "Murdoch family (Fox Corp / News Corp)",
-     "lean": "right",
-     "title": "Missouri man dies hours after eating a cheesesteak, revealing rare hidden threat",
-     "link": "https://www.foxnews.com/health/missouri-man-dies-hours-after-eating-cheesesteak-revealing-rare-hidden-threat",
-     "when": "2026-12-04T19:03:35+00:00",
-     "kind": "rss",
-     "official": false,
-     "xkind": null
-    },
-    {
-     "outlet": "The Daily Wire",
-     "org": "Daily Wire",
-     "lean": "right",
-     "title": "Man Dies Hours After Eating A Cheesesteak. A Little-Known Allergy May Explain Why.",
-     "link": "https://www.dailywire.com/news/man-dies-hours-after-eating-a-cheesesteak-a-little-known-allergy-may-explain-why",
-     "when": "2026-12-04T17:19:23+00:00",
-     "kind": "rss",
-     "official": false,
-     "xkind": null
-    },
-    {
-     "outlet": "Gizmodo",
-     "org": "Keleops",
-     "lean": "lean-left",
-     "title": "Cheesesteak Implicated in Missouri Man\u2019s Death From Tickborne \u2018Red Meat\u2019 Allergy",
-     "link": "https://gizmodo.com/cheesesteak-implicated-in-missouri-mans-death-from-tickborne-red-meat-allergy-2000849346",
-     "when": "2026-12-04T22:00:15+00:00",
-     "kind": "rss",
-     "official": false,
-     "xkind": null
-    },
-    {
-     "outlet": "The New York Times",
-     "org": "New York Times",
-     "lean": "lean-left",
-     "title": "He Died After Eating a Cheesesteak, but a Tick Was Likely to Blame",
-     "link": "https://www.nytimes.com/2026/12/05/health/missouri-death-alpha-gal-syndrome.html",
-     "when": "2026-12-05T19:30:03+00:00",
-     "kind": "rss",
-     "official": false,
-     "xkind": null
-    }
-   ]
-  },
-  {
-   "id": "c86fd3d0c9",
-   "headline": "Man shot by ICE officer in San Antonio in critical condition, lawyer says",
-   "summary": "",
-   "section": "world",
-   "independent_sources": 5,
-   "agreement": 0.39,
-   "cross_spectrum": false,
-   "tech_boost": 0.0,
-   "video": null,
-   "sources": [
-    {
-     "outlet": "RT\u00c9 News",
-     "org": "RTE",
-     "lean": "center",
-     "title": "ICE agent critically injures man in Texas shooting",
-     "link": "https://www.rte.ie/news/us/2026/1205/1601780-ice-shooting-texas/",
-     "when": "2026-12-05T04:28:11+00:00",
-     "kind": "rss",
-     "official": false,
-     "xkind": null
-    },
-    {
-     "outlet": "The Straits Times",
-     "org": "Reuters",
-     "lean": "center",
-     "title": "ICE agent shoots man in Texas, leaving him hospitalised",
-     "link": "https://www.straitstimes.com/world/united-states/ice-agent-shoots-man-in-texas-leaving-him-hospitalised",
-     "when": "2026-12-05T05:05:00+00:00",
-     "kind": "rss",
-     "official": false,
-     "xkind": null
-    },
-    {
-     "outlet": "CBS News",
-     "org": "Paramount",
-     "lean": "lean-left",
-     "title": "Man shot by ICE agent in San Antonio \"didn't do anything,\" witness says",
-     "link": "https://www.cbsnews.com/news/man-shot-ice-san-antonio/",
-     "when": "2026-12-05T21:03:52+00:00",
-     "kind": "rss",
-     "official": false,
-     "xkind": null
-    },
-    {
-     "outlet": "The Independent",
-     "org": "Independent",
-     "lean": "lean-left",
-     "title": "Man shot by ICE in San Antonio in critical but stable condition, Hispanic civil rights group says",
-     "link": "https://www.independent.co.uk/news/world/americas/hispanic-honduras-texas-san-antonio-donald-trump-b3097392.html",
-     "when": "2026-12-05T19:42:08+00:00",
-     "kind": "rss",
-     "official": false,
-     "xkind": null
-    },
-    {
-     "outlet": "PBS News",
-     "org": "Associated Press",
-     "lean": "lean-left",
-     "title": "Man shot by ICE in San Antonio in critical but stable condition, Hispanic civil rights group says",
-     "link": "https://www.pbs.org/newshour/nation/man-shot-by-ice-in-san-antonio-in-critical-but-stable-condition-hispanic-civil-rights-group-says",
-     "when": "2026-12-05T20:46:34+00:00",
-     "kind": "rss",
-     "official": false,
-     "xkind": null
-    },
-    {
-     "outlet": "NBC News",
-     "org": "Comcast",
-     "lean": "lean-left",
-     "title": "Man shot by ICE officer in San Antonio in critical condition, lawyer says",
-     "link": "https://www.nbcnews.com/news/us-news/man-shot-ice-officer-san-antonio-critical-condition-rcna612997",
-     "when": "2026-12-05T22:28:23+00:00",
-     "kind": "rss",
-     "official": false,
-     "xkind": null
-    }
-   ]
-  },
-  {
-   "id": "941d81a836",
-   "headline": "Eisenkot Says He Hopes to Have New Israel Government in Place in the Next Week",
-   "summary": "",
-   "section": "world",
-   "independent_sources": 5,
-   "agreement": 0.59,
-   "cross_spectrum": false,
-   "tech_boost": 0.0,
-   "video": null,
-   "sources": [
-    {
-     "outlet": "The Guardian",
-     "org": "Guardian Media Group",
-     "lean": "left",
-     "title": "Israel\u2019s Eisenkot races to form government before Sunday deadline",
-     "link": "https://www.theguardian.com/world/2026/dec/04/israel-eisenkot-races-to-form-government-before-sunday-deadline",
-     "when": "2026-12-04T15:04:53+00:00",
-     "kind": "rss",
-     "official": false,
-     "xkind": null
-    },
-    {
-     "outlet": "Euronews",
-     "org": "Euronews",
-     "lean": "center",
-     "title": "Eisenkot promises new Israel government next week without Netanyahu",
-     "link": "https://www.euronews.com/2026/12/04/eisenkot-promises-new-israel-government-next-week-without-netanyahu",
-     "when": "2026-12-04T16:47:59+00:00",
-     "kind": "rss",
-     "official": false,
-     "xkind": null
-    },
-    {
-     "outlet": "The New York Times",
-     "org": "New York Times",
-     "lean": "lean-left",
-     "title": "Eisenkot Says He Hopes to Have New Israel Government in Place in the Next Week",
-     "link": "https://www.nytimes.com/2026/12/04/world/middleeast/eisenkot-israel-government-coalition-talks-paused-sabbath.html",
-     "when": "2026-12-04T17:47:35+00:00",
-     "kind": "rss",
-     "official": false,
-     "xkind": null
-    },
-    {
-     "outlet": "The Washington Post",
-     "org": "Washington Post",
-     "lean": "lean-left",
-     "title": "Eisenkot rebuffs 11th-hour unity government push by Netanyahu",
-     "link": "https://www.washingtonpost.com/world/2026/12/04/eisenkot-rebuffs-11th-hour-unity-government-push-by-netanyahu/",
-     "when": "2026-12-04T21:00:01+00:00",
-     "kind": "rss",
-     "official": false,
-     "xkind": null
-    },
-    {
-     "outlet": "The Independent",
-     "org": "Independent",
-     "lean": "lean-left",
-     "title": "Is this the end for Netanyahu? Eisenkot in race against time to form government before deadline",
-     "link": "https://www.independent.co.uk/news/world/middle-east/netanyahu-israel-election-eisenkot-deadline-b3097331.html",
-     "when": "2026-12-05T17:11:24+00:00",
-     "kind": "rss",
-     "official": false,
-     "xkind": null
-    }
-   ]
-  },
-  {
    "id": "51a6c232bd",
    "headline": "Tim Cook touts Apple\u2019s US chip production as TSMC breaks ground on Arizona expansion",
    "summary": "",
@@ -2525,12 +2294,12 @@
    ]
   },
   {
-   "id": "f3b1ceaa78",
+   "id": "904d94a978",
    "headline": "Tech giants agree to 10 rules for AI development after meeting with the King",
    "summary": "",
    "section": "tech",
    "independent_sources": 4,
-   "agreement": 0.38,
+   "agreement": 0.39,
    "cross_spectrum": false,
    "tech_boost": 1.5,
    "video": {
@@ -2544,12 +2313,12 @@
    },
    "sources": [
     {
-     "outlet": "ABC News",
-     "org": "Associated Press",
+     "outlet": "The New York Times",
+     "org": "New York Times",
      "lean": "lean-left",
-     "title": "King Charles III and tech leaders unveil principles to head off 'existential risks' of AI",
-     "link": "https://abcnews.com/International/wireStory/king-charles-iii-tech-leaders-unveil-principles-head-138661349",
-     "when": "2026-12-04T14:57:21+00:00",
+     "title": "King Charles Urged Tech Giants to Put A.I. in \u2018Service to Humanity.\u2019 That May Have to Wait.",
+     "link": "https://www.nytimes.com/2026/12/04/world/europe/king-charles-ai-regulation-ditchley.html",
+     "when": "2026-12-04T17:18:53+00:00",
      "kind": "rss",
      "official": false,
      "xkind": null
@@ -2561,17 +2330,6 @@
      "title": "King Charles III and tech leaders unveil principles to head off 'existential risks' of AI",
      "link": "https://abcnews.com/Technology/wireStory/king-charles-iii-tech-leaders-unveil-principles-head-138661350",
      "when": "2026-12-04T18:21:24+00:00",
-     "kind": "rss",
-     "official": false,
-     "xkind": null
-    },
-    {
-     "outlet": "The New York Times",
-     "org": "New York Times",
-     "lean": "lean-left",
-     "title": "King Charles Urged Tech Giants to Put A.I. in \u2018Service to Humanity.\u2019 That May Have to Wait.",
-     "link": "https://www.nytimes.com/2026/12/04/world/europe/king-charles-ai-regulation-ditchley.html",
-     "when": "2026-12-04T17:18:53+00:00",
      "kind": "rss",
      "official": false,
      "xkind": null
@@ -2601,34 +2359,23 @@
    ]
   },
   {
-   "id": "6a67300dcb",
-   "headline": "Russian officials say fire at nuclear research facility kills 5",
+   "id": "65bf3aace1",
+   "headline": "Man dies hours after eating a cheesesteak due to disease that\u2019s spiked 5,520%",
    "summary": "",
-   "section": "world",
-   "independent_sources": 4,
-   "agreement": 0.56,
+   "section": "health",
+   "independent_sources": 3,
+   "agreement": 0.5,
    "cross_spectrum": true,
    "tech_boost": 0.0,
    "video": null,
    "sources": [
     {
-     "outlet": "The Washington Post",
-     "org": "Washington Post",
-     "lean": "lean-left",
-     "title": "5 killed in spontaneous blast at Russian nuclear facility, officials say",
-     "link": "https://www.washingtonpost.com/world/2026/12/04/5-dead-russian-nuclear-facility-incident/",
-     "when": "2026-12-04T14:55:08+00:00",
-     "kind": "rss",
-     "official": false,
-     "xkind": null
-    },
-    {
-     "outlet": "CBS News",
-     "org": "Paramount",
-     "lean": "lean-left",
-     "title": "Russian officials say fire at nuclear research facility kills 5",
-     "link": "https://www.cbsnews.com/news/russia-sarov-nuclear-facility-fire-five-deaths/",
-     "when": "2026-12-04T15:03:17+00:00",
+     "outlet": "New York Post",
+     "org": "Murdoch family (Fox Corp / News Corp)",
+     "lean": "lean-right",
+     "title": "Man dies hours after eating a cheesesteak due to disease that\u2019s spiked 5,520%",
+     "link": "https://nypost.com/2026/12/04/health/man-dies-hours-after-eating-a-cheesesteak-due-disease-thats-spiked-5520/",
+     "when": "2026-12-04T17:03:31+00:00",
      "kind": "rss",
      "official": false,
      "xkind": null
@@ -2637,9 +2384,20 @@
      "outlet": "Fox News",
      "org": "Murdoch family (Fox Corp / News Corp)",
      "lean": "right",
-     "title": "Five people killed during fire at Russia's main nuclear weapons research center",
-     "link": "https://www.foxnews.com/world/five-people-killed-fire-russias-main-nuclear-weapons-research-center",
-     "when": "2026-12-04T17:53:29+00:00",
+     "title": "Missouri man dies hours after eating a cheesesteak, revealing rare hidden threat",
+     "link": "https://www.foxnews.com/health/missouri-man-dies-hours-after-eating-cheesesteak-revealing-rare-hidden-threat",
+     "when": "2026-12-04T19:03:35+00:00",
+     "kind": "rss",
+     "official": false,
+     "xkind": null
+    },
+    {
+     "outlet": "The Daily Wire",
+     "org": "Daily Wire",
+     "lean": "right",
+     "title": "Man Dies Hours After Eating A Cheesesteak. A Little-Known Allergy May Explain Why.",
+     "link": "https://www.dailywire.com/news/man-dies-hours-after-eating-a-cheesesteak-a-little-known-allergy-may-explain-why",
+     "when": "2026-12-04T17:19:23+00:00",
      "kind": "rss",
      "official": false,
      "xkind": null
@@ -2648,9 +2406,9 @@
      "outlet": "The New York Times",
      "org": "New York Times",
      "lean": "lean-left",
-     "title": "Blast at a Top Russian Nuclear Weapons Center Kills 5, Officials Say",
-     "link": "https://www.nytimes.com/2026/12/04/world/europe/russia-sarov-nuclear.html",
-     "when": "2026-12-04T18:14:42+00:00",
+     "title": "He Died After Eating a Cheesesteak, but a Tick Was Likely to Blame",
+     "link": "https://www.nytimes.com/2026/12/05/health/missouri-death-alpha-gal-syndrome.html",
+     "when": "2026-12-05T19:30:03+00:00",
      "kind": "rss",
      "official": false,
      "xkind": null
@@ -2663,7 +2421,7 @@
    "summary": "",
    "section": "world",
    "independent_sources": 4,
-   "agreement": 0.49,
+   "agreement": 0.48,
    "cross_spectrum": false,
    "tech_boost": 0.0,
    "video": null,
@@ -2715,94 +2473,37 @@
    ]
   },
   {
-   "id": "634e896018",
-   "headline": "Miami\u2019s botched fake field goal attempt dooms Hurricanes in ACC Championship loss",
-   "summary": "",
-   "section": "sports",
+   "id": "6df24d2373",
+   "headline": "NHTSA rejects petition to recall 2.2 million Teslas over sudden-acceleration claims, citing driver error",
+   "summary": "The U.S. National Highway Traffic Safety Administration closed a 2023 petition that sought a recall of about 2.2 million Tesla Model S, 3, X and Y vehicles from 2013 to 2023. The agency said it found no basis for an electronics defect and that the cited incidents were likely caused by driver error, such as pedal misapplication.",
+   "section": "tech",
    "independent_sources": 2,
-   "agreement": 0.59,
-   "cross_spectrum": true,
-   "tech_boost": 0.0,
-   "video": null,
-   "sources": [
-    {
-     "outlet": "CBS Sports",
-     "org": "Paramount",
-     "lean": "lean-left",
-     "title": "Mario Cristobal defends costly fake field goal after Miami's ACC title game loss to Wake Forest",
-     "link": "https://www.cbssports.com/college-football/news/mario-cristobal-fake-field-goal-miami-wake-forest-acc-championship-game/",
-     "when": "2026-12-05T22:02:39+00:00",
-     "kind": "rss",
-     "official": false,
-     "xkind": null
-    },
-    {
-     "outlet": "New York Post",
-     "org": "Murdoch family (Fox Corp / News Corp)",
-     "lean": "lean-right",
-     "title": "Miami\u2019s botched fake field goal attempt dooms Hurricanes in ACC Championship loss",
-     "link": "https://nypost.com/2026/12/05/sports/miamis-fake-field-goal-attempt-dooms-hurricanes-in-acc-title-game/",
-     "when": "2026-12-05T22:47:35+00:00",
-     "kind": "rss",
-     "official": false,
-     "xkind": null
-    }
-   ]
-  },
-  {
-   "id": "69990f4428",
-   "headline": "Donald Trump posthumously pardons singer Billie Holiday",
-   "summary": "",
-   "section": "world",
-   "independent_sources": 4,
-   "agreement": 0.66,
+   "agreement": 0.36,
    "cross_spectrum": false,
-   "tech_boost": 0.0,
+   "tech_boost": 2.0,
    "video": null,
    "sources": [
     {
-     "outlet": "Sky News",
-     "org": "Comcast",
-     "lean": "center",
-     "title": "Donald Trump posthumously pardons singer Billie Holiday",
-     "link": "https://news.sky.com/story/donald-trump-posthumously-pardons-singer-billie-holiday-for-1947-drugs-conviction-13620107",
-     "when": "2026-12-04T20:56:00+00:00",
+     "outlet": "Teslarati",
+     "org": "Teslarati",
+     "lean": "na",
+     "title": "Tesla gets a big win regarding 2.2 million vehicle sudden acceleration recall petition",
+     "link": "https://www.teslarati.com/tesla-big-win-sudden-acceleration-recall-nhtsa/",
+     "when": "2026-12-05T17:57:59+00:00",
      "kind": "rss",
      "official": false,
      "xkind": null
     },
     {
-     "outlet": "PBS News",
-     "org": "Associated Press",
-     "lean": "lean-left",
-     "title": "Trump awards posthumous pardon to singer Billie Holiday for 1940s federal drug conviction",
-     "link": "https://www.pbs.org/newshour/politics/trump-awards-posthumous-pardon-to-singer-billie-holiday-for-1940s-federal-drug-conviction",
-     "when": "2026-12-04T23:31:15+00:00",
-     "kind": "rss",
-     "official": false,
-     "xkind": null
-    },
-    {
-     "outlet": "CBS News",
-     "org": "Paramount",
-     "lean": "lean-left",
-     "title": "Trump pardons singer Billie Holiday, golfer Stephen Ames",
-     "link": "https://www.cbsnews.com/news/trump-pardons-billie-holiday-stephen-ames-clemency/",
-     "when": "2026-12-05T00:20:47+00:00",
-     "kind": "rss",
-     "official": false,
-     "xkind": null
-    },
-    {
-     "outlet": "The Straits Times",
-     "org": "New York Times",
-     "lean": "center",
-     "title": "Jazz legend Billie Holiday receives posthumous pardon",
-     "link": "https://www.straitstimes.com/world/united-states/jazz-legend-billie-holiday-receives-posthumous-pardon",
-     "when": "2026-12-05T02:15:00+00:00",
-     "kind": "rss",
-     "official": false,
-     "xkind": null
+     "outlet": "Reuters on X (@Reuters)",
+     "org": "Reuters",
+     "lean": "na",
+     "title": "US rejects petition seeking recall of 2.2 million Tesla vehicles over acceleration claims",
+     "link": "https://x.com/Reuters/status/2129221879852384581",
+     "when": "2026-12-05T14:30:29+00:00",
+     "kind": "x",
+     "official": true,
+     "xkind": "official"
     }
    ]
   },
@@ -2812,7 +2513,7 @@
    "summary": "",
    "section": "tech",
    "independent_sources": 2,
-   "agreement": 0.54,
+   "agreement": 0.53,
    "cross_spectrum": false,
    "tech_boost": 1.5,
    "video": null,
@@ -2899,170 +2600,45 @@
    ]
   },
   {
-   "id": "08bd09b900",
-   "headline": "Judge allows Kennedy Center to close for two years for renovations",
-   "summary": "",
-   "section": "world",
-   "independent_sources": 4,
-   "agreement": 0.6,
-   "cross_spectrum": false,
-   "tech_boost": 0.0,
-   "video": null,
-   "sources": [
-    {
-     "outlet": "NBC News",
-     "org": "Comcast",
-     "lean": "lean-left",
-     "title": "Judge allows Kennedy Center to close for two years for renovations",
-     "link": "https://www.nbcnews.com/politics/trump-administration/judge-kennedy-center-trump-close-renovations-rcna598372",
-     "when": "2026-12-04T17:14:04+00:00",
-     "kind": "rss",
-     "official": false,
-     "xkind": null
-    },
-    {
-     "outlet": "Los Angeles Times",
-     "org": "Los Angeles Times",
-     "lean": "lean-left",
-     "title": "Judge allows Kennedy Center to close for renovations, calls Trump 'splenetic uncle at Thanksgiving dinner'",
-     "link": "https://www.latimes.com/entertainment-arts/story/2026-12-04/kennedy-center-closure-renovations-judge-approval",
-     "when": "2026-12-04T18:44:43+00:00",
-     "kind": "rss",
-     "official": false,
-     "xkind": null
-    },
-    {
-     "outlet": "CBS News",
-     "org": "Paramount",
-     "lean": "lean-left",
-     "title": "Judge allows Kennedy Center to close for 2 years for repairs",
-     "link": "https://www.cbsnews.com/news/judge-kennedy-center-renovations-close/",
-     "when": "2026-12-04T18:54:55+00:00",
-     "kind": "rss",
-     "official": false,
-     "xkind": null
-    },
-    {
-     "outlet": "Axios",
-     "org": "Cox Enterprises",
-     "lean": "lean-left",
-     "title": "Trump can proceed with Kennedy Center closure \u2014 but not its renaming",
-     "link": "https://www.axios.com/2026/12/04/trump-kennedy-center-two-year-closure",
-     "when": "2026-12-04T19:24:37+00:00",
-     "kind": "rss",
-     "official": false,
-     "xkind": null
-    }
-   ]
-  },
-  {
-   "id": "4b551b1734",
-   "headline": "New Wolverine PS5 Patch Adds Suit, More Combat Trials, and Permadeath Mode for Free",
-   "summary": "",
-   "section": "gaming",
-   "independent_sources": 4,
-   "agreement": 0.77,
-   "cross_spectrum": false,
-   "tech_boost": 0.0,
-   "video": null,
-   "sources": [
-    {
-     "outlet": "Gematsu",
-     "org": "Gematsu",
-     "lean": "na",
-     "title": "Marvel\u2019s Wolverine update now available, adds new suit, expanded combat options, Permadeath mode, and more",
-     "link": "https://www.gematsu.com/2026/12/marvels-wolverine-update-now-available-adds-new-suit-expanded-combat-options-permadeath-mode-and-more",
-     "when": "2026-12-04T16:12:56+00:00",
-     "kind": "rss",
-     "official": false,
-     "xkind": null
-    },
-    {
-     "outlet": "Push Square",
-     "org": "Hookshot Media",
-     "lean": "na",
-     "title": "New Wolverine PS5 Patch Adds Suit, More Combat Trials, and Permadeath Mode for Free",
-     "link": "https://www.pushsquare.com/news/2026/12/new-wolverine-ps5-patch-adds-suit-more-combat-trials-and-permadeath-mode-for-free",
-     "when": "2026-12-04T16:30:00+00:00",
-     "kind": "rss",
-     "official": false,
-     "xkind": null
-    },
-    {
-     "outlet": "IGN",
-     "org": "IGN Entertainment",
-     "lean": "na",
-     "title": "Marvel's Wolverine Update Adds Expanded Combat Options, New Suit, Nightmare Trials, and More",
-     "link": "https://www.ign.com/articles/marvels-wolverine-update-adds-expanded-combat-options-new-suit-nightmare-trials-and-more",
-     "when": "2026-12-04T16:47:18+00:00",
-     "kind": "rss",
-     "official": false,
-     "xkind": null
-    },
-    {
-     "outlet": "Eurogamer",
-     "org": "IGN Entertainment",
-     "lean": "na",
-     "title": "A Marvel's Wolverine update expands the game's combat, adds permadeath, introduces a beefy boss rush trial, and much more",
-     "link": "https://www.eurogamer.net/marvels-wolverine-update-combat-permadeath-boss-rush",
-     "when": "2026-12-04T17:58:20+00:00",
-     "kind": "rss",
-     "official": false,
-     "xkind": null
-    },
-    {
-     "outlet": "GameSpot",
-     "org": "Fandom",
-     "lean": "na",
-     "title": "Marvel\u2019s Wolverine\u2019s New Permadeath Mode Is A Particularly Cruel Joke",
-     "link": "https://www.gamespot.com/articles/marvel-wolverine-new-permadeath-mode-is-a-particularly-cruel-joke/",
-     "when": "2026-12-04T16:54:34+00:00",
-     "kind": "rss",
-     "official": false,
-     "xkind": null
-    }
-   ]
-  },
-  {
-   "id": "e2aa3c7ce9",
-   "headline": "New York chef who moved from China to support family dies after being beaten by teens on subway",
+   "id": "2905ab43f8",
+   "headline": "Fiona the hippo honored at memorial service in Cincinnati after her death",
    "summary": "",
    "section": "world",
    "independent_sources": 3,
-   "agreement": 0.46,
+   "agreement": 0.44,
    "cross_spectrum": false,
    "tech_boost": 0.0,
    "video": null,
    "sources": [
-    {
-     "outlet": "The Straits Times",
-     "org": "New York Times",
-     "lean": "center",
-     "title": "Chinese immigrant who suffered severe head injuries after attack by teens in Brooklyn subway dies",
-     "link": "https://www.straitstimes.com/world/united-states/chinese-immigrant-who-suffered-severe-head-injuries-after-attack-by-teens-in-brooklyn-subway-dies",
-     "when": "2026-12-05T04:15:00+00:00",
-     "kind": "rss",
-     "official": false,
-     "xkind": null
-    },
     {
      "outlet": "The Independent",
      "org": "Independent",
      "lean": "lean-left",
-     "title": "New York chef who moved from China to support family dies after being beaten by teens on subway",
-     "link": "https://www.independent.co.uk/news/world/americas/liang-jie-cai-death-new-york-chef-china-subway-b3097268.html",
-     "when": "2026-12-05T11:37:36+00:00",
+     "title": "Fiona the hippo honored at memorial service in Cincinnati after her death",
+     "link": "https://www.independent.co.uk/news/world/americas/fiona-hippo-memorial-service-cincinnati-zoo-b3097373.html",
+     "when": "2026-12-05T18:33:46+00:00",
      "kind": "rss",
      "official": false,
      "xkind": null
     },
     {
-     "outlet": "CBS News",
-     "org": "Paramount",
-     "lean": "lean-left",
-     "title": "Chef brutally beaten in subway assault dies, his family announces",
-     "link": "https://www.cbsnews.com/news/liang-jie-cai-brooklyn-subway-beating-victim-dies/",
-     "when": "2026-12-06T01:53:53+00:00",
+     "outlet": "The Globe and Mail",
+     "org": "Globe and Mail",
+     "lean": "center",
+     "title": "Community remembers beloved Fiona the hippo at celebration of life",
+     "link": "https://www.theglobeandmail.com/world/article-community-remembers-beloved-fiona-the-hippo-at-celebration-of-life/",
+     "when": "2026-12-05T20:24:34+00:00",
+     "kind": "rss",
+     "official": false,
+     "xkind": null
+    },
+    {
+     "outlet": "The Straits Times",
+     "org": "Associated Press",
+     "lean": "center",
+     "title": "Beloved Fiona the hippo remembered at memorial for the joy she brought to millions",
+     "link": "https://www.straitstimes.com/world/united-states/beloved-fiona-the-hippo-remembered-at-memorial-for-the-joy-she-brought-to-millions",
+     "when": "2026-12-05T23:44:00+00:00",
      "kind": "rss",
      "official": false,
      "xkind": null
@@ -3127,12 +2703,69 @@
    ]
   },
   {
+   "id": "124abf92b9",
+   "headline": "Chelsea find what\u2019s missing with Xabi Alonso to expose Liverpool\u2019s title-race reality",
+   "summary": "",
+   "section": "sports",
+   "independent_sources": 3,
+   "agreement": 0.51,
+   "cross_spectrum": false,
+   "tech_boost": 0.0,
+   "video": null,
+   "sources": [
+    {
+     "outlet": "The Independent",
+     "org": "Independent",
+     "lean": "lean-left",
+     "title": "Why Liverpool \u2018dodged a bullet\u2019 on Xabi Alonso \u2013 but it can still work for Chelsea",
+     "link": "https://www.independent.co.uk/sport/football/xabi-alonso-chelsea-liverpool-andoni-iraola-b3097250.html",
+     "when": "2026-12-05T09:06:46+00:00",
+     "kind": "rss",
+     "official": false,
+     "xkind": null
+    },
+    {
+     "outlet": "The Independent",
+     "org": "Independent",
+     "lean": "lean-left",
+     "title": "Chelsea find what\u2019s missing with Xabi Alonso to expose Liverpool\u2019s title-race reality",
+     "link": "https://www.independent.co.uk/sport/football/chelsea-liverpool-score-result-xabi-alonso-premier-league-b3097316.html",
+     "when": "2026-12-05T17:59:19+00:00",
+     "kind": "rss",
+     "official": false,
+     "xkind": null
+    },
+    {
+     "outlet": "BBC Sport",
+     "org": "BBC",
+     "lean": "center",
+     "title": "Caicedo in midfield, Welbeck up top - Alonso's Chelsea click",
+     "link": "https://www.bbc.co.uk/sport/football/articles/cwm2mr8v3z47o?at_medium=RSS&at_campaign=rss",
+     "when": "2026-12-05T16:36:06+00:00",
+     "kind": "rss",
+     "official": false,
+     "xkind": null
+    },
+    {
+     "outlet": "ESPN",
+     "org": "Disney",
+     "lean": "lean-left",
+     "title": "What could have been: Xabi Alonso enjoys Chelsea high at the hands of Liverpool",
+     "link": "https://www.espn.com/soccer/story/_/id/50693083/chelsea-liverpool-premier-league-xabi-alonso-iraola",
+     "when": "2026-12-05T17:45:02+00:00",
+     "kind": "rss",
+     "official": false,
+     "xkind": null
+    }
+   ]
+  },
+  {
    "id": "7aef692973",
    "headline": "Beloved Power Rangers PS4 Fighter Suddenly Delisted, Going Offline",
    "summary": "",
    "section": "gaming",
    "independent_sources": 3,
-   "agreement": 0.51,
+   "agreement": 0.5,
    "cross_spectrum": false,
    "tech_boost": 0.0,
    "video": null,
@@ -3177,6 +2810,52 @@
      "title": "Power Rangers Fighting Game To End Service This Month, Immediately Delisting From Digital Purchase",
      "link": "https://kotaku.com/power-rangersfighting-game-to-end-service-this-month-immediately-delisting-from-digital-purchase-2001005237",
      "when": "2026-12-05T17:23:06+00:00",
+     "kind": "rss",
+     "official": false,
+     "xkind": null
+    }
+   ]
+  },
+  {
+   "id": "568fbd7224",
+   "headline": "Eisenkot Says He Hopes to Have New Israel Government in Place in the Next Week",
+   "summary": "",
+   "section": "world",
+   "independent_sources": 3,
+   "agreement": 0.51,
+   "cross_spectrum": false,
+   "tech_boost": 0.0,
+   "video": null,
+   "sources": [
+    {
+     "outlet": "The New York Times",
+     "org": "New York Times",
+     "lean": "lean-left",
+     "title": "Eisenkot Says He Hopes to Have New Israel Government in Place in the Next Week",
+     "link": "https://www.nytimes.com/2026/12/04/world/middleeast/eisenkot-israel-government-coalition-talks-paused-sabbath.html",
+     "when": "2026-12-04T17:47:35+00:00",
+     "kind": "rss",
+     "official": false,
+     "xkind": null
+    },
+    {
+     "outlet": "The Washington Post",
+     "org": "Washington Post",
+     "lean": "lean-left",
+     "title": "Eisenkot rebuffs 11th-hour unity government push by Netanyahu",
+     "link": "https://www.washingtonpost.com/world/2026/12/04/eisenkot-rebuffs-11th-hour-unity-government-push-by-netanyahu/",
+     "when": "2026-12-04T21:00:01+00:00",
+     "kind": "rss",
+     "official": false,
+     "xkind": null
+    },
+    {
+     "outlet": "The Independent",
+     "org": "Independent",
+     "lean": "lean-left",
+     "title": "Is this the end for Netanyahu? Eisenkot in race against time to form government before deadline",
+     "link": "https://www.independent.co.uk/news/world/middle-east/netanyahu-israel-election-eisenkot-deadline-b3097331.html",
+     "when": "2026-12-05T17:11:24+00:00",
      "kind": "rss",
      "official": false,
      "xkind": null
@@ -3235,7 +2914,7 @@
    "summary": "",
    "section": "world",
    "independent_sources": 3,
-   "agreement": 0.59,
+   "agreement": 0.58,
    "cross_spectrum": false,
    "tech_boost": 0.0,
    "video": null,
@@ -3276,12 +2955,349 @@
    ]
   },
   {
+   "id": "69990f4428",
+   "headline": "Donald Trump posthumously pardons singer Billie Holiday",
+   "summary": "",
+   "section": "world",
+   "independent_sources": 3,
+   "agreement": 0.66,
+   "cross_spectrum": false,
+   "tech_boost": 0.0,
+   "video": null,
+   "sources": [
+    {
+     "outlet": "Sky News",
+     "org": "Comcast",
+     "lean": "center",
+     "title": "Donald Trump posthumously pardons singer Billie Holiday",
+     "link": "https://news.sky.com/story/donald-trump-posthumously-pardons-singer-billie-holiday-for-1947-drugs-conviction-13620107",
+     "when": "2026-12-04T20:56:00+00:00",
+     "kind": "rss",
+     "official": false,
+     "xkind": null
+    },
+    {
+     "outlet": "PBS News",
+     "org": "Associated Press",
+     "lean": "lean-left",
+     "title": "Trump awards posthumous pardon to singer Billie Holiday for 1940s federal drug conviction",
+     "link": "https://www.pbs.org/newshour/politics/trump-awards-posthumous-pardon-to-singer-billie-holiday-for-1940s-federal-drug-conviction",
+     "when": "2026-12-04T23:31:15+00:00",
+     "kind": "rss",
+     "official": false,
+     "xkind": null
+    },
+    {
+     "outlet": "CBS News",
+     "org": "Paramount",
+     "lean": "lean-left",
+     "title": "Trump pardons singer Billie Holiday, golfer Stephen Ames",
+     "link": "https://www.cbsnews.com/news/trump-pardons-billie-holiday-stephen-ames-clemency/",
+     "when": "2026-12-05T00:20:47+00:00",
+     "kind": "rss",
+     "official": false,
+     "xkind": null
+    }
+   ]
+  },
+  {
+   "id": "08bd09b900",
+   "headline": "Trump can proceed with Kennedy Center closure \u2014 but not its renaming",
+   "summary": "",
+   "section": "world",
+   "independent_sources": 3,
+   "agreement": 0.42,
+   "cross_spectrum": false,
+   "tech_boost": 0.0,
+   "video": null,
+   "sources": [
+    {
+     "outlet": "Los Angeles Times",
+     "org": "Los Angeles Times",
+     "lean": "lean-left",
+     "title": "Judge allows Kennedy Center to close for renovations, calls Trump 'splenetic uncle at Thanksgiving dinner'",
+     "link": "https://www.latimes.com/entertainment-arts/story/2026-12-04/kennedy-center-closure-renovations-judge-approval",
+     "when": "2026-12-04T18:44:43+00:00",
+     "kind": "rss",
+     "official": false,
+     "xkind": null
+    },
+    {
+     "outlet": "CBS News",
+     "org": "Paramount",
+     "lean": "lean-left",
+     "title": "Judge allows Kennedy Center to close for 2 years for repairs",
+     "link": "https://www.cbsnews.com/news/judge-kennedy-center-renovations-close/",
+     "when": "2026-12-04T18:54:55+00:00",
+     "kind": "rss",
+     "official": false,
+     "xkind": null
+    },
+    {
+     "outlet": "Axios",
+     "org": "Cox Enterprises",
+     "lean": "lean-left",
+     "title": "Trump can proceed with Kennedy Center closure \u2014 but not its renaming",
+     "link": "https://www.axios.com/2026/12/04/trump-kennedy-center-two-year-closure",
+     "when": "2026-12-04T19:24:37+00:00",
+     "kind": "rss",
+     "official": false,
+     "xkind": null
+    }
+   ]
+  },
+  {
+   "id": "e26c435dc3",
+   "headline": "Sarkisian urges Texas to 'flush' frustrating SEC title loss, look ahead to CFP",
+   "summary": "",
+   "section": "sports",
+   "independent_sources": 2,
+   "agreement": 0.37,
+   "cross_spectrum": false,
+   "tech_boost": 0.0,
+   "video": null,
+   "sources": [
+    {
+     "outlet": "CBS Sports",
+     "org": "Paramount",
+     "lean": "lean-left",
+     "title": "Texas' CFP status up in the air after Longhorns' lopsided SEC Championship loss to Georgia",
+     "link": "https://www.cbssports.com/college-football/news/texas-cfp-status-sec-championship-loss-georgia/",
+     "when": "2026-12-06T02:31:49+00:00",
+     "kind": "rss",
+     "official": false,
+     "xkind": null
+    },
+    {
+     "outlet": "ESPN",
+     "org": "Disney",
+     "lean": "lean-left",
+     "title": "Sarkisian urges Texas to 'flush' frustrating SEC title loss, look ahead to CFP",
+     "link": "https://www.espn.com/college-football/story/_/id/50698546/steve-sarkisian-urges-texas-flush-sec-title-loss-georgia",
+     "when": "2026-12-06T04:40:41+00:00",
+     "kind": "rss",
+     "official": false,
+     "xkind": null
+    }
+   ]
+  },
+  {
+   "id": "d6e0b7dcbd",
+   "headline": "Mario Cristobal defends costly fake field goal after Miami's ACC title game loss to Wake Forest",
+   "summary": "",
+   "section": "sports",
+   "independent_sources": 2,
+   "agreement": 0.38,
+   "cross_spectrum": false,
+   "tech_boost": 0.0,
+   "video": null,
+   "sources": [
+    {
+     "outlet": "CBS Sports",
+     "org": "Paramount",
+     "lean": "lean-left",
+     "title": "Mario Cristobal defends costly fake field goal after Miami's ACC title game loss to Wake Forest",
+     "link": "https://www.cbssports.com/college-football/news/mario-cristobal-fake-field-goal-miami-wake-forest-acc-championship-game/",
+     "when": "2026-12-06T02:54:39+00:00",
+     "kind": "rss",
+     "official": false,
+     "xkind": null
+    },
+    {
+     "outlet": "ESPN",
+     "org": "Disney",
+     "lean": "lean-left",
+     "title": "Wake wins ACC title, makes case for top-4 CFP seed: 'You've got to respect us now'",
+     "link": "https://www.espn.com/college-football/story/_/id/50694783/wake-forest-battles-back-upset-miami-acc-title",
+     "when": "2026-12-06T04:40:23+00:00",
+     "kind": "rss",
+     "official": false,
+     "xkind": null
+    }
+   ]
+  },
+  {
+   "id": "f6b24aaa32",
+   "headline": "Tatum and Pritchard lead Celtics past Pistons in NBA Cup quarterfinal, 117-103",
+   "summary": "",
+   "section": "sports",
+   "independent_sources": 2,
+   "agreement": 0.6,
+   "cross_spectrum": false,
+   "tech_boost": 0.0,
+   "video": null,
+   "sources": [
+    {
+     "outlet": "ABC News",
+     "org": "Associated Press",
+     "lean": "lean-left",
+     "title": "Tatum and Pritchard lead Celtics past Pistons in NBA Cup quarterfinal, 117-103",
+     "link": "https://abcnews.com/Sports/wireStory/tatum-pritchard-lead-celtics-past-pistons-nba-cup-138698495",
+     "when": "2026-12-06T04:21:02+00:00",
+     "kind": "rss",
+     "official": false,
+     "xkind": null
+    },
+    {
+     "outlet": "ESPN",
+     "org": "Disney",
+     "lean": "lean-left",
+     "title": "Tatum, Pritchard combine for 50 in NBA Cup win over Pistons",
+     "link": "https://www.espn.com/nba/story/_/id/50699248/tatum-pritchard-combine-50-nba-cup-win-pistons",
+     "when": "2026-12-06T04:40:23+00:00",
+     "kind": "rss",
+     "official": false,
+     "xkind": null
+    }
+   ]
+  },
+  {
+   "id": "1fd0de14c5",
+   "headline": "Canada wins the CONCACAF W Championship with a 3-1 victory over Jamaica",
+   "summary": "",
+   "section": "sports",
+   "independent_sources": 2,
+   "agreement": 0.62,
+   "cross_spectrum": false,
+   "tech_boost": 0.0,
+   "video": null,
+   "sources": [
+    {
+     "outlet": "ABC News",
+     "org": "Associated Press",
+     "lean": "lean-left",
+     "title": "Canada wins the CONCACAF W Championship with a 3-1 victory over Jamaica",
+     "link": "https://abcnews.com/Sports/wireStory/canada-wins-concacaf-championship-3-1-victory-jamaica-138697843",
+     "when": "2026-12-06T01:58:19+00:00",
+     "kind": "rss",
+     "official": false,
+     "xkind": null
+    },
+    {
+     "outlet": "CBS Sports",
+     "org": "Paramount",
+     "lean": "lean-left",
+     "title": "Canada claim Concacaf W Championship after lopsided victory over Jamaica, win first title since 2010",
+     "link": "https://www.cbssports.com/soccer/news/canada-concacaf-w-championship-lopsided-win-over-jamaica-first-title-since-2010/",
+     "when": "2026-12-06T04:16:24+00:00",
+     "kind": "rss",
+     "official": false,
+     "xkind": null
+    }
+   ]
+  },
+  {
+   "id": "fcaba39cfc",
+   "headline": "Convoy of Venezuela opposition leader Machado targeted with stones, bottles",
+   "summary": "",
+   "section": "world",
+   "independent_sources": 2,
+   "agreement": 0.55,
+   "cross_spectrum": false,
+   "tech_boost": 0.0,
+   "video": null,
+   "sources": [
+    {
+     "outlet": "The Straits Times",
+     "org": "SPH Media",
+     "lean": "center",
+     "title": "Convoy of Venezuela opposition leader Machado targeted with stones, bottles",
+     "link": "https://www.straitstimes.com/world/convoy-of-venezuelan-opposition-leader-machado-targeted-with-stones-bottles",
+     "when": "2026-12-05T15:00:58+00:00",
+     "kind": "rss",
+     "official": false,
+     "xkind": null
+    },
+    {
+     "outlet": "RT\u00c9 News",
+     "org": "RTE",
+     "lean": "center",
+     "title": "Venezuela government supporters attack Machado convoy",
+     "link": "https://www.rte.ie/news/world/2026/1206/1601845-venezuela-macado-attack/",
+     "when": "2026-12-06T03:35:15+00:00",
+     "kind": "rss",
+     "official": false,
+     "xkind": null
+    }
+   ]
+  },
+  {
+   "id": "1fa817af85",
+   "headline": "Human remains found after shark attacks surfer in Australia",
+   "summary": "",
+   "section": "world",
+   "independent_sources": 2,
+   "agreement": 0.71,
+   "cross_spectrum": false,
+   "tech_boost": 0.0,
+   "video": null,
+   "sources": [
+    {
+     "outlet": "Sky News",
+     "org": "Comcast",
+     "lean": "center",
+     "title": "Human remains found after shark attacks surfer in Australia",
+     "link": "https://news.sky.com/story/human-remains-found-after-shark-attack-on-surfer-in-australia-13620642",
+     "when": "2026-12-06T02:30:00+00:00",
+     "kind": "rss",
+     "official": false,
+     "xkind": null
+    },
+    {
+     "outlet": "BBC News",
+     "org": "BBC",
+     "lean": "center",
+     "title": "Surfer dies in shark attack in eastern Australia",
+     "link": "https://www.bbc.co.uk/news/articles/cqg7le3xp31eo?at_medium=RSS&at_campaign=rss",
+     "when": "2026-12-06T03:04:45+00:00",
+     "kind": "rss",
+     "official": false,
+     "xkind": null
+    }
+   ]
+  },
+  {
+   "id": "a4fa42644b",
+   "headline": "Iran to lose all oil revenue by end of year, CIA chief says",
+   "summary": "",
+   "section": "world",
+   "independent_sources": 2,
+   "agreement": 0.62,
+   "cross_spectrum": false,
+   "tech_boost": 0.0,
+   "video": null,
+   "sources": [
+    {
+     "outlet": "The Straits Times",
+     "org": "Bloomberg",
+     "lean": "center",
+     "title": "Iran to lose all oil revenue by end of year, CIA chief says",
+     "link": "https://www.straitstimes.com/world/middle-east/iran-to-lose-all-oil-revenue-by-end-of-year-cia-chief-says",
+     "when": "2026-12-06T01:15:00+00:00",
+     "kind": "rss",
+     "official": false,
+     "xkind": null
+    },
+    {
+     "outlet": "NBC News",
+     "org": "Comcast",
+     "lean": "lean-left",
+     "title": "CIA director: By end of month, Iran will have no more oil revenue",
+     "link": "https://www.nbcnews.com/politics/national-security/cia-director-end-month-iran-will-no-oil-revenue-rcna613046",
+     "when": "2026-12-06T02:21:28+00:00",
+     "kind": "rss",
+     "official": false,
+     "xkind": null
+    }
+   ]
+  },
+  {
    "id": "ba1a61e9f4",
    "headline": "France to halve Russian tourist visas",
    "summary": "",
    "section": "world",
    "independent_sources": 2,
-   "agreement": 0.48,
+   "agreement": 0.49,
    "cross_spectrum": false,
    "tech_boost": 0.0,
    "video": null,
@@ -3322,76 +3338,6 @@
    ]
   },
   {
-   "id": "04aea3bd1e",
-   "headline": "Brazil Supreme Court reviews law that would reduce ex-president Bolsonaro's sentence",
-   "summary": "",
-   "section": "world",
-   "independent_sources": 2,
-   "agreement": 0.39,
-   "cross_spectrum": false,
-   "tech_boost": 0.0,
-   "video": null,
-   "sources": [
-    {
-     "outlet": "ABC News",
-     "org": "Associated Press",
-     "lean": "lean-left",
-     "title": "Brazil Supreme Court reviews law that would reduce ex-president Bolsonaro's sentence",
-     "link": "https://abcnews.com/International/wireStory/brazils-supreme-court-reviews-law-reduce-president-bolsonaros-138666073",
-     "when": "2026-12-04T15:49:01+00:00",
-     "kind": "rss",
-     "official": false,
-     "xkind": null
-    },
-    {
-     "outlet": "The Straits Times",
-     "org": "Reuters",
-     "lean": "center",
-     "title": "Brazil ex-president Bolsonaro released from hospital",
-     "link": "https://www.straitstimes.com/world/brazil-ex-president-bolsonaro-released-from-hospital",
-     "when": "2026-12-06T00:07:55+00:00",
-     "kind": "rss",
-     "official": false,
-     "xkind": null
-    }
-   ]
-  },
-  {
-   "id": "19c353f24e",
-   "headline": "Megan Mitton elected leader of New Brunswick Greens in uncontested election",
-   "summary": "",
-   "section": "world",
-   "independent_sources": 2,
-   "agreement": 0.54,
-   "cross_spectrum": false,
-   "tech_boost": 0.0,
-   "video": null,
-   "sources": [
-    {
-     "outlet": "Global News",
-     "org": "Corus",
-     "lean": "center",
-     "title": "New Brunswick Greens elect Megan Mitton as leader after one-candidate race",
-     "link": "https://globalnews.ca/news/12180538/new-brunswick-greens-leader/",
-     "when": "2026-12-05T16:05:27+00:00",
-     "kind": "rss",
-     "official": false,
-     "xkind": null
-    },
-    {
-     "outlet": "The Globe and Mail",
-     "org": "Globe and Mail",
-     "lean": "center",
-     "title": "Megan Mitton elected leader of New Brunswick Greens in uncontested election",
-     "link": "https://www.theglobeandmail.com/world/article-megan-mitton-elected-leader-of-new-brunswick-greens-in-uncontested/",
-     "when": "2026-12-05T23:15:58+00:00",
-     "kind": "rss",
-     "official": false,
-     "xkind": null
-    }
-   ]
-  },
-  {
    "id": "99f4ce3672",
    "headline": "The Boys Prequel Vought Rising Officially Sets Early 2027 Release Date",
    "summary": "",
@@ -3420,6 +3366,52 @@
      "title": "The Boys Prequel Vought Rising Officially Sets Early 2027 Release Date",
      "link": "https://www.polygon.com/the-boys-spinoff-vought-rising-officially-sets-early-2027-release-date-on-prime-video/",
      "when": "2026-12-05T22:42:12+00:00",
+     "kind": "rss",
+     "official": false,
+     "xkind": null
+    }
+   ]
+  },
+  {
+   "id": "22d218d17b",
+   "headline": "Man shot by ICE officer in San Antonio in critical condition, lawyer says",
+   "summary": "",
+   "section": "world",
+   "independent_sources": 2,
+   "agreement": 0.7,
+   "cross_spectrum": false,
+   "tech_boost": 0.0,
+   "video": null,
+   "sources": [
+    {
+     "outlet": "The Independent",
+     "org": "Independent",
+     "lean": "lean-left",
+     "title": "Man shot by ICE in San Antonio in critical but stable condition, Hispanic civil rights group says",
+     "link": "https://www.independent.co.uk/news/world/americas/hispanic-honduras-texas-san-antonio-donald-trump-b3097392.html",
+     "when": "2026-12-05T19:42:08+00:00",
+     "kind": "rss",
+     "official": false,
+     "xkind": null
+    },
+    {
+     "outlet": "PBS News",
+     "org": "Associated Press",
+     "lean": "lean-left",
+     "title": "Man shot by ICE in San Antonio in critical but stable condition, Hispanic civil rights group says",
+     "link": "https://www.pbs.org/newshour/nation/man-shot-by-ice-in-san-antonio-in-critical-but-stable-condition-hispanic-civil-rights-group-says",
+     "when": "2026-12-05T20:46:34+00:00",
+     "kind": "rss",
+     "official": false,
+     "xkind": null
+    },
+    {
+     "outlet": "NBC News",
+     "org": "Comcast",
+     "lean": "lean-left",
+     "title": "Man shot by ICE officer in San Antonio in critical condition, lawyer says",
+     "link": "https://www.nbcnews.com/news/us-news/man-shot-ice-officer-san-antonio-critical-condition-rcna612997",
+     "when": "2026-12-05T22:28:23+00:00",
      "kind": "rss",
      "official": false,
      "xkind": null
@@ -3467,7 +3459,7 @@
    "summary": "",
    "section": "gaming",
    "independent_sources": 2,
-   "agreement": 0.43,
+   "agreement": 0.44,
    "cross_spectrum": false,
    "tech_boost": 0.0,
    "video": null,
@@ -3502,7 +3494,7 @@
    "summary": "",
    "section": "world",
    "independent_sources": 2,
-   "agreement": 0.65,
+   "agreement": 0.64,
    "cross_spectrum": false,
    "tech_boost": 0.0,
    "video": null,
@@ -3764,47 +3756,12 @@
    ]
   },
   {
-   "id": "adc65ff641",
-   "headline": "Ukrainian soldier lost eyes, hands and much of his face. His wife wants world to see",
-   "summary": "",
-   "section": "world",
-   "independent_sources": 2,
-   "agreement": 0.48,
-   "cross_spectrum": false,
-   "tech_boost": 0.0,
-   "video": null,
-   "sources": [
-    {
-     "outlet": "The Independent",
-     "org": "Independent",
-     "lean": "lean-left",
-     "title": "A soldier lost his eyes and hands in Ukraine. His wife pleads with public not to look away",
-     "link": "https://www.independent.co.uk/news/world/europe/ukraine-soldier-blind-sasha-pylypets-b3097263.html",
-     "when": "2026-12-05T10:52:40+00:00",
-     "kind": "rss",
-     "official": false,
-     "xkind": null
-    },
-    {
-     "outlet": "ABC News",
-     "org": "Associated Press",
-     "lean": "lean-left",
-     "title": "Ukrainian soldier lost eyes, hands and much of his face. His wife wants world to see",
-     "link": "https://abcnews.com/International/wireStory/ukrainian-soldier-lost-eyes-hands-face-wife-world-138685125",
-     "when": "2026-12-05T18:39:44+00:00",
-     "kind": "rss",
-     "official": false,
-     "xkind": null
-    }
-   ]
-  },
-  {
    "id": "0d04b5ac57",
    "headline": "Teaser Suggests Brand New Day\u2019s Post-Credits Scene Ties Into Upcoming Spider-Verse Film, Not Doomsday",
    "summary": "",
    "section": "gaming",
    "independent_sources": 2,
-   "agreement": 0.6,
+   "agreement": 0.61,
    "cross_spectrum": false,
    "tech_boost": 0.0,
    "video": null,
@@ -3904,58 +3861,12 @@
    ]
   },
   {
-   "id": "124abf92b9",
-   "headline": "Chelsea find what\u2019s missing with Xabi Alonso to expose Liverpool\u2019s title-race reality",
-   "summary": "",
-   "section": "sports",
-   "independent_sources": 2,
-   "agreement": 0.41,
-   "cross_spectrum": false,
-   "tech_boost": 0.0,
-   "video": null,
-   "sources": [
-    {
-     "outlet": "The Independent",
-     "org": "Independent",
-     "lean": "lean-left",
-     "title": "Why Liverpool \u2018dodged a bullet\u2019 on Xabi Alonso \u2013 but it can still work for Chelsea",
-     "link": "https://www.independent.co.uk/sport/football/xabi-alonso-chelsea-liverpool-andoni-iraola-b3097250.html",
-     "when": "2026-12-05T09:06:46+00:00",
-     "kind": "rss",
-     "official": false,
-     "xkind": null
-    },
-    {
-     "outlet": "The Independent",
-     "org": "Independent",
-     "lean": "lean-left",
-     "title": "Chelsea find what\u2019s missing with Xabi Alonso to expose Liverpool\u2019s title-race reality",
-     "link": "https://www.independent.co.uk/sport/football/chelsea-liverpool-score-result-xabi-alonso-premier-league-b3097316.html",
-     "when": "2026-12-05T17:59:19+00:00",
-     "kind": "rss",
-     "official": false,
-     "xkind": null
-    },
-    {
-     "outlet": "BBC Sport",
-     "org": "BBC",
-     "lean": "center",
-     "title": "Caicedo in midfield, Welbeck up top - Alonso's Chelsea click",
-     "link": "https://www.bbc.co.uk/sport/football/articles/cwm2mr8v3z47o?at_medium=RSS&at_campaign=rss",
-     "when": "2026-12-05T16:36:06+00:00",
-     "kind": "rss",
-     "official": false,
-     "xkind": null
-    }
-   ]
-  },
-  {
    "id": "c623b28cb8",
    "headline": "New guidelines will result in more Americans being diagnosed with iron deficiency",
    "summary": "",
    "section": "health",
    "independent_sources": 2,
-   "agreement": 0.56,
+   "agreement": 0.58,
    "cross_spectrum": false,
    "tech_boost": 0.0,
    "video": null,
@@ -3990,7 +3901,7 @@
    "summary": "",
    "section": "world",
    "independent_sources": 2,
-   "agreement": 0.64,
+   "agreement": 0.63,
    "cross_spectrum": false,
    "tech_boost": 0.0,
    "video": null,
@@ -4025,7 +3936,7 @@
    "summary": "",
    "section": "sports",
    "independent_sources": 2,
-   "agreement": 0.44,
+   "agreement": 0.43,
    "cross_spectrum": false,
    "tech_boost": 0.0,
    "video": null,
@@ -4055,34 +3966,34 @@
    ]
   },
   {
-   "id": "436eed1e01",
-   "headline": "Ethiopia scraps the prime minister\u2019s post. 3 things to know as Abiy moves to the presidency",
+   "id": "32b102afcb",
+   "headline": "Ken Levine's Long-Awaited Judas Looking Like a Lock for The Game Awards",
    "summary": "",
-   "section": "world",
+   "section": "gaming",
    "independent_sources": 2,
-   "agreement": 0.37,
+   "agreement": 0.39,
    "cross_spectrum": false,
    "tech_boost": 0.0,
    "video": null,
    "sources": [
     {
-     "outlet": "ABC News",
-     "org": "Associated Press",
-     "lean": "lean-left",
-     "title": "Ethiopia scraps the prime minister\u2019s post. 3 things to know as Abiy moves to the presidency",
-     "link": "https://abcnews.com/International/wireStory/ethiopia-scraps-prime-ministers-post-3-things-abiy-138664389",
-     "when": "2026-12-04T14:47:38+00:00",
+     "outlet": "PC Gamer",
+     "org": "Future",
+     "lean": "na",
+     "title": "A new technology 'that will literally change your future' will be revealed at The Game Awards, says Geoff Keighley",
+     "link": "https://www.pcgamer.com/gaming-industry/events-conferences/a-new-technology-that-will-literally-change-your-future-will-be-revealed-at-the-game-awards-says-geoff-keighley/",
+     "when": "2026-12-05T00:41:02+00:00",
      "kind": "rss",
      "official": false,
      "xkind": null
     },
     {
-     "outlet": "France 24",
-     "org": "France Medias Monde",
-     "lean": "center",
-     "title": "Ethiopia: Major constitutional reform paves the way for PM Abiy Ahmed to become president",
-     "link": "https://www.france24.com/en/ethiopia-major-constitutional-reform-paves-the-way-for-pm-abiy-ahmed-to-become-president",
-     "when": "2026-12-05T15:30:46+00:00",
+     "outlet": "Push Square",
+     "org": "Hookshot Media",
+     "lean": "na",
+     "title": "Ken Levine's Long-Awaited Judas Looking Like a Lock for The Game Awards",
+     "link": "https://www.pushsquare.com/news/2026/12/ken-levines-long-awaited-judas-looking-like-a-lock-for-the-game-awards",
+     "when": "2026-12-05T15:30:00+00:00",
      "kind": "rss",
      "official": false,
      "xkind": null
@@ -4165,7 +4076,7 @@
    "summary": "",
    "section": "science",
    "independent_sources": 2,
-   "agreement": 0.66,
+   "agreement": 0.67,
    "cross_spectrum": false,
    "tech_boost": 0.0,
    "video": null,
@@ -4206,69 +4117,34 @@
    ]
   },
   {
-   "id": "cabfe95bc6",
-   "headline": "Moscow demands the release of a Russian TV journalist in ICE custody",
+   "id": "8ac3426954",
+   "headline": "ICE agent shoots man in Texas, leaving him hospitalised",
    "summary": "",
    "section": "world",
    "independent_sources": 2,
-   "agreement": 0.44,
+   "agreement": 0.39,
    "cross_spectrum": false,
    "tech_boost": 0.0,
    "video": null,
    "sources": [
     {
-     "outlet": "NPR",
-     "org": "NPR",
-     "lean": "lean-left",
-     "title": "Moscow demands the release of a Russian TV journalist in ICE custody",
-     "link": "https://www.npr.org/2026/12/04/g-s1-156938/ice-detains-russian-journalist-mikhail-akinchenko",
-     "when": "2026-12-04T16:21:45+00:00",
+     "outlet": "RT\u00c9 News",
+     "org": "RTE",
+     "lean": "center",
+     "title": "ICE agent critically injures man in Texas shooting",
+     "link": "https://www.rte.ie/news/us/2026/1205/1601780-ice-shooting-texas/",
+     "when": "2026-12-05T04:28:11+00:00",
      "kind": "rss",
      "official": false,
      "xkind": null
     },
     {
-     "outlet": "The Independent",
-     "org": "Independent",
-     "lean": "lean-left",
-     "title": "Russia demands release of journalist arrested by ICE in Virginia",
-     "link": "https://www.independent.co.uk/news/world/americas/us-politics/russia-journalist-ice-arrest-virginia-b3097246.html",
-     "when": "2026-12-05T08:54:09+00:00",
-     "kind": "rss",
-     "official": false,
-     "xkind": null
-    }
-   ]
-  },
-  {
-   "id": "83827c2992",
-   "headline": "Forensics Student Obsessed With \u2018Dexter\u2019 Gets 25-Year Sentence for Murder",
-   "summary": "",
-   "section": "world",
-   "independent_sources": 2,
-   "agreement": 0.52,
-   "cross_spectrum": false,
-   "tech_boost": 0.0,
-   "video": null,
-   "sources": [
-    {
-     "outlet": "CBS News",
-     "org": "Paramount",
-     "lean": "lean-left",
-     "title": "Forensics student jailed for life for murder copying \"Dexter\" TV show",
-     "link": "https://www.cbsnews.com/news/dexter-murder-benjamin-day-maria-saceanu/",
-     "when": "2026-12-04T16:16:00+00:00",
-     "kind": "rss",
-     "official": false,
-     "xkind": null
-    },
-    {
-     "outlet": "The New York Times",
-     "org": "New York Times",
-     "lean": "lean-left",
-     "title": "Forensics Student Obsessed With \u2018Dexter\u2019 Gets 25-Year Sentence for Murder",
-     "link": "https://www.nytimes.com/2026/12/04/world/europe/uk-college-student-murder-sentencing-dexter.html",
-     "when": "2026-12-05T04:33:16+00:00",
+     "outlet": "The Straits Times",
+     "org": "Reuters",
+     "lean": "center",
+     "title": "ICE agent shoots man in Texas, leaving him hospitalised",
+     "link": "https://www.straitstimes.com/world/united-states/ice-agent-shoots-man-in-texas-leaving-him-hospitalised",
+     "when": "2026-12-05T05:05:00+00:00",
      "kind": "rss",
      "official": false,
      "xkind": null
@@ -4281,7 +4157,7 @@
    "summary": "",
    "section": "gaming",
    "independent_sources": 2,
-   "agreement": 0.4,
+   "agreement": 0.39,
    "cross_spectrum": false,
    "tech_boost": 0.0,
    "video": null,
@@ -4304,41 +4180,6 @@
      "title": "Pok\u00e9mon Winds & Waves Starter Pok\u00e9mon Plush Revealed, Worldwide Release Confirmed",
      "link": "https://www.nintendolife.com/news/2026/12/pokemon-winds-and-waves-starter-pokemon-plush-revealed-worldwide-release-confirmed",
      "when": "2026-12-05T01:15:00+00:00",
-     "kind": "rss",
-     "official": false,
-     "xkind": null
-    }
-   ]
-  },
-  {
-   "id": "bf6e5e860b",
-   "headline": "WoW Forever Gets Pirate Raid Teaser \u2014 Check Out a First Look",
-   "summary": "",
-   "section": "gaming",
-   "independent_sources": 2,
-   "agreement": 0.42,
-   "cross_spectrum": false,
-   "tech_boost": 0.0,
-   "video": null,
-   "sources": [
-    {
-     "outlet": "IGN",
-     "org": "IGN Entertainment",
-     "lean": "na",
-     "title": "WoW Forever Gets Pirate Raid Teaser \u2014 Check Out a First Look",
-     "link": "https://www.ign.com/articles/wow-forever-gets-pirate-raid-teaser-check-out-a-first-look",
-     "when": "2026-12-04T16:56:31+00:00",
-     "kind": "rss",
-     "official": false,
-     "xkind": null
-    },
-    {
-     "outlet": "Kotaku",
-     "org": "Keleops",
-     "lean": "na",
-     "title": "World Of Warcraft: Forever Is Teasing A Brand New, Pirate-Themed Raid",
-     "link": "https://kotaku.com/world-of-warcraft-forever-is-teasing-a-brand-new-pirate-themed-raid-2001004259",
-     "when": "2026-12-04T23:02:16+00:00",
      "kind": "rss",
      "official": false,
      "xkind": null
@@ -4374,41 +4215,6 @@
      "title": "AppleCare+ for Mac gets multiple price hikes, but some plans are getting cheaper",
      "link": "https://9to5mac.com/2026/12/04/applecare-for-mac-gets-multiple-price-hikes-but-some-plans-are-getting-cheaper/",
      "when": "2026-12-04T22:54:59+00:00",
-     "kind": "rss",
-     "official": false,
-     "xkind": null
-    }
-   ]
-  },
-  {
-   "id": "6d6d1bc1a2",
-   "headline": "PUBG creator's studio quietly filed for bankruptcy and ceased operations in August",
-   "summary": "",
-   "section": "gaming",
-   "independent_sources": 2,
-   "agreement": 0.54,
-   "cross_spectrum": false,
-   "tech_boost": 0.0,
-   "video": null,
-   "sources": [
-    {
-     "outlet": "Eurogamer",
-     "org": "IGN Entertainment",
-     "lean": "na",
-     "title": "PUBG creator Brendan Greene's studio PlayerUnknown Productions has filed for bankruptcy",
-     "link": "https://www.eurogamer.net/brendan-greene-playerunknown-productions-brankruptcy",
-     "when": "2026-12-04T15:48:30+00:00",
-     "kind": "rss",
-     "official": false,
-     "xkind": null
-    },
-    {
-     "outlet": "PC Gamer",
-     "org": "Future",
-     "lean": "na",
-     "title": "PUBG creator's studio quietly filed for bankruptcy and ceased operations in August",
-     "link": "https://www.pcgamer.com/games/survival-crafting/pubg-creators-studio-quietly-filed-for-bankruptcy-and-ceased-operations-in-august/",
-     "when": "2026-12-04T22:13:26+00:00",
      "kind": "rss",
      "official": false,
      "xkind": null
@@ -4488,38 +4294,6 @@
  ],
  "dropped_anonymous_or_weak": [
   {
-   "reason": "could not read any report to confirm on-the-record sourcing",
-   "headline": "Game Informer Veterans Respond To GameStop\u2019s Attempt To Auction Off Vault",
-   "sources": [
-    [
-     "GameSpot",
-     "https://www.gamespot.com/articles/game-informer-veterans-respond-to-gamestops-attempt-to-auction-off-vault/"
-    ],
-    [
-     "Kotaku",
-     "https://kotaku.com/game-informer-has-approached-gamestop-to-get-its-priceless-game-vault-back-the-concept-of-selling-its-contents-was-and-is-sacrilege-2001004207"
-    ],
-    [
-     "Kotaku",
-     "https://kotaku.com/ebay-will-pull-gamestops-100-million-game-informer-vault-auction-over-policy-violation-2001004251"
-    ]
-   ]
-  },
-  {
-   "reason": "anonymous or rumour attribution: New York Post: \"according to a report\"",
-   "headline": "A Federal Subpoena To A Cannabis Company Has An Ilhan Omar Connection",
-   "sources": [
-    [
-     "The Daily Wire",
-     "https://www.dailywire.com/news/a-federal-subpoena-to-a-cannabis-company-has-an-ilhan-omar-connection"
-    ],
-    [
-     "New York Post",
-     "https://nypost.com/2026/12/05/us-news/ilhan-omar-probe-zeroes-in-on-husbands-pot-business-dealings-report/"
-    ]
-   ]
-  },
-  {
    "reason": "anonymous or rumour attribution: MacRumors: \"LEAKS\"",
    "headline": "Disney+ App Now Optimized for iPhone Duo",
    "sources": [
@@ -4560,13 +4334,17 @@
      "https://thenextweb.com/news/openai-brockman-memo-revenue-north-star-ipo"
     ],
     [
+     "CNBC",
+     "https://www.cnbc.com/2026/12/04/openai-revenue-target-wsj.html"
+    ],
+    [
      "Gizmodo",
      "https://gizmodo.com/openai-has-a-new-north-star-and-its-not-more-users-2000849290"
     ]
    ]
   },
   {
-   "reason": "anonymous or rumour attribution: IGN: \"Reportedly\"; Kotaku: \"Leaked\"; Polygon: \"Leaks\"",
+   "reason": "anonymous or rumour attribution: IGN: \"Reportedly\"; Kotaku: \"Leaked\"",
    "headline": "EA\u2019s Iron Man Trailer Was Supposed To Be In The Game Awards, Until It Leaked",
    "sources": [
     [
@@ -4576,10 +4354,6 @@
     [
      "IGN",
      "https://www.ign.com/articles/marvels-iron-man-was-reportedly-removed-from-the-game-awards-following-gameplay-leak"
-    ],
-    [
-     "Polygon",
-     "https://www.polygon.com/iron-man-not-in-game-awards/"
     ]
    ]
   },
@@ -4606,8 +4380,8 @@
      "https://www.cbssports.com/nfl/news/seahawks-rb-jadarian-price-suffers-season-ending-injury-update/"
     ],
     [
-     "New York Post",
-     "https://nypost.com/2026/12/05/sports/seahawks-rookie-jadarian-price-suffers-torn-acl/"
+     "ESPN",
+     "https://www.espn.com/fantasy/football/story/_/id/40699880/fantasy-football-injuries-position-battles-nfl-news-analysis"
     ]
    ]
   },
@@ -4624,488 +4398,9 @@
      "https://nypost.com/2026/12/05/sports/kansas-coach-bill-self-undergoes-heart-procedure-in-latest-health-scare/"
     ]
    ]
-  },
-  {
-   "reason": "anonymous or rumour attribution: The Guardian: \"reportedly\"",
-   "headline": "Surfer dies in shark attack in eastern Australia",
-   "sources": [
-    [
-     "BBC News",
-     "https://www.bbc.co.uk/news/articles/cqg7le3xp31eo?at_medium=RSS&at_campaign=rss"
-    ],
-    [
-     "The Guardian",
-     "https://www.theguardian.com/australia-news/2026/dec/06/search-underway-after-suspected-shark-attack-on-nsw-south-coast"
-    ]
-   ]
   }
  ],
  "dropped_single_source": [
-  {
-   "outlet": "ABC News",
-   "title": "The US opposes a proposal to change the way the BBC is funded in the UK: What to know",
-   "link": "https://abcnews.com/Technology/wireStory/us-opposes-proposal-change-bbc-funded-uk-138663847"
-  },
-  {
-   "outlet": "Rock Paper Shotgun",
-   "title": "How a \"keen ear\" helped save Thief: The Dark Project Remastered from a potential copyright showdown with Silent Hill",
-   "link": "https://www.rockpapershotgun.com/how-a-keen-ear-helped-save-thief-the-dark-project-remastered-from-a-potential-copyright-showdown-with-silent-hill"
-  },
-  {
-   "outlet": "The Daily Wire",
-   "title": "Several Deputies And A Child Hurt After Hostage Standoff Takes Violent Turn",
-   "link": "https://www.dailywire.com/news/several-deputies-and-a-child-hurt-after-hostage-standoff-takes-violent-turn"
-  },
-  {
-   "outlet": "STAT",
-   "title": "Gearing up for the first FDA-approved psychedelics",
-   "link": "https://www.statnews.com/2026/12/04/readout-loud-podcast-psychedelics-infrastructure-fda-sanofi-biogen/?utm_campaign=rss"
-  },
-  {
-   "outlet": "Dexerto",
-   "title": "Borderlands 3 is being used by scientists to research bowel disease",
-   "link": "https://www.dexerto.com/gaming/borderlands-3-is-being-used-by-scientists-to-research-bowel-disease-3433980/"
-  },
-  {
-   "outlet": "The Daily Wire",
-   "title": "Men, America Needs You Back",
-   "link": "https://www.dailywire.com/news/men-america-needs-you-back"
-  },
-  {
-   "outlet": "TechCrunch",
-   "title": "No, Amazon didn\u2019t lay off Goodreads\u2019 entire engineering team (just some of them)",
-   "link": "https://techcrunch.com/2026/12/04/no-amazon-didnt-lay-off-goodreads-entire-engineering-team-just-some-of-them/"
-  },
-  {
-   "outlet": "The New York Times",
-   "title": "A Tragic Death Raises Questions About Gene Therapy for Brain Diseases",
-   "link": "https://www.nytimes.com/2026/12/04/science/brain-gene-therapy-death.html"
-  },
-  {
-   "outlet": "STAT",
-   "title": "STAT+: Pharmalittle: We\u2019re reading about a cyberattack at Roche, FDA scrutiny of mRNA vaccines, and more",
-   "link": "https://www.statnews.com/pharmalot/2026/12/04/roche-cyberattack-fda-scrutiny-of-mrna-vaccines/?utm_campaign=rss"
-  },
-  {
-   "outlet": "The Globe and Mail",
-   "title": "Trump says he hopes Nvidia\u2019s Jensen Huang will stay while telling Republicans to press him as they wish",
-   "link": "https://www.theglobeandmail.com/business/article-nvidia-jensen-huang-donald-trump-comments-after-congressional-hearing/"
-  },
-  {
-   "outlet": "Gematsu",
-   "title": "Sanitarium Enhanced launches December 15 for PS5, Xbox Series, PS4, and PC, shortly after for Switch",
-   "link": "https://www.gematsu.com/2026/12/sanitarium-enhanced-launches-december-15-for-ps5-xbox-series-ps4-and-pc-shortly-after-for-switch"
-  },
-  {
-   "outlet": "9to5Mac",
-   "title": "Apple TV hit series named among 10 best shows of the year",
-   "link": "https://9to5mac.com/2026/12/04/apple-tv-hit-series-named-among-10-best-shows-of-the-year-2026/"
-  },
-  {
-   "outlet": "9to5Google",
-   "title": "Galaxy S27 prices allegedly leak with more expensive Ultra and a pricey Pro",
-   "link": "https://9to5google.com/2026/12/04/samsung-galaxy-s27-price-leak/"
-  },
-  {
-   "outlet": "Nintendo Life",
-   "title": "Report Indicates That Physical Switch 2 Games Are Very Expensive To Produce",
-   "link": "https://www.nintendolife.com/news/2026/12/report-indicates-that-physical-switch-2-games-are-very-expensive-to-produce"
-  },
-  {
-   "outlet": "The Register",
-   "title": "AI-wielding crooks help themselves to DoorDash user data",
-   "link": "https://www.theregister.com/cyber-crime/2026/12/04/ai-wielding-crooks-help-themselves-to-doordash-user-data/5314694"
-  },
-  {
-   "outlet": "The Guardian",
-   "title": "Riots linked to Papua independence movement in Indonesia kill at least 64",
-   "link": "https://www.theguardian.com/world/2026/dec/04/riots-papua-independence-movement-indonesia"
-  },
-  {
-   "outlet": "Video Games Chronicle",
-   "title": "Fanatical\u2019s Build Your Own Mega Bento Bundle lets you pick up to 30 anime-inspired games for as low as $0.95 each",
-   "link": "https://www.videogameschronicle.com/news/fanaticals-build-your-own-mega-bento-bundle-lets-you-pick-up-to-30-anime-inspired-games-for-as-low-as-0-95-each/"
-  },
-  {
-   "outlet": "Euronews",
-   "title": "Cyprus seeks to join EU 'core group' for migrant return centres outside EU",
-   "link": "https://www.euronews.com/2026/12/04/cyprus-seeks-to-join-eu-core-group-for-migrant-return-centres-outside-eu"
-  },
-  {
-   "outlet": "Euronews",
-   "title": "EU allows growing exports of banned pesticides despite pledge to end trade",
-   "link": "https://www.euronews.com/2026/12/04/eu-allows-growing-exports-of-banned-pesticides-despite-pledge-to-end-trade"
-  },
-  {
-   "outlet": "9to5Google",
-   "title": "YouTube finally starts rolling out for Android Auto",
-   "link": "https://9to5google.com/2026/12/04/youtube-finally-begins-rolling-out-for-android-auto/"
-  },
-  {
-   "outlet": "New York Post",
-   "title": "Cult-favorite Canadian fitness studio comes to Manhattan \u2014 with workouts in near darkness",
-   "link": "https://nypost.com/2026/12/04/health/canadian-fitness-studio-jaybird-comes-to-manhattan/"
-  },
-  {
-   "outlet": "Rock Paper Shotgun",
-   "title": "Dispatch Season 2 is on the way, AdHoc confirm, and you will face the consequences of your actions in Season 1",
-   "link": "https://www.rockpapershotgun.com/dispatch-season-2-is-on-the-way-adhoc-confirm-and-you-will-face-the-consequences-of-your-actions-in-season-1"
-  },
-  {
-   "outlet": "CBS News",
-   "title": "Gazans face grim winter as tents flood, Trump's peace plan stalls",
-   "link": "https://www.cbsnews.com/news/israel-gaza-trump-peace-stalls-palestinians-tent-camps-floods/"
-  },
-  {
-   "outlet": "Kotaku",
-   "title": "Notorious Celebrity Gatecrasher Lunges At Chris Hemsworth During Avengers: Doomsday Interview",
-   "link": "https://kotaku.com/chris-hemsworth-johnson-wen-avengers-doomsday-rush-barricade-wicked-2001004195"
-  },
-  {
-   "outlet": "New York Post",
-   "title": "Kids have a nearly 50% higher risk of autism if their moms had a troubling food issue while pregnant",
-   "link": "https://nypost.com/2026/12/04/health/moms-food-issue-linked-to-50-higher-risk-of-autism-for-child/"
-  },
-  {
-   "outlet": "Ars Technica",
-   "title": "An unprecedented El Ni\u00f1o is making a bad climate situation worse",
-   "link": "https://arstechnica.com/science/2026/12/record-breaking-el-nino-could-wreak-havoc-well-into-2027/"
-  },
-  {
-   "outlet": "STAT",
-   "title": "STAT+: Up and down the ladder: The latest comings and goings",
-   "link": "https://www.statnews.com/pharmalot/2026/12/04/pharma-biotech-jobs-up-down-ladder-takeda-pfizer-merck-sanofi-bristol/?utm_campaign=rss"
-  },
-  {
-   "outlet": "Pure Xbox",
-   "title": "'Xbox Enjoyed The Biggest Jump' - Series X|S Sales Increase By Over 250% In Latest UK Data",
-   "link": "https://www.purexbox.com/news/2026/12/xbox-enjoyed-the-biggest-jump-series-xs-sales-increase-by-over-250percent-in-latest-uk-data"
-  },
-  {
-   "outlet": "Daily Mail",
-   "title": "Miracle rescue for motorcyclist pulled out of the way of oncoming train at last second after he was knocked out by barrier",
-   "link": "https://www.dailymail.com/news/article-16345307/rescue-motorcyclist-pulled-way-oncoming-train.html?ns_mchannel=rss&ns_campaign=1490&ito=1490"
-  },
-  {
-   "outlet": "Euronews",
-   "title": "Heavy Trucks for Clean Electricity? How Roads Can Become Power Plants",
-   "link": "https://www.euronews.com/2026/12/04/heavy-trucks-for-clean-electricity-how-roads-can-become-power-plants"
-  },
-  {
-   "outlet": "Meta (official)",
-   "title": "Meta Continues Sextortion Crackdown With Enhanced Detection and Law Enforcement Collaboration",
-   "link": "https://about.fb.com/news/2026/12/meta-continues-sextortion-crackdown-with-enhanced-detection-and-law-enforcement-collaboration/"
-  },
-  {
-   "outlet": "The Information",
-   "title": "Why the Data Center Bond Drought Puts Bridge Loans in Focus",
-   "link": "https://www.theinformation.com/articles/data-center-bond-drought-puts-bridge-loans-focus"
-  },
-  {
-   "outlet": "NASA",
-   "title": "NASA Volunteers Tracked Artemis II, Could Help Future Missions",
-   "link": "https://www.nasa.gov/technology/space-comms/nasa-volunteers-tracked-artemis-ii-could-help-future-missions/"
-  },
-  {
-   "outlet": "CNBC",
-   "title": "Bitcoin sell-off tests Trump Media\u2019s new $200 million loan",
-   "link": "https://www.cnbc.com/2026/12/04/bitcoin-sell-off-tests-trump-media-new-200-million-loan.html"
-  },
-  {
-   "outlet": "The Daily Wire",
-   "title": "Mullin Challenges Dem Governor Over Illegal Immigrant Crime: \u2018You Have My Number\u2019",
-   "link": "https://www.dailywire.com/news/mullin-challenges-dem-governor-over-illegal-immigrant-crime-you-have-my-number"
-  },
-  {
-   "outlet": "MacRumors",
-   "title": "Apple Loses Early Appeal Bid in Apple Pay Fees Lawsuit",
-   "link": "https://www.macrumors.com/2026/12/04/apple-loses-early-appeal-in-apple-pay-fees-lawsuit/"
-  },
-  {
-   "outlet": "9to5Mac",
-   "title": "iOS 27.3 adds new setting that lots of iPhone Duo users will want to turn on",
-   "link": "https://9to5mac.com/2026/12/04/ios-27-3-adds-new-setting-that-lots-of-iphone-duo-users-will-want-to-turn-on/"
-  },
-  {
-   "outlet": "GamesIndustry.biz",
-   "title": "45% of UK children spend money on loot boxes according to government research; four-point plan implemented to strengthen safeguards",
-   "link": "https://www.gamesindustry.biz/45-of-uk-children-spend-money-on-loot-boxes-according-to-government-research-four-point-plan-implemented-to-strengthen-safeguards"
-  },
-  {
-   "outlet": "GameSpot",
-   "title": "GTA 6\u2019s Music Will Take Center Stage At The Game Awards",
-   "link": "https://www.gamespot.com/articles/gta-6-music-will-take-center-stage-at-the-game-awards/"
-  },
-  {
-   "outlet": "Electrek",
-   "title": "Zero recalls its cheapest new electric motorcycles over unexpected power surge",
-   "link": "https://electrek.co/2026/12/04/zero-recalls-its-cheapest-new-electric-motorcycles-over-unexpected-power-surge/"
-  },
-  {
-   "outlet": "Daily Mail",
-   "title": "UK and Norway to form 'joint navy' to fend off Russian submarines as Putin targets North Atlantic undersea cables",
-   "link": "https://www.dailymail.com/news/article-16344813/britain-norway-joint-navy-tackle-russian-fleet-high-north.html?ns_mchannel=rss&ns_campaign=1490&ito=1490"
-  },
-  {
-   "outlet": "Daily Mail",
-   "title": "British sailor thought to have died on Titanic is discovered to have survived - 'because he went to the pub and ship left without him'",
-   "link": "https://www.dailymail.com/news/article-16341493/British-sailor-thought-died-Titanic-survived-went-pub.html?ns_mchannel=rss&ns_campaign=1490&ito=1490"
-  },
-  {
-   "outlet": "CNBC",
-   "title": "Fears over OpenAI's revenue target weighs on Nasdaq futures",
-   "link": "https://www.cnbc.com/2026/12/04/fears-over-openais-revenue-target-weighs-on-nasdaq-futures.html"
-  },
-  {
-   "outlet": "The Daily Caller",
-   "title": "Bipartisan Duo\u2019s New Bill Would Set 10-Year Prison Sentence For Flock Misuse",
-   "link": "https://dailycaller.com/2026/12/04/scott-peters-lauren-boebert-bill-flock-misuses-strict-punishments"
-  },
-  {
-   "outlet": "PC Gamer",
-   "title": "WoW: Forever's sweeping changes to health values are a massive shake-up to the entire game, despite being thrown into a random 'hotfix' on a Tuesday",
-   "link": "https://www.pcgamer.com/games/world-of-warcraft/wow-forevers-sweeping-changes-to-health-values-are-a-massive-shake-up-to-the-entire-game-despite-being-thrown-into-a-random-hotfix-on-a-tuesday/"
-  },
-  {
-   "outlet": "NASA",
-   "title": "NASA, Italy to Provide Update on Moon Base Plans",
-   "link": "https://www.nasa.gov/news-release/nasa-italy-to-provide-update-on-moon-base-plans/"
-  },
-  {
-   "outlet": "The Daily Caller",
-   "title": "Washington State Voters Passed An Initiative Banning Men From Women\u2019s Sports. A Liberal Judge Just Blocked It",
-   "link": "https://dailycaller.com/2026/12/04/judge-blocks-washington-transgender-girls-sports-ban"
-  },
-  {
-   "outlet": "The Globe and Mail",
-   "title": "\u2018Groundbreaking\u2019 Japanese court ruling recognizes overseas same-sex marriage",
-   "link": "https://www.theglobeandmail.com/world/article-groundbreaking-japanese-court-ruling-recognizes-overseas-same-sex/"
-  },
-  {
-   "outlet": "Nintendo Life",
-   "title": "Sharing Any New Layton Puzzle Solution Is Strictly \"Prohibited\", Says Level-5",
-   "link": "https://www.nintendolife.com/news/2026/12/sharing-any-new-layton-puzzle-solution-is-strictly-prohibited-says-level-5"
-  },
-  {
-   "outlet": "Push Square",
-   "title": "PS5's Gran Turismo 7 Is Now Best Selling Game in Series, Believes Creator",
-   "link": "https://www.pushsquare.com/news/2026/12/ps5s-gran-turismo-7-is-now-best-selling-game-in-series-believes-creator"
-  },
-  {
-   "outlet": "The Daily Wire",
-   "title": "Incoming Democrats Promise A Future Of Free Healthcare And Ritual Human Sacrifice",
-   "link": "https://www.dailywire.com/news/incoming-democrats-promise-a-future-of-free-healthcare-and-ritual-human-sacrifice"
-  },
-  {
-   "outlet": "Kotaku",
-   "title": "Marathon Fans Can\u2019t Believe How Dramatically The Game Is About To Change",
-   "link": "https://kotaku.com/marathon-fans-cant-believe-how-dramatically-the-game-is-about-to-change-2001002734"
-  },
-  {
-   "outlet": "Electrek",
-   "title": "This luxury brand could be making a sudden US exit",
-   "link": "https://electrek.co/2026/12/04/luxury-brand-sudden-us-exit/"
-  },
-  {
-   "outlet": "Wired",
-   "title": "Uncrustables Is the Nvidia of Snacks",
-   "link": "https://www.wired.com/story/uncrustables-is-the-nvidia-of-snacks/"
-  },
-  {
-   "outlet": "Global News",
-   "title": "Green Giant is recalling cream style corn cans over plastic concerns",
-   "link": "https://globalnews.ca/news/12178967/green-giant-corn-recall/"
-  },
-  {
-   "outlet": "The Register",
-   "title": "Good news, everyone! Fortnite on Linux is in beta",
-   "link": "https://www.theregister.com/os-platforms/2026/12/04/good-news-everyone-fortnite-on-linux-is-in-beta/5314701"
-  },
-  {
-   "outlet": "Fox News",
-   "title": "Tom Brady Reacts To Viral Impersonation Of Wild Eagles-Cowboys Finish",
-   "link": "https://www.foxnews.com/sports/tom-brady-impersonation-reaction-eagles-cowboys-finish"
-  },
-  {
-   "outlet": "ABC News",
-   "title": "Congo's rebel violence rages on a year after Trump said he ended it",
-   "link": "https://abcnews.com/International/wireStory/congos-rebel-violence-rages-year-after-trump-ended-138666519"
-  },
-  {
-   "outlet": "Daily Mail",
-   "title": "A revolutionary idea! French proposal for a British-style monarchy - two centuries after Louis XVI was sent to the guillotine",
-   "link": "https://www.dailymail.com/news/article-16344451/French-proposal-British-style-monarchy-Louis-XVI-guillotine.html?ns_mchannel=rss&ns_campaign=1490&ito=1490"
-  },
-  {
-   "outlet": "IGN",
-   "title": "Sean Murray Reassures Fans He's Been Working on Light No Fire 'Every Day for Like 7 Years Now,' and There Will Be More To See Soon",
-   "link": "https://www.ign.com/articles/sean-murray-working-on-light-no-fire-every-day"
-  },
-  {
-   "outlet": "The Washington Post",
-   "title": "Drones bring menorahs to Jewish soldiers in Ukraine ahead of Hanukkah",
-   "link": "https://www.washingtonpost.com/world/2026/12/04/drones-bring-menorahs-jewish-soldiers-ukraine-ahead-hanukkah/"
-  },
-  {
-   "outlet": "Wired",
-   "title": "Jensen Huang\u2019s Testimony Was an Embarrassment",
-   "link": "https://www.wired.com/story/jensen-huangs-testimony-was-an-embarrassment/"
-  },
-  {
-   "outlet": "OpenAI (official)",
-   "title": "Expanding AI access for California\u2019s public servants",
-   "link": "https://openai.com/index/expanding-ai-access-california-government"
-  },
-  {
-   "outlet": "Nintendo Life",
-   "title": "Gallery: Okami Fans Will Go Nuts Over Fangamer's Latest Merch Drop",
-   "link": "https://www.nintendolife.com/news/2026/12/gallery-okami-fans-will-go-nuts-over-fangamers-latest-merch-drop"
-  },
-  {
-   "outlet": "The Information",
-   "title": "Amazon Chases Google\u2019s TPU Momentum With a Fast Inference Chip",
-   "link": "https://www.theinformation.com/articles/amazon-chases-googles-tpu-momentum-fast-inference-chip"
-  },
-  {
-   "outlet": "STAT",
-   "title": "STAT+: Jazz reports promising data from $820 million rare epilepsy drug",
-   "link": "https://www.statnews.com/2026/12/04/jazz-pharmaceuticals-kcnt1-epilepsy-drug-phase-1-trial-results/?utm_campaign=rss"
-  },
-  {
-   "outlet": "9to5Mac",
-   "title": "Retired teacher hid AirTags inside stuffed animals, caught thieves stealing donations for kids",
-   "link": "https://9to5mac.com/2026/12/04/retired-teacher-hid-airtags-inside-stuffed-animals-caught-thieves-stealing-donations-for-kids/"
-  },
-  {
-   "outlet": "CBC News",
-   "title": "Death of 6-year-old boy highlights dangers of mines in southern Lebanon",
-   "link": "https://www.cbc.ca/news/world/unexploded-ordnance-south-lebanon-9.7448119?cmp=rss"
-  },
-  {
-   "outlet": "9to5Google",
-   "title": "Phone calls on my Meta glasses haven\u2019t been working, and apparently, it\u2019s a known bug",
-   "link": "https://9to5google.com/2026/12/04/phone-calls-on-my-meta-glasses-havent-been-working-and-apparently-its-a-known-bug/"
-  },
-  {
-   "outlet": "PC Gamer",
-   "title": "AMD says neural rendering is in the works to match Nvidia\u2014and of backporting FSR, 'we did it for love'",
-   "link": "https://www.pcgamer.com/hardware/graphics-cards/amd-says-neural-rendering-is-in-the-works-to-match-nvidia-and-of-backporting-fsr-we-did-it-for-love/"
-  },
-  {
-   "outlet": "The New York Times",
-   "title": "Can Ukraine Break the Deadlock at the Front? These Commanders Have a Plan.",
-   "link": "https://www.nytimes.com/2026/12/03/world/europe/ukraine-war-battlefield-tanks-tactics.html"
-  },
-  {
-   "outlet": "The Register",
-   "title": "Microsoft updates Teams with unexpected meeting avoidance feature",
-   "link": "https://www.theregister.com/saas/2026/12/04/microsoft-updates-teams-with-unexpected-meeting-avoidance-feature/5314612"
-  },
-  {
-   "outlet": "Ars Technica",
-   "title": "Rocket Report: Iran phones a friend for ICBMs; Amazon shores up launch capacity",
-   "link": "https://arstechnica.com/space/2026/12/rocket-report-iran-phones-a-friend-for-icbms-amazon-shores-up-launch-capacity/"
-  },
-  {
-   "outlet": "Dexerto",
-   "title": "CoD streamer refunds GTA 6 over her \u201cmorals\u201d as clips struggling with controls go viral",
-   "link": "https://www.dexerto.com/gta/cod-streamer-refunds-gta-6-over-her-morals-as-clips-struggling-with-controls-go-viral-3434012/"
-  },
-  {
-   "outlet": "IGN",
-   "title": "Avengers: Doomsday Gets Special Anti-Piracy Collaboration at Japanese Movie Theaters",
-   "link": "https://www.ign.com/articles/avengers-doomsday-gets-special-anti-piracy-collaboration-at-japanese-movie-theaters"
-  },
-  {
-   "outlet": "The Daily Wire",
-   "title": "The Hidden Trafficking Crisis On One Of The Internet\u2019s Most Popular Sites",
-   "link": "https://www.dailywire.com/news/the-hidden-trafficking-crisis-on-one-of-the-internets-most-popular-sites"
-  },
-  {
-   "outlet": "Eurogamer",
-   "title": "Two years after losing its developer and being indefinitely delayed, Prison Architect 2 resurfaces with a new release window - and yet another developer",
-   "link": "https://www.eurogamer.net/prison-architect-2-indefinite-delay-finally-release-date"
-  },
-  {
-   "outlet": "The Globe and Mail",
-   "title": "Poilievre avoids meeting with Trump administration in Washington at Carney\u2019s request",
-   "link": "https://www.theglobeandmail.com/world/us-politics/article-poilievre-washington-visit-trade-talks/"
-  },
-  {
-   "outlet": "Fox News",
-   "title": "College Basketball Catchup: Can Anyone Stop South Carolina? Hidalgo Goes Off",
-   "link": "https://www.foxnews.com/sports/south-carolina-duke-tessa-johnson-notre-dame-fighting-irish"
-  },
-  {
-   "outlet": "Euronews",
-   "title": "Swedish suspects arrested in Cyprus over alleged murder plot",
-   "link": "https://www.euronews.com/2026/12/04/swedish-suspects-arrested-in-cyprus-over-alleged-murder-plot"
-  },
-  {
-   "outlet": "Electrek",
-   "title": "Ryvid is teasing a mysterious new low-cost electric motorcycle called the Remix",
-   "link": "https://electrek.co/2026/12/04/ryvid-is-teasing-a-mysterious-new-low-cost-electric-motorcycle-called-the-remix/"
-  },
-  {
-   "outlet": "9to5Mac",
-   "title": "AirPods Pro 4: Four new features coming next year",
-   "link": "https://9to5mac.com/2026/12/04/airpods-pro-4-four-new-features-coming-next-year/"
-  },
-  {
-   "outlet": "ABC News",
-   "title": "A 2,000-year-old engineering marvel from ancient Rome opens to the public after major restoration",
-   "link": "https://abcnews.com/International/wireStory/2000-year-engineering-marvel-ancient-rome-opens-public-138667548"
-  },
-  {
-   "outlet": "Nintendo Life",
-   "title": "Nintendo Introduces Flexible Payment Options For Switch 2 Purchases (US & Canada)",
-   "link": "https://www.nintendolife.com/news/2026/12/nintendo-introduces-flexible-payment-options-for-switch-2-purchases-us-and-canada"
-  },
-  {
-   "outlet": "Fox News",
-   "title": "Medical device giant exposes sensitive personal data",
-   "link": "https://www.foxnews.com/tech/medical-device-giant-exposes-sensitive-personal-data"
-  },
-  {
-   "outlet": "Euronews",
-   "title": "From the Silk Road to the skies: Silk Way\u2019s cargo expansion",
-   "link": "https://www.euronews.com/2026/12/04/from-the-silk-road-to-the-skies-silk-ways-cargo-expansion"
-  },
-  {
-   "outlet": "ScienceDaily",
-   "title": "Scientists uncover a hidden link between breathing, brainwaves, and memory",
-   "link": "https://www.sciencedaily.com/releases/2026/11/261130075029.htm"
-  },
-  {
-   "outlet": "CNBC",
-   "title": "Trump says he \u2018saw nothing criminal\u2019 in Huang\u2019s testimony, wants Congress to wrap hearings",
-   "link": "https://www.cnbc.com/2026/12/04/trump-jensen-huang-nvidia-china.html"
-  },
-  {
-   "outlet": "Rock Paper Shotgun",
-   "title": "Alien Trilogy, the 90s shooter which handed you a gun, pointed at the Xenomorph and said good luck, is getting the Nightdive remaster treatment",
-   "link": "https://www.rockpapershotgun.com/alien-trilogy-the-90s-shooter-which-handed-you-a-gun-pointed-at-the-xenomorph-and-said-good-luck-is-getting-the-nightdive-remaster-treatment"
-  },
-  {
-   "outlet": "CNET",
-   "title": "LinkedIn Pushes Back on Research Spotlighting AI and Slop on Its Platform",
-   "link": "https://www.cnet.com/tech/linkedin-pushes-back-on-ai-slop-reports/"
-  },
-  {
-   "outlet": "CNBC",
-   "title": "Why the Russian exclave of Kaliningrad is back in the spotlight as a NATO flashpoint",
-   "link": "https://www.cnbc.com/2026/12/04/kaliningrad-russia-nato-burnham-macron-call.html"
-  },
-  {
-   "outlet": "Eurogamer",
-   "title": "Invention that makes Lego PlayStation sets play actual PlayStation games reaches goal on Kickstarter",
-   "link": "https://www.eurogamer.net/play-games-on-lego-playstation-brickstation-kickstarter"
-  },
-  {
-   "outlet": "Fox News",
-   "title": "Adrian Morejon's Record $115M, 5-Year Deal With Blue Jays Won't End Until 2041",
-   "link": "https://www.foxnews.com/sports/toronto-blue-jays-adrian-morejon-deferred-contract-padres"
-  },
   {
    "outlet": "The Daily Wire",
    "title": "The Nvidia Hearing Took A Turn When Romance Came Up",
@@ -5127,11 +4422,6 @@
    "link": "https://nypost.com/2026/12/04/health/accidental-soccer-ball-to-the-stomach-saves-6-year-old-boys-life-revealing-stage-4-cancer/"
   },
   {
-   "outlet": "Ars Technica",
-   "title": "Research roundup: 6 cool science stories we almost missed",
-   "link": "https://arstechnica.com/science/2026/12/research-roundup-6-cool-science-stories-we-almost-missed-8/"
-  },
-  {
    "outlet": "The Guardian",
    "title": "Gallery\u2019s Gaza disclaimer \u2018outrageous and unnecessary\u2019, says Nan Goldin",
    "link": "https://www.theguardian.com/artanddesign/2026/dec/04/disclaimer-about-gaza-film-hayward-gallery-nan-goldin-southbank-centre"
@@ -5142,9 +4432,24 @@
    "link": "https://www.statnews.com/2026/12/04/fda-approval-roche-gazyva-new-treatment-lupus-sle/?utm_campaign=rss"
   },
   {
+   "outlet": "ESPN",
+   "title": "NBA pays tribute to Hinkle Fieldhouse with 2026 Cup final court design",
+   "link": "https://www.espn.com/nba/story/_/id/50678928/nba-cup-final-2026-court"
+  },
+  {
+   "outlet": "ESPN",
+   "title": "A potential reason for the Bills' recent defensive surge? An optical illusion",
+   "link": "https://www.espn.com/nfl/story/_/id/50679101/buffalo-bills-davison-igbinosun-matching-gloves"
+  },
+  {
    "outlet": "The New York Times",
    "title": "Scams, Lawsuits and Data Centers: The Man Married to Alice Huang",
    "link": "https://www.nytimes.com/2026/12/04/business/alice-huang-husband-nvidia.html"
+  },
+  {
+   "outlet": "ESPN",
+   "title": "The strange case of the NFL player who never was",
+   "link": "https://www.espn.com/nfl/story/_/id/50656073/uras-agee-iv-ruse-nfl-player-social-media"
   },
   {
    "outlet": "STAT",
@@ -5237,11 +4542,6 @@
    "link": "https://www.euronews.com/2026/12/04/portuguese-artist-vhils-to-be-named-knight-of-frances-order-of-arts-and-letters"
   },
   {
-   "outlet": "Kotaku",
-   "title": "Wolverine Gets Free Update Adding Permadeath, Boss Rush, And More Ways To Slice Through Foes",
-   "link": "https://kotaku.com/wolverine-free-december-update-permadeath-boss-rush-2001004226"
-  },
-  {
    "outlet": "NPR",
    "title": "FBI interviews former USAID officials about documents newly posted on agency website",
    "link": "https://www.npr.org/2026/12/04/g-s1-157072/fbi-usaid-website-trump-weaponization"
@@ -5255,6 +4555,11 @@
    "outlet": "ScienceDaily",
    "title": "Scientists discover fish from the 1800s still swimming in an American river",
    "link": "https://www.sciencedaily.com/releases/2026/12/261201200715.htm"
+  },
+  {
+   "outlet": "Fox News",
+   "title": "Five people killed during fire at Russia's main nuclear weapons research center",
+   "link": "https://www.foxnews.com/world/five-people-killed-fire-russias-main-nuclear-weapons-research-center"
   },
   {
    "outlet": "Los Angeles Times",
@@ -5335,6 +4640,11 @@
    "outlet": "PC Gamer",
    "title": "North Shore is a 'skating exploration game' that blends the wonder of childhood with the gothic horror of 19th century Canadian winters",
    "link": "https://www.pcgamer.com/games/action/north-shore-is-a-skating-exploration-game-that-blends-the-wonder-of-childhood-with-the-gothic-horror-of-19th-century-canadian-winters/"
+  },
+  {
+   "outlet": "9to5Mac",
+   "title": "iOS 27.3: New features, release date, more",
+   "link": "https://9to5mac.com/2026/12/04/ios-27-3-new-features-release-date-more/"
   },
   {
    "outlet": "The Daily Wire",
@@ -5527,9 +4837,24 @@
    "link": "https://phys.org/news/2026-12-archive-treasure-black-holes-depleting.html"
   },
   {
+   "outlet": "9to5Google",
+   "title": "Google rolling out Android 18 Beta 1 for Pixel",
+   "link": "https://9to5google.com/2026/12/04/android-18-beta-1-pixel/"
+  },
+  {
    "outlet": "Ars Technica",
    "title": "Chrome will stop trusting popular HTTPS certificates in March",
    "link": "https://arstechnica.com/security/2026/12/chrome-will-stop-trusting-popular-https-certificates-in-march/"
+  },
+  {
+   "outlet": "Kotaku",
+   "title": "eBay Will Pull GameStop\u2019s $100 Million Game Informer Vault Auction Over Policy Violation",
+   "link": "https://kotaku.com/ebay-will-pull-gamestops-100-million-game-informer-vault-auction-over-policy-violation-2001004251"
+  },
+  {
+   "outlet": "9to5Mac",
+   "title": "WhatsApp is urging iPhone users to update iOS amid ongoing security threats",
+   "link": "https://9to5mac.com/2026/12/04/whatsapp-is-urging-iphone-users-to-update-ios-amid-ongoing-security-threats/"
   },
   {
    "outlet": "The Globe and Mail",
@@ -5545,6 +4870,11 @@
    "outlet": "The New York Times",
    "title": "Scientists Revive \u2018Lost\u2019 Glass Recipe From China\u2019s Forbidden City",
    "link": "https://www.nytimes.com/2026/12/04/science/lost-glass-recipe-ancient-china.html"
+  },
+  {
+   "outlet": "Phys.org",
+   "title": "Human gut microbiomes may be simpler than we thought",
+   "link": "https://phys.org/news/2026-12-human-gut-microbiomes-simpler-thought.html"
   },
   {
    "outlet": "9to5Mac",
@@ -5707,6 +5037,11 @@
    "link": "https://9to5google.com/2026/12/04/google-health-5-14-update-search-today/"
   },
   {
+   "outlet": "Gizmodo",
+   "title": "Tesla Chair Pumps the Brakes on Elon Musk\u2019s SpaceX Merger Hype",
+   "link": "https://gizmodo.com/tesla-chair-pumps-the-brakes-on-elon-musks-spacex-merger-hype-2000849149"
+  },
+  {
    "outlet": "Phys.org",
    "title": "Novel covalent organic framework membranes separate three ions in one step",
    "link": "https://phys.org/news/2026-12-covalent-framework-membranes-ions.html"
@@ -5745,6 +5080,11 @@
    "outlet": "Fox News",
    "title": "Weekly alcohol drink count could impact your lifespan in unexpected way, data shows",
    "link": "https://www.foxnews.com/health/weekly-alcohol-drink-count-could-impact-lifespan-unexpected-way-data-shows"
+  },
+  {
+   "outlet": "PC Gamer",
+   "title": "PUBG creator's studio quietly filed for bankruptcy and ceased operations in August",
+   "link": "https://www.pcgamer.com/games/survival-crafting/pubg-creators-studio-quietly-filed-for-bankruptcy-and-ceased-operations-in-august/"
   },
   {
    "outlet": "Ars Technica",
@@ -5827,6 +5167,11 @@
    "link": "https://phys.org/news/2026-12-tool-reveals-ribosomes-protein.html"
   },
   {
+   "outlet": "Kotaku",
+   "title": "World Of Warcraft: Forever Is Teasing A Brand New, Pirate-Themed Raid",
+   "link": "https://kotaku.com/world-of-warcraft-forever-is-teasing-a-brand-new-pirate-themed-raid-2001004259"
+  },
+  {
    "outlet": "ScienceDaily",
    "title": "Scientists discover a hidden rule of chemistry that could make fuel cells cheaper",
    "link": "https://www.sciencedaily.com/releases/2026/11/261130075031.htm"
@@ -5850,11 +5195,6 @@
    "outlet": "Electrek",
    "title": "Samsung SDI ships its first US-made LFP batteries from its Stellantis plant",
    "link": "https://electrek.co/2026/12/04/samsung-sdi-ships-its-first-us-made-lfp-batteries-from-its-stellantis-plant/"
-  },
-  {
-   "outlet": "PBS News",
-   "title": "Brooks and Capehart on the reaction to Huang's Capitol Hill testimony",
-   "link": "https://www.pbs.org/newshour/show/brooks-and-capehart-on-the-reaction-to-huangs-capitol-hill-testimony"
   },
   {
    "outlet": "PC Gamer",
@@ -5892,6 +5232,11 @@
    "link": "https://www.ign.com/articles/brians-voice-actor-recorded-15000-lines-of-dialogue-for-gta-6"
   },
   {
+   "outlet": "CNBC",
+   "title": "Nvidia delays 10-Q report, investigates ex-sales chief for relationship with customer",
+   "link": "https://www.cnbc.com/2026/12/04/nvidia-says-quarterly-earnings-filing-will-be-delayed.html"
+  },
+  {
    "outlet": "BBC News",
    "title": "The air in our city is now so toxic, we limit our three-year-old's time outside",
    "link": "https://www.bbc.co.uk/news/articles/crgqxlq810glo?at_medium=RSS&at_campaign=rss"
@@ -5920,16 +5265,6 @@
    "outlet": "Push Square",
    "title": "Jak & Daxter's 25th Anniversary Celebrated with PS5 Theme, Free Avatars, More",
    "link": "https://www.pushsquare.com/news/2026/12/jak-and-daxters-25th-anniversary-celebrated-with-ps5-theme-free-avatars-more"
-  },
-  {
-   "outlet": "The Straits Times",
-   "title": "Jensen Huang\u2019s affairs stir debate over gender double standards",
-   "link": "https://www.straitstimes.com/world/united-states/jensen-huangs-affairs-stir-debate-over-gender-double-standards"
-  },
-  {
-   "outlet": "PC Gamer",
-   "title": "A new technology 'that will literally change your future' will be revealed at The Game Awards, says Geoff Keighley",
-   "link": "https://www.pcgamer.com/gaming-industry/events-conferences/a-new-technology-that-will-literally-change-your-future-will-be-revealed-at-the-game-awards-says-geoff-keighley/"
   },
   {
    "outlet": "RT\u00c9 News",
@@ -6017,19 +5352,9 @@
    "link": "https://www.cbsnews.com/news/gods-dont-give-gifts-first-fully-ai-movie-theaters/"
   },
   {
-   "outlet": "The Straits Times",
-   "title": "How the Nvidia spy scandal revealed the AI arms race of our time",
-   "link": "https://www.straitstimes.com/world/united-states/how-the-nvidia-spy-scandal-revealed-the-ai-arms-race-of-our-time"
-  },
-  {
    "outlet": "The New York Times",
    "title": "Chris Adrian, Writer and Doctor Attuned to Others\u2019 Pain, Has Died at 56",
    "link": "https://www.nytimes.com/2026/12/04/science/chris-adrian-dead.html"
-  },
-  {
-   "outlet": "ABC News",
-   "title": "Khyala Ngodu secures another double-double as No. 23 West Virginia women beat Harvard 81-60",
-   "link": "https://abcnews.com/Sports/wireStory/khyala-ngodu-secures-double-double-23-west-virginia-138683097"
   },
   {
    "outlet": "ABC News",
@@ -6042,19 +5367,9 @@
    "link": "https://gizmodo.com/trump-media-forced-to-cough-up-25-million-to-cover-margin-call-after-bitcoin-crash-report-2000849434"
   },
   {
-   "outlet": "Polygon",
-   "title": "Marvel's Digital App is Officially Shutting Down in 2026",
-   "link": "https://www.polygon.com/marvel-unlimited-shutting-down-end-date-november-2026/"
-  },
-  {
    "outlet": "The New York Times",
    "title": "Winner of Venezuela\u2019s 2024 Presidential Vote, Edmundo Gonz\u00e1lez, Returns Home",
    "link": "https://www.nytimes.com/2026/12/03/world/americas/edmundo-gonzalez-venezuela-return.html"
-  },
-  {
-   "outlet": "Bloomberg",
-   "title": "Nvidia\u2019s Brutal Week Shows Challenge of Containing Huang Crisis",
-   "link": "https://www.bloomberg.com/news/articles/2026-12-05/nvidia-s-brutal-week-shows-challenge-of-containing-huang-crisis"
   },
   {
    "outlet": "The Daily Wire",
@@ -6062,19 +5377,14 @@
    "link": "https://www.dailywire.com/news/the-tech-apocalypse-will-get-worse-before-it-gets-better"
   },
   {
-   "outlet": "ABC News",
-   "title": "Vanderhorst's 28 lead Iona over Quinnipiac 86-82 in OT",
-   "link": "https://abcnews.com/Sports/wireStory/vanderhorsts-28-lead-iona-quinnipiac-86-82-ot-138683647"
+   "outlet": "The New York Times",
+   "title": "Forensics Student Obsessed With \u2018Dexter\u2019 Gets 25-Year Sentence for Murder",
+   "link": "https://www.nytimes.com/2026/12/04/world/europe/uk-college-student-murder-sentencing-dexter.html"
   },
   {
-   "outlet": "ABC News",
-   "title": "Uelmen scores 17, Northern Iowa downs Wartburg 82-62",
-   "link": "https://abcnews.com/Sports/wireStory/uelmen-scores-17-northern-iowa-downs-wartburg-82-138683640"
-  },
-  {
-   "outlet": "ABC News",
-   "title": "Seton Hall wins 72-57 as Kansas State drops 5th straight game",
-   "link": "https://abcnews.com/Sports/wireStory/seton-hall-wins-72-57-kansas-state-drops-138683288"
+   "outlet": "Gizmodo",
+   "title": "If You Took a Shot Every Time Jensen Huang Said \u2018I Do Not Recall\u2019 to Congress, You\u2019d Be Dead Before Lunch",
+   "link": "https://gizmodo.com/if-you-took-a-shot-every-time-jensen-huang-said-i-do-not-recall-to-congress-youd-be-dead-before-lunch-2000849447"
   },
   {
    "outlet": "The Daily Wire",
@@ -6187,6 +5497,11 @@
    "link": "https://www.bbc.co.uk/news/articles/c6zxvp2z2ndlo?at_medium=RSS&at_campaign=rss"
   },
   {
+   "outlet": "The Independent",
+   "title": "Russia demands release of journalist arrested by ICE in Virginia",
+   "link": "https://www.independent.co.uk/news/world/americas/us-politics/russia-journalist-ice-arrest-virginia-b3097246.html"
+  },
+  {
    "outlet": "CBC News",
    "title": "Canada woos state politicians with Disneyland diplomacy",
    "link": "https://www.cbc.ca/news/world/canada-us-relations-trade-tariffs-trump-state-governments-9.7449371?cmp=rss"
@@ -6195,6 +5510,11 @@
    "outlet": "CBC News",
    "title": "Will AI mammogram technology replace doctors? These radiologists aren't worried",
    "link": "https://www.cbc.ca/radio/whitecoat/ai-mammogram-9.7439669?cmp=rss"
+  },
+  {
+   "outlet": "Bloomberg",
+   "title": "China\u2019s New High-Speed Train Clears Tests at 400 Km per Hour",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-05/china-s-new-high-speed-train-clears-tests-at-400-km-per-hour"
   },
   {
    "outlet": "The Register",
@@ -6247,11 +5567,6 @@
    "link": "https://www.euronews.com/2026/12/05/off-the-record-the-death-of-the-european-socialist"
   },
   {
-   "outlet": "The New York Times",
-   "title": "New Caps on Some Private Medicare Plans Shut Out Older Americans",
-   "link": "https://www.nytimes.com/2026/12/05/business/medicare-advantage-caps-enrollment.html"
-  },
-  {
    "outlet": "BBC News",
    "title": "From floods to wildfires, how El Ni\u00f1o is driving severe weather around the world",
    "link": "https://www.bbc.co.uk/weather/articles/cvlyj1px1kggo?at_medium=RSS&at_campaign=rss"
@@ -6280,6 +5595,11 @@
    "outlet": "Phys.org",
    "title": "Icebreaker sails for Antarctica, where climate mysteries abound",
    "link": "https://phys.org/news/2026-12-icebreaker-antarctica-climate-mysteries-abound.html"
+  },
+  {
+   "outlet": "The Independent",
+   "title": "A soldier lost his eyes and hands in Ukraine. His wife pleads with public not to look away",
+   "link": "https://www.independent.co.uk/news/world/europe/ukraine-soldier-blind-sasha-pylypets-b3097263.html"
   },
   {
    "outlet": "Los Angeles Times",
@@ -6315,11 +5635,6 @@
    "outlet": "The Straits Times",
    "title": "Ghanaian woman's ordeal shows stakes of US Supreme Court deportation clash",
    "link": "https://www.straitstimes.com/world/ghanaian-womans-ordeal-shows-stakes-of-us-supreme-court-deportation-clash"
-  },
-  {
-   "outlet": "ABC News",
-   "title": "Vancouver hosts Dallas following Lekkerimaki's 2-goal game",
-   "link": "https://abcnews.com/Sports/wireStory/vancouver-hosts-dallas-lekkerimakis-2-goal-game-138686138"
   },
   {
    "outlet": "TheGamer",
@@ -6427,6 +5742,11 @@
    "link": "https://www.bloomberg.com/news/articles/2026-12-05/wall-street-s-bitcoin-embrace-comes-with-a-35-billion-hangover"
   },
   {
+   "outlet": "ESPN",
+   "title": "Why Barry Sanders and Emmitt Smith see themselves in Jahmyr Gibbs and Bijan Robinson -- and liken their rivalry to Rocky and Apollo Creed",
+   "link": "https://www.espn.com/nfl/story/_/id/50687174/gibbs-robinson-barry-sanders-emmitt-smith-rb-rivalry"
+  },
+  {
    "outlet": "The Register",
    "title": "In-flight entertainment chickens out halfway to Doha",
    "link": "https://www.theregister.com/offbeat/2026/12/05/in-flight-entertainment-chickens-out-halfway-to-doha/5314332"
@@ -6462,6 +5782,11 @@
    "link": "https://www.bbc.co.uk/news/articles/c63rgz4d957qo?at_medium=RSS&at_campaign=rss"
   },
   {
+   "outlet": "France 24",
+   "title": "Europe pushes for Ukraine peace talks as Russia fuels new controversy",
+   "link": "https://www.france24.com/en/europe-pushes-for-ukraine-peace-talks-as-russia-fuels-new-controversy"
+  },
+  {
    "outlet": "Wired",
    "title": "Vagueposting Is Fueling AI-Related Encryption Panic",
    "link": "https://www.wired.com/story/ai-vagueposting-is-fueling-encryption-panic/"
@@ -6480,11 +5805,6 @@
    "outlet": "Phys.org",
    "title": "Microbial community successfully engineered to convert biomass into platform chemicals",
    "link": "https://phys.org/news/2026-12-microbial-community-successfully-biomass-platform.html"
-  },
-  {
-   "outlet": "CBS News",
-   "title": "Doctors can't explain how a man has perfect vision after rare disease",
-   "link": "https://www.cbsnews.com/news/ocular-melanoma-eye-exam-radiation-vision/"
   },
   {
    "outlet": "Fox News",
@@ -6572,6 +5892,11 @@
    "link": "https://9to5mac.com/2026/12/05/claris-brings-ai-agents-to-filemaker/"
   },
   {
+   "outlet": "ESPN",
+   "title": "The impact the lockout has on the free agent market -- and best fits for those left",
+   "link": "https://www.espn.com/mlb/story/_/id/50647164/lockout-impact-remaining-free-agents-market"
+  },
+  {
    "outlet": "The Independent",
    "title": "Inside one community\u2019s David and Goliath battle against Trump\u2019s $7.5bn Big Bend border wall",
    "link": "https://www.independent.co.uk/news/world/americas/trump-border-wall-big-bend-protest-b3081940.html"
@@ -6615,11 +5940,6 @@
    "outlet": "Bloomberg",
    "title": "Apple's First Product(RED) Collection in Years Leaves Some Fans Wanting More",
    "link": "https://www.bloomberg.com/news/articles/2026-12-05/apple-s-first-product-red-collection-in-years-leaves-some-fans-wanting-more"
-  },
-  {
-   "outlet": "The Straits Times",
-   "title": "Convoy of Venezuela opposition leader Machado targeted with stones, bottles",
-   "link": "https://www.straitstimes.com/world/convoy-of-venezuelan-opposition-leader-machado-targeted-with-stones-bottles"
   },
   {
    "outlet": "TheGamer",
@@ -6702,14 +6022,14 @@
    "link": "https://www.foxnews.com/sports/jaguars-jessie-bates-iii-extension-jacksonville-trades"
   },
   {
-   "outlet": "Push Square",
-   "title": "Ken Levine's Long-Awaited Judas Looking Like a Lock for The Game Awards",
-   "link": "https://www.pushsquare.com/news/2026/12/ken-levines-long-awaited-judas-looking-like-a-lock-for-the-game-awards"
-  },
-  {
    "outlet": "Gizmodo",
    "title": "\u2018Hexed\u2019 Is Yet Another Disney Movie Killed by Creative Changes",
    "link": "https://gizmodo.com/hexed-is-yet-another-disney-movie-killed-by-creative-changes-2000849379"
+  },
+  {
+   "outlet": "France 24",
+   "title": "Ethiopia: Major constitutional reform paves the way for PM Abiy Ahmed to become president",
+   "link": "https://www.france24.com/en/ethiopia-major-constitutional-reform-paves-the-way-for-pm-abiy-ahmed-to-become-president"
   },
   {
    "outlet": "TheGamer",
@@ -6767,11 +6087,6 @@
    "link": "https://www.theinformation.com/articles/buffett-anti-jensen"
   },
   {
-   "outlet": "Global News",
-   "title": "Man in hospital following officer involved shooting in Toronto",
-   "link": "https://globalnews.ca/news/12180519/toronto-officer-involved-shooting/"
-  },
-  {
    "outlet": "TechCrunch",
    "title": "Pebble\u2019s $75 ring puts AI agents at your fingertips",
    "link": "https://techcrunch.com/2026/12/05/pebbles-75-ring-puts-ai-agents-at-your-fingertips/"
@@ -6827,11 +6142,6 @@
    "link": "https://gizmodo.com/google-exploring-opening-up-youtube-ads-to-outside-firms-report-2000849303"
   },
   {
-   "outlet": "The Straits Times",
-   "title": "Five injured as torrential rains lash Portugal\u2019s Azores archipelago",
-   "link": "https://www.straitstimes.com/world/europe/five-injured-as-torrential-rains-lash-portugals-azores-archipelago"
-  },
-  {
    "outlet": "PBS News",
    "title": "Judge strikes down Trump administration policy that allows detention of refugees in country legally",
    "link": "https://www.pbs.org/newshour/politics/judge-strikes-down-trump-administration-policy-that-allows-detention-of-refugees-in-country-legally"
@@ -6873,7 +6183,7 @@
   },
   {
    "outlet": "NBC News",
-   "title": "Tornadoes reported in southern Plains as storm also threatens heavy snow in the Rockies",
+   "title": "Tornadoes reported in Texas and Oklahoma as storm threatens heavy snow in the Rockies",
    "link": "https://www.nbcnews.com/weather/storms/weekend-storm-threatens-tornadoes-south-heavy-snow-rockies-rcna612980"
   },
   {
@@ -6962,16 +6272,6 @@
    "link": "https://www.euronews.com/2026/12/05/war-has-made-iran-stronger-foreign-minister-claims-in-defiant-speech-at-doha-forum"
   },
   {
-   "outlet": "Teslarati",
-   "title": "Tesla gets a big win regarding 2.2 million vehicle sudden acceleration recall petition",
-   "link": "https://www.teslarati.com/tesla-big-win-sudden-acceleration-recall-nhtsa/"
-  },
-  {
-   "outlet": "The Hill",
-   "title": "CDC releases measles alert as cases climb",
-   "link": "https://thehill.com/policy/healthcare/6261357-cdc-measles-health-alert-cases-rise/"
-  },
-  {
    "outlet": "PC Gamer",
    "title": "WoW: Forever's profession overhaul needs a lot more care before it exists as-promised",
    "link": "https://www.pcgamer.com/games/world-of-warcraft/wow-forevers-profession-overhaul-needs-a-lot-more-care-before-it-exists-as-promised/"
@@ -6987,6 +6287,11 @@
    "link": "https://www.thegamer.com/gta-6-cut-prone-mechanic-restored-pc-version-leaks/"
   },
   {
+   "outlet": "ESPN",
+   "title": "Transfer rumors, news: Liverpool under pressure to extend Rio Ngumoha amid Bayern interest",
+   "link": "https://www.espn.com/soccer/story/_/id/50690750/transfer-rumors-news-liverpool-rio-ngumoha-bayern-munich"
+  },
+  {
    "outlet": "The Globe and Mail",
    "title": "Quebec launches emergency task force to combat femicide",
    "link": "https://www.theglobeandmail.com/canada/article-quebec-launches-emergency-task-force-to-combat-femicide/"
@@ -6995,11 +6300,6 @@
    "outlet": "The Information",
    "title": "How SoftBank Quietly Flipped a Megaspeed-Linked Data Center Firm",
    "link": "https://www.theinformation.com/articles/softbank-quietly-flipped-megaspeed-linked-data-center-firm"
-  },
-  {
-   "outlet": "ABC News",
-   "title": "This undefeated Utah team has national title chance Utes didn't have in past perfect seasons",
-   "link": "https://abcnews.com/Sports/wireStory/undefeated-utah-team-national-title-chance-utes-past-138692155"
   },
   {
    "outlet": "BBC Sport",
@@ -7068,7 +6368,7 @@
   },
   {
    "outlet": "BBC News",
-   "title": "Hezbollah says it is launching political movement to defend its existence",
+   "title": "Hezbollah says it is launching political campaign to defend its existence",
    "link": "https://www.bbc.co.uk/news/articles/cklyezl0e366o?at_medium=RSS&at_campaign=rss"
   },
   {
@@ -7085,11 +6385,6 @@
    "outlet": "Phys.org",
    "title": "Working two jobs: One ceramic catalyst switches between converting carbon dioxide and splitting water for hydrogen",
    "link": "https://phys.org/news/2026-12-jobs-ceramic-catalyst-carbon-dioxide.html"
-  },
-  {
-   "outlet": "The Guardian",
-   "title": "Bob\u2019s insurance costs have risen by 533% since 2010. He\u2019s not the only Australian worried about their premiums",
-   "link": "https://www.theguardian.com/australia-news/2026/dec/06/australia-home-insurance-premiums-rising-extreme-weather-climate-inflation"
   },
   {
    "outlet": "The Guardian",
@@ -7162,6 +6457,11 @@
    "link": "https://www.independent.co.uk/sport/football/man-utd-coventry-result-report-premier-league-b3097382.html"
   },
   {
+   "outlet": "Push Square",
+   "title": "Gran Turismo 7's Free PS5 Update Adds Family Mode for Parents",
+   "link": "https://www.pushsquare.com/news/2026/12/gran-turismo-7s-free-ps5-update-adds-family-mode-for-parents"
+  },
+  {
    "outlet": "CBS Sports",
    "title": "College football betting promos 2026 Championship Week: Get nearly $4K in bonuses at sportsbooks, betting apps",
    "link": "https://www.cbssports.com/betting/news/college-football-betting-promos-2026-championship-week-get-nearly-4k-in-bonuses-at-sportsbooks-betting-apps/"
@@ -7183,23 +6483,18 @@
   },
   {
    "outlet": "ABC News",
-   "title": "Austrian ski racer Raphael Haaser finds late speed, takes opening super-G for 1st World Cup win",
-   "link": "https://abcnews.com/Sports/wireStory/austrian-ski-racer-raphael-haaser-finds-late-speed-138692673"
-  },
-  {
-   "outlet": "ABC News",
-   "title": "Hall's big 2nd second half and clutch free throws lift No. 15 St. John's over No. 6 Arizona 64-62",
-   "link": "https://abcnews.com/Sports/wireStory/halls-big-2nd-half-clutch-free-throws-lift-138693286"
-  },
-  {
-   "outlet": "ABC News",
    "title": "Mass for Venezuela\u2019s patron saint interrupted by political chants as bishop calls for elections",
    "link": "https://abcnews.com/International/wireStory/mass-venezuelas-patron-saint-interrupted-political-chants-bishop-138692422"
   },
   {
-   "outlet": "Al Jazeera",
-   "title": "Serbia\u2019s next gov\u2019t to stop arms exports to Israel, says student movement",
-   "link": "https://www.aljazeera.com/news/2026/12/5/serbias-next-govt-to-stop-arms-exports-to-israel-says-student-movement?traffic_source=rss"
+   "outlet": "ESPN",
+   "title": "Inside the Sacramento Kings' mess of their own creation",
+   "link": "https://www.espn.com/nba/story/_/id/50679190/inside-kings-doug-christie-fired-vivek"
+  },
+  {
+   "outlet": "ESPN",
+   "title": "'This is his team': Why a team of champions and MVPs defers to Tyrese Maxey",
+   "link": "https://www.espn.com/nba/story/_/id/50666436/philadelphia-76ers-team-mvp-tyrese-maxey"
   },
   {
    "outlet": "The Independent",
@@ -7367,19 +6662,14 @@
    "link": "https://gizmodo.com/i-cant-with-a-300-comeback-right-now-man-2000849390"
   },
   {
-   "outlet": "ABC News",
-   "title": "Youngstown State earns 69-59 victory over Robert Morris",
-   "link": "https://abcnews.com/Sports/wireStory/youngstown-state-earns-69-59-victory-robert-morris-138693901"
-  },
-  {
-   "outlet": "ABC News",
-   "title": "Daughtry scores 31 as Stony Brook downs Maine 65-50",
-   "link": "https://abcnews.com/Sports/wireStory/daughtry-scores-31-stony-brook-downs-maine-65-138693386"
-  },
-  {
    "outlet": "The Independent",
    "title": "UFC star Ian Machado Garry defies doubters in style with TKO of Yaroslav Amosov",
    "link": "https://www.independent.co.uk/sport/ufc/ian-garry-amosov-ufc-saudi-arabia-result-ko-b3097415.html"
+  },
+  {
+   "outlet": "ESPN",
+   "title": "Last-minute pickups for Week 13: Lemon, Perine among top candidates",
+   "link": "https://www.espn.com/fantasy/football/story/_/id/50674973/fantasy-football-streamers-last-minute-pickups-week-13"
   },
   {
    "outlet": "Engadget",
@@ -7387,39 +6677,14 @@
    "link": "https://www.engadget.com/2332330/why-not-put-laptop-in-airplane-seat-pocket/"
   },
   {
-   "outlet": "ABC News",
-   "title": "Old Dominion beats Richmond 66-59",
-   "link": "https://abcnews.com/Sports/wireStory/dominion-beats-richmond-66-59-138694502"
-  },
-  {
-   "outlet": "ABC News",
-   "title": "Colgate wins 82-74 over Cornell",
-   "link": "https://abcnews.com/Sports/wireStory/colgate-wins-82-74-cornell-138694399"
-  },
-  {
-   "outlet": "ABC News",
-   "title": "Holland scores 15 as Chattanooga beats Brescia 98-39",
-   "link": "https://abcnews.com/Sports/wireStory/holland-scores-15-chattanooga-beats-brescia-98-39-138694126"
-  },
-  {
    "outlet": "Al Jazeera",
    "title": "Pro-Palestine marchers rally in Rome amid worries over anti-Semitism law",
    "link": "https://www.aljazeera.com/news/2026/12/5/pro-palestine-marchers-rally-in-rome-amid-worries-over-anti-semitism-law?traffic_source=rss"
   },
   {
-   "outlet": "Fox News",
-   "title": "Wake Forest wins wacky ACC Championship Game as Miami's CFP aspirations hang in the balance",
-   "link": "https://www.foxnews.com/outkick-sports/wake-forest-wins-wacky-acc-championship-game-miami-cfp-aspirations-hang-balance"
-  },
-  {
    "outlet": "The Daily Caller",
    "title": "China Fumes As Congress Pushes To Ban Its Cars From American Roads",
    "link": "https://dailycaller.com/2026/12/05/connected-vehicle-security-act-chinese-cars-ban-china-bernie-moreno-elissa-slotkin-john-moolenaar-debbie-dingell"
-  },
-  {
-   "outlet": "The Straits Times",
-   "title": "While You Were Sleeping: 5 stories you might have missed, Dec 6, 2026",
-   "link": "https://www.straitstimes.com/world/while-you-were-sleeping-5-stories-you-might-have-missed-dec-6-2026"
   },
   {
    "outlet": "BBC Sport",
@@ -7457,19 +6722,9 @@
    "link": "https://www.engadget.com/2332448/imessage-iphone-settings-might-want-to-disable/"
   },
   {
-   "outlet": "New York Post",
-   "title": "Deshaun Watson likely out for 2027 season after crushing Browns injury",
-   "link": "https://nypost.com/2026/12/05/sports/deshaun-watson-likely-out-for-2027-after-crushing-injury/"
-  },
-  {
    "outlet": "Fox News",
    "title": "\u201890 Day Fianc\u00e9\u2019 alum Leida Margaretha charged with reckless homicide in 5-week-old daughter\u2019s death",
    "link": "https://www.foxnews.com/entertainment/90-day-fiance-alum-leida-margaretha-charged-reckless-homicide-5-week-old-daughters-death"
-  },
-  {
-   "outlet": "New York Post",
-   "title": "California school failed to call 911 as boy, 14, coughed up blood after viral TikTok challenge: suit",
-   "link": "https://nypost.com/2026/12/05/us-news/chula-vista-school-failed-to-call-911-as-boy-14-coughed-up-blood-after-viral-tiktok-challenge-suit/"
   },
   {
    "outlet": "Engadget",
@@ -7490,11 +6745,6 @@
    "outlet": "BBC News",
    "title": "Meet the goats soft-launching Scottish-grown cashmere",
    "link": "https://www.bbc.co.uk/news/articles/cr4g1gx9d477o?at_medium=RSS&at_campaign=rss"
-  },
-  {
-   "outlet": "New York Post",
-   "title": "Stephen A. Smith\u2019s cutthroat dating philosophy earns him \u2018pimp\u2019 label",
-   "link": "https://nypost.com/2026/12/05/sports/stephen-a-smith-dating-philosophy-pimp-label/"
   },
   {
    "outlet": "Fox News",
@@ -7522,24 +6772,9 @@
    "link": "https://dailycaller.com/2026/12/05/four-mexican-mayors-arrested-operation-swarm-cartel-corruption-crackdown"
   },
   {
-   "outlet": "New York Post",
-   "title": "Brock Purdy\u2019s travel update has 49ers fans singing wife Jenna\u2019s praises",
-   "link": "https://nypost.com/2026/12/05/sports/brock-purdy-travel-update-49ers-fans-jenna-childbirth/"
-  },
-  {
-   "outlet": "New York Post",
-   "title": "Injury-plagued Giants now face an enormous 49ers challenge",
-   "link": "https://nypost.com/2026/12/05/sports/injury-plagued-giants-now-face-an-enormous-49ers-challenge/"
-  },
-  {
    "outlet": "BBC News",
-   "title": "Chaos, confusion and a game that nearly didn't happen",
+   "title": "Chaos and confusion at the Man United game that almost didn't happen",
    "link": "https://www.bbc.co.uk/sport/football/articles/cj62pdvd1zyeo?at_medium=RSS&at_campaign=rss"
-  },
-  {
-   "outlet": "New York Post",
-   "title": "Heartbroken boyfriend reveals NYC mom\u2019s toxic relationship with \u2018psychopath\u2019 ex who killed her in front of daughter",
-   "link": "https://nypost.com/2026/12/05/us-news/queens-mom-judea-mattrys-boyfriend-reveals-history-of-abuse-by-ex-jareem-wheeler/"
   },
   {
    "outlet": "BBC News",
@@ -7557,34 +6792,9 @@
    "link": "https://nypost.com/2026/12/05/us-news/cvs-to-pay-6-26-million-and-give-california-shoppers-free-items-over-pricing-errors/"
   },
   {
-   "outlet": "ABC News",
-   "title": "Ohio wins 91-77 over Central Michigan",
-   "link": "https://abcnews.com/Sports/wireStory/ohio-wins-91-77-central-michigan-138695698"
-  },
-  {
-   "outlet": "ABC News",
-   "title": "Alvey, Tshibola lead Lehigh to 74-71 OT win over Monmouth",
-   "link": "https://abcnews.com/Sports/wireStory/alvey-tshibola-lead-lehigh-74-71-ot-win-138695601"
-  },
-  {
-   "outlet": "ABC News",
-   "title": "Blaine, Best lead East Carolina to 85-79 OT win over Radford",
-   "link": "https://abcnews.com/Sports/wireStory/blaine-best-lead-east-carolina-85-79-ot-138695502"
-  },
-  {
-   "outlet": "ABC News",
-   "title": "Northern Illinois secures 84-66 victory over Milwaukee",
-   "link": "https://abcnews.com/Sports/wireStory/northern-illinois-secures-84-66-victory-milwaukee-138695408"
-  },
-  {
-   "outlet": "ABC News",
-   "title": "Jeremy Fears has a triple-double in No. 8 Michigan State's 77-67 win over Drake",
-   "link": "https://abcnews.com/Sports/wireStory/jeremy-fears-triple-double-8-michigan-states-77-138695197"
-  },
-  {
-   "outlet": "ABC News",
-   "title": "Morgan Geekie scores 2 as the Bruins beat the Red Wings 6-3",
-   "link": "https://abcnews.com/Sports/wireStory/morgan-geekie-scores-2-bruins-beat-red-wings-138695102"
+   "outlet": "The Globe and Mail",
+   "title": "Megan Mitton elected leader of New Brunswick Greens in uncontested election",
+   "link": "https://www.theglobeandmail.com/world/article-megan-mitton-elected-leader-of-new-brunswick-greens-in-uncontested/"
   },
   {
    "outlet": "TheGamer",
@@ -7617,6 +6827,11 @@
    "link": "https://www.washingtonexaminer.com/news/crime/4824361/mangione-stern-words-admirers-court-letter/"
   },
   {
+   "outlet": "The New York Times",
+   "title": "Global Conflicts Are Merging, Making Them Harder to End, U.K. Spy Chief Says",
+   "link": "https://www.nytimes.com/2026/12/05/world/europe/mi6-chief-russia-iran-conflicts.html"
+  },
+  {
    "outlet": "Fox News",
    "title": "'Reacher' star Alan Ritchson cracked a vertebra filming action scenes in new movie with Arnold Schwarzenegger",
    "link": "https://www.foxnews.com/entertainment/reacher-star-alan-ritchson-cracked-vertebra-filming-action-scenes-new-movie-arnold-schwarzenegger"
@@ -7647,11 +6862,6 @@
    "link": "https://www.theguardian.com/world/2026/dec/05/british-businessman-released-18-years-imprisonment-dubai-ryan-cornelius-uae-dib"
   },
   {
-   "outlet": "ABC News",
-   "title": "Evelyn Shores scores and the USWNT downs Mexico 3-1 for 3rd place at the W Championship",
-   "link": "https://abcnews.com/Sports/wireStory/evelyn-shores-scores-uswnt-downs-mexico-3-1-138695505"
-  },
-  {
    "outlet": "Fox News",
    "title": "Two in custody after Minnesota police chief shot, killed confronting suspects allegedly breaking into his car",
    "link": "https://www.foxnews.com/us/two-custody-minnesota-police-chief-shot-killed-confronting-suspects-allegedly-breaking-into-car"
@@ -7662,11 +6872,6 @@
    "link": "https://www.bbc.co.uk/sport/snooker/articles/cve87wg8zgk6o?at_medium=RSS&at_campaign=rss"
   },
   {
-   "outlet": "ABC News",
-   "title": "Abdul El-Sayed, incoming US senator from Michigan, agrees to book deal",
-   "link": "https://abcnews.com/Politics/wireStory/abdul-el-sayed-incoming-us-senator-michigan-agrees-138696439"
-  },
-  {
    "outlet": "New York Post",
    "title": "Giants want to get Isaiah Likely more involved as defenses adjust",
    "link": "https://nypost.com/2026/12/05/sports/giants-want-to-get-isaiah-likely-more-involved-as-defenses-adjust/"
@@ -7675,11 +6880,6 @@
    "outlet": "Fox News",
    "title": "The College Football Playoff committee's viewing room is a travesty so here are ways to right this wrong",
    "link": "https://www.foxnews.com/outkick-sports/college-football-playoff-committee-viewing-room-travesty-ways-right-wrong"
-  },
-  {
-   "outlet": "ABC News",
-   "title": "Cherry scores 37, Mercer knocks off Wofford 74-70",
-   "link": "https://abcnews.com/Sports/wireStory/cherry-scores-37-mercer-knocks-off-wofford-74-138696346"
   },
   {
    "outlet": "BBC News",
@@ -7732,6 +6932,11 @@
    "link": "https://www.straitstimes.com/world/europe/britain-has-its-work-cut-out-to-deal-with-russian-misinformation-uk-spy-chief-says"
   },
   {
+   "outlet": "The Straits Times",
+   "title": "Brazil ex-president Bolsonaro released from hospital",
+   "link": "https://www.straitstimes.com/world/brazil-ex-president-bolsonaro-released-from-hospital"
+  },
+  {
    "outlet": "PC Gamer",
    "title": "Jensen Huang said 'I don't know' and 'I do not recall' a total of 260 times during closed-door testimony",
    "link": "https://www.pcgamer.com/software/ai/jensen-huang-said-i-dont-know-and-i-do-not-recall-a-total-of-260-times-during-closed-door-testimony/"
@@ -7752,19 +6957,9 @@
    "link": "https://www.bbc.co.uk/news/articles/cj4gn0xwxqx9o?at_medium=RSS&at_campaign=rss"
   },
   {
-   "outlet": "ABC News",
-   "title": "Capitals rout the Flames 10-3 as Alex Ovechkin snaps a 21-game goal drought",
-   "link": "https://abcnews.com/Sports/wireStory/capitals-rout-flames-10-3-alex-ovechkin-snaps-138697017"
-  },
-  {
    "outlet": "Washington Examiner",
    "title": "Jailed at 12 for marching for civil rights, Freeman Hrabowski still believes in America",
    "link": "https://www.washingtonexaminer.com/restoring-america/4824354/freeman-hrabowski-america-250/"
-  },
-  {
-   "outlet": "ABC News",
-   "title": "Wagner scores 19 as North Dakota knocks off UTEP 79-75",
-   "link": "https://abcnews.com/Sports/wireStory/wagner-scores-19-north-dakota-knocks-off-utep-138696539"
   },
   {
    "outlet": "BBC News",
@@ -7773,8 +6968,8 @@
   },
   {
    "outlet": "The Straits Times",
-   "title": "US defense chief presses for massive Pentagon spending boost",
-   "link": "https://www.straitstimes.com/world/europe/us-defense-chief-presses-for-massive-pentagon-spending-boost"
+   "title": "US defence chief presses for massive Pentagon spending boost",
+   "link": "https://www.straitstimes.com/world/united-states/us-defense-chief-presses-for-massive-pentagon-spending-boost"
   },
   {
    "outlet": "The Straits Times",
@@ -7792,8 +6987,13 @@
    "link": "https://www.bbc.co.uk/news/articles/cwm25d75l8gro?at_medium=RSS&at_campaign=rss"
   },
   {
+   "outlet": "New York Post",
+   "title": "UConn fends off tough Maryland squad for much-needed win",
+   "link": "https://nypost.com/2026/12/05/sports/uconn-fends-off-tough-maryland-squad-for-much-needed-win/"
+  },
+  {
    "outlet": "The Straits Times",
-   "title": "Pentagon official puts $58.3 billion price tag on munitions gap",
+   "title": "Pentagon official puts US$45 billion price tag on munitions gap",
    "link": "https://www.straitstimes.com/world/united-states/pentagon-official-puts-58-3-billion-price-tag-on-munitions-gap"
   },
   {
@@ -7815,6 +7015,11 @@
    "outlet": "New York Post",
    "title": "Viral UCLA cheerleaders show Bruins love before Big Ten Championship game",
    "link": "https://nypost.com/2026/12/05/sports/viral-ucla-cheerleaders-big-ten-football-championship/"
+  },
+  {
+   "outlet": "ESPN",
+   "title": "USWNT beats Mexico, but Concacaf has exposed deeper World Cup concerns",
+   "link": "https://www.espn.com/soccer/story/_/id/50697008/uswnt-concacaf-w-championship-mexico-troubling-displays"
   },
   {
    "outlet": "BBC News",
@@ -7867,11 +7072,6 @@
    "link": "https://www.washingtonexaminer.com/news/4824358/kristi-noem-divorce-finalized-husband-dhs-scandals/"
   },
   {
-   "outlet": "The Straits Times",
-   "title": "Iran to lose all oil revenue by end of year, CIA chief says",
-   "link": "https://www.straitstimes.com/world/middle-east/iran-to-lose-all-oil-revenue-by-end-of-year-cia-chief-says"
-  },
-  {
    "outlet": "New York Post",
    "title": "Eloise doll sporting Harry Winston diamonds and Oscar de la Renta boa could fetch $30K at auction",
    "link": "https://nypost.com/2026/12/05/us-news/eloise-doll-sporting-harry-winston-diamonds-and-oscar-de-la-renta-boa-could-fetch-30k-at-auction/"
@@ -7885,6 +7085,41 @@
    "outlet": "New York Post",
    "title": "Hiker nearly dies in terrifying plunge from California peak after boneheaded decision: \u2018It was my fault\u2019",
    "link": "https://nypost.com/2026/12/05/us-news/hiker-nearly-dies-in-terrifying-plunge-from-carson-peak-after-using-ai-to-guide-him/"
+  },
+  {
+   "outlet": "ABC News",
+   "title": "One last championship Saturday for conference title games before they fade away",
+   "link": "https://abcnews.com/Sports/wireStory/championship-saturday-conference-title-games-fade-138697744"
+  },
+  {
+   "outlet": "ABC News",
+   "title": "No. 8 Iowa opens Big Ten play with a 77-51 win over No. 22 Nebraska",
+   "link": "https://abcnews.com/Sports/wireStory/8-iowa-opens-big-ten-play-77-51-138697654"
+  },
+  {
+   "outlet": "ABC News",
+   "title": "SMU holds off DePaul's late rally for 61-57 win",
+   "link": "https://abcnews.com/Sports/wireStory/smu-holds-off-depauls-late-rally-61-57-138697653"
+  },
+  {
+   "outlet": "ABC News",
+   "title": "Hicks' 19 lead CSU Northridge over CSU Bakersfield 90-84",
+   "link": "https://abcnews.com/Sports/wireStory/hicks-19-lead-csu-northridge-csu-bakersfield-90-138697652"
+  },
+  {
+   "outlet": "ABC News",
+   "title": "Watkins and Hall each score 20 to lead No. 4 USC to an 82-63 victory over No. 16 Washington",
+   "link": "https://abcnews.com/Sports/wireStory/watkins-hall-score-20-lead-4-usc-82-138697648"
+  },
+  {
+   "outlet": "ABC News",
+   "title": "Mercy Miller scores a career-high 36 points to lead No. 1 Houston to a 73-51 win over Texas State",
+   "link": "https://abcnews.com/Sports/wireStory/mercy-miller-scores-career-high-36-points-lead-138697647"
+  },
+  {
+   "outlet": "ABC News",
+   "title": "Sanders scores 42 as Tennessee Tech beats Samford 108-101 in OT",
+   "link": "https://abcnews.com/Sports/wireStory/sanders-scores-42-tennessee-tech-beats-samford-108-138697646"
   },
   {
    "outlet": "BBC News",
@@ -7927,14 +7162,29 @@
    "link": "https://nypost.com/2026/12/05/us-news/nycha-head-stepping-down-from-400k-a-year-post-following-rocky-reign/"
   },
   {
+   "outlet": "ABC News",
+   "title": "Deuce Jones\u2019 18 points help UAB defeat Troy 84-75",
+   "link": "https://abcnews.com/Sports/wireStory/deuce-jones-18-points-uab-defeat-troy-84-138697753"
+  },
+  {
+   "outlet": "ABC News",
+   "title": "TJ Power scores 46, one off Penn's record in 94-88 victory over Temple at Big 5 Classic",
+   "link": "https://abcnews.com/Sports/wireStory/tj-power-scores-46-off-penns-record-94-138697752"
+  },
+  {
+   "outlet": "ABC News",
+   "title": "Tennessee State secures 93-56 victory against Florida A&M",
+   "link": "https://abcnews.com/Sports/wireStory/tennessee-state-secures-93-56-victory-florida-138697746"
+  },
+  {
+   "outlet": "ABC News",
+   "title": "UT Rio Grande Valley earns 78-73 win against New Orleans",
+   "link": "https://abcnews.com/Sports/wireStory/ut-rio-grande-valley-earns-78-73-win-138697745"
+  },
+  {
    "outlet": "CBS News",
    "title": "This week on \"Sunday Morning\" (Dec. 6)",
    "link": "https://www.cbsnews.com/news/this-week-on-sunday-morning-dec-6-2026/"
-  },
-  {
-   "outlet": "CBS Sports",
-   "title": "Canada claim Concacaf W Championship after lopsided victory over Jamaica, win first title since 2010",
-   "link": "https://www.cbssports.com/soccer/news/canada-concacaf-w-championship-lopsided-win-over-jamaica-first-title-since-2010/"
   },
   {
    "outlet": "Al Jazeera",
@@ -7957,24 +7207,234 @@
    "link": "https://www.straitstimes.com/world/europe/russia-unlikely-to-weigh-deal-to-end-ukraine-war-until-spring-cia-chief-says"
   },
   {
-   "outlet": "BBC News",
-   "title": "Surprise 6,000 fall in US jobs in November ahead of Fed rate decision",
-   "link": "https://www.bbc.co.uk/news/articles/c5y4jgzp8n3mo?at_medium=RSS&at_campaign=rss"
+   "outlet": "CBS News",
+   "title": "Head Start could soon see major changes under White House proposal",
+   "link": "https://www.cbsnews.com/news/head-start-could-see-major-changes-white-house-proposal/"
   },
   {
-   "outlet": "New Scientist",
-   "title": "Your gut microbiome may be unique enough to single you out in a crowd",
-   "link": "https://www.newscientist.com/article/2602609-your-gut-microbiome-may-be-unique-enough-to-single-you-out-in-a-crowd/?utm_campaign=RSS|NSNS&utm_content=health&utm_medium=RSS&utm_source=NSNS"
+   "outlet": "Polygon",
+   "title": "Lego Is Officially Retiring These Fan-Favorite Sets in 2026",
+   "link": "https://www.polygon.com/lego-sets-retiring-in-2026-star-wars-marvel-minecraft/"
+  },
+  {
+   "outlet": "The Straits Times",
+   "title": "The Bronx School of Hip Hop in New York moves to a different beat",
+   "link": "https://www.straitstimes.com/world/the-bronx-school-of-hip-hop-in-new-york-moves-to-a-different-beat"
+  },
+  {
+   "outlet": "Al Jazeera",
+   "title": "Israeli ultra-Orthodox leaders discuss Eisenkot\u2019s coalition proposal",
+   "link": "https://www.aljazeera.com/news/2026/12/6/israeli-ultra-orthodox-leaders-discuss-eisenkots-coalition-proposal?traffic_source=rss"
+  },
+  {
+   "outlet": "New York Post",
+   "title": "Gavin Newsom hands Dem buds cushy jobs on pot panel that pays almost $1K a minute for do-nothing meetings",
+   "link": "https://nypost.com/2026/12/05/us-news/gavin-newsoms-186k-cannabis-panel-jobs-yielded-just-4-decisions/"
+  },
+  {
+   "outlet": "Fox News",
+   "title": "\u2018Lost\u2019 star Daniel Dae Kim rips Mamdani after brutal subway beating turned deadly",
+   "link": "https://www.foxnews.com/us/lost-star-daniel-dae-kim-rips-mamdani-brutal-subway-beating-turned-deadly"
+  },
+  {
+   "outlet": "PC Gamer",
+   "title": "Stardew Valley players are theorizing next year's 1.7 update will expand the soulless corporate JojaMart route",
+   "link": "https://www.pcgamer.com/games/life-sim/stardew-valley-players-are-theorizing-next-years-1-7-update-will-expand-the-soulless-corporate-jojamart-route/"
+  },
+  {
+   "outlet": "Fox News",
+   "title": "Stephen Baldwin says Sean Penn called his sobriety a sign of weakness and got him fired",
+   "link": "https://www.foxnews.com/entertainment/stephen-baldwin-sean-penn-called-sobriety-sign-weakness-got-fired"
+  },
+  {
+   "outlet": "The Straits Times",
+   "title": "\u2018My duty as a grandson\u2019: Gen Z men are as likely as women to provide elder care",
+   "link": "https://www.straitstimes.com/world/my-duty-as-a-grandson-gen-z-men-are-as-likely-as-women-to-provide-elder-care"
+  },
+  {
+   "outlet": "Global News",
+   "title": "Ullmark nets shutout as Senators beat Lightning",
+   "link": "https://globalnews.ca/news/12180866/ullmark-nets-shutout-as-senators-beat-lightning/"
+  },
+  {
+   "outlet": "CBS News",
+   "title": "A Utah family's decades-long search for answers in teen's disappearance",
+   "link": "https://www.cbsnews.com/news/kiplyn-davis-utah-teen-disappearance-48-hours/"
+  },
+  {
+   "outlet": "New York Post",
+   "title": "St. John\u2019s faithful show it\u2019s the shirt, not who\u2019s in it, that matters most",
+   "link": "https://nypost.com/2026/12/05/sports/st-johns-faithful-show-its-the-shirt-not-whos-in-it-that-matters-most/"
+  },
+  {
+   "outlet": "The Straits Times",
+   "title": "CIA chief broadly confirms Alice Huang\u2019s ties to Chinese intelligence",
+   "link": "https://www.straitstimes.com/world/united-states/cia-chief-broadly-confirms-alice-huangs-ties-to-chinese-intelligence"
+  },
+  {
+   "outlet": "The Guardian",
+   "title": "Tiger\u2019s zoo escape in India prompts search using drones, commandos \u2026 and goats",
+   "link": "https://www.theguardian.com/world/2026/dec/06/india-tiger-zoo-escape-search-drones-commandos-goats-tamil-nadu-arignar-anna"
   },
   {
    "outlet": "The New York Times",
-   "title": "Kremlin Seizes on Implausible \u2018Transcript\u2019 to Block Europe From Ukraine Talks",
-   "link": "https://www.nytimes.com/2026/12/04/world/europe/russia-macron-burnham-disinformation.html"
+   "title": "New Caps on Some Private Medicare Plans Shut Out Older Americans",
+   "link": "https://www.nytimes.com/2026/12/05/business/medicare-advantage-caps-enrollment.html"
+  },
+  {
+   "outlet": "New York Post",
+   "title": "Scottie Scheffler tied for lead at Hero World Challenge, Tiger Woods improves but still last",
+   "link": "https://nypost.com/2026/12/05/sports/scottie-scheffler-tied-for-lead-at-hero-world-challenge-tiger-in-last/"
+  },
+  {
+   "outlet": "The Hill",
+   "title": "Democratic governors pick Hobbs to lead their campaign arm",
+   "link": "https://thehill.com/homenews/campaign/6261791-katie-hobbs-dga-chair/"
+  },
+  {
+   "outlet": "Fox News",
+   "title": "Kansas coach Bill Self undergoes heart procedure, will miss the team's next game",
+   "link": "https://www.foxnews.com/outkick-sports/kansas-coach-bill-self-undergoes-heart-procedure-miss-teams-next-game"
+  },
+  {
+   "outlet": "New York Post",
+   "title": "Fort Hood terrorist Nidal Hasan declined final meal \u2014 but US granted dying request to comply with Islamic beliefs",
+   "link": "https://nypost.com/2026/12/05/us-news/fort-hood-terrorist-nidal-hasan-refused-last-minute-accomodations-before-execution/"
+  },
+  {
+   "outlet": "The Guardian",
+   "title": "Wilson government weighs cancellation of Melbourne Suburban Rail Loop as review into project ordered",
+   "link": "https://www.theguardian.com/australia-news/2026/dec/06/wilson-government-weighs-cancellation-of-melbourne-suburban-rail-loop-as-review-into-project-ordered"
+  },
+  {
+   "outlet": "New York Post",
+   "title": "Long Island childcare worker charged for alleged sex abuse spree against kids as young as 7",
+   "link": "https://nypost.com/2026/12/05/us-news/childcare-worker-busted-for-sick-sex-abuse-spree-against-kids-as-young-as-7-prosecutors/"
+  },
+  {
+   "outlet": "CBS News",
+   "title": "\"48 Hours\" show schedule",
+   "link": "https://www.cbsnews.com/48-hours/episode-schedule/"
+  },
+  {
+   "outlet": "Al Jazeera",
+   "title": "Albanian prosecutors probe former defence minister for corruption",
+   "link": "https://www.aljazeera.com/news/2026/12/6/albanian-prosecutors-probe-former-defence-minister-for-corruption?traffic_source=rss"
+  },
+  {
+   "outlet": "Global News",
+   "title": "Hodgson has a hand, and fist, in Senators win",
+   "link": "https://globalnews.ca/news/12180917/hodgson-has-a-hand-and-fist-in-senators-win/"
+  },
+  {
+   "outlet": "ABC News",
+   "title": "Cooper Haynes scores 18 off the bench, Belmont downs Middle Tennessee 71-65",
+   "link": "https://abcnews.com/Sports/wireStory/cooper-haynes-scores-18-off-bench-belmont-downs-138698874"
+  },
+  {
+   "outlet": "ABC News",
+   "title": "Warlick puts up 19 in Weber State's 78-77 victory over Southern Utah",
+   "link": "https://abcnews.com/Sports/wireStory/warlick-puts-19-weber-states-78-77-victory-138698873"
+  },
+  {
+   "outlet": "ABC News",
+   "title": "Smith's 24 help UMKC down Duquesne 76-71",
+   "link": "https://abcnews.com/Sports/wireStory/smiths-24-umkc-duquesne-76-71-138698870"
+  },
+  {
+   "outlet": "ABC News",
+   "title": "Perkins scores 24, Villanova defeats Saint Joseph\u2019s 74-68 to win Big 5 Classic title",
+   "link": "https://abcnews.com/Sports/wireStory/perkins-scores-24-villanova-defeats-saint-josephs-74-138698865"
+  },
+  {
+   "outlet": "ABC News",
+   "title": "Robinson scores 16 in Pepperdine's 75-67 victory over FGCU",
+   "link": "https://abcnews.com/Sports/wireStory/robinson-scores-16-pepperdines-75-67-victory-fgcu-138698864"
+  },
+  {
+   "outlet": "ABC News",
+   "title": "Bobby Brink breaks 3rd-period tie, NHL-leading Wild beat Flyers 2-1",
+   "link": "https://abcnews.com/Sports/wireStory/bobby-brink-breaks-3rd-period-tie-nhl-leading-138698772"
+  },
+  {
+   "outlet": "ABC News",
+   "title": "Singleton and Bond score 15 apiece to help Iowa State rout Purdue 69-43",
+   "link": "https://abcnews.com/Sports/wireStory/singleton-bond-score-15-apiece-iowa-state-rout-138698678"
+  },
+  {
+   "outlet": "ABC News",
+   "title": "Curry and Army secure 93-86 OT win over Albany (NY)",
+   "link": "https://abcnews.com/Sports/wireStory/curry-army-secure-93-86-ot-win-albany-138698501"
+  },
+  {
+   "outlet": "ABC News",
+   "title": "Simpson's 15 lead Northwestern State past Lamar 70-69",
+   "link": "https://abcnews.com/Sports/wireStory/simpsons-15-lead-northwestern-state-past-lamar-70-138698499"
+  },
+  {
+   "outlet": "ABC News",
+   "title": "SFA earns 73-66 victory against East Texas A&M",
+   "link": "https://abcnews.com/Sports/wireStory/sfa-earns-73-66-victory-east-texas-138698496"
+  },
+  {
+   "outlet": "ABC News",
+   "title": "Gostisbehere scores power-play winner in OT to lift Hurricanes over Maple Leafs 4-3",
+   "link": "https://abcnews.com/Sports/wireStory/gostisbehere-scores-power-play-winner-ot-lift-hurricanes-138698494"
+  },
+  {
+   "outlet": "Polygon",
+   "title": "Overwatch's Daddy Detective Hudson Might Be Its Most Stylish Hero Yet",
+   "link": "https://www.polygon.com/overwatch-hudson-preview/"
+  },
+  {
+   "outlet": "New York Post",
+   "title": "UCLA football can\u2019t forge storybook ending after stumbling in Big Ten title game",
+   "link": "https://nypost.com/2026/12/05/sports/ucla-football-big-ten-title-game-indiana-cfp/"
+  },
+  {
+   "outlet": "ESPN",
+   "title": "Sources: QB Shough fined $50K for taking knee, not leaving field after injury",
+   "link": "https://www.espn.com/nfl/story/_/id/50693489/sources-saints-shough-fined-50k-attempt-delay-game"
+  },
+  {
+   "outlet": "ESPN",
+   "title": "FSU hires Ohio State assistant Guerreri, Cowboys assistant Uzo-Diribe as DCs",
+   "link": "https://www.espn.com/college-football/story/_/id/50696079/fsu-hires-ohio-state-guerreri-cowboys-uzu-diribe-co-dcs"
+  },
+  {
+   "outlet": "ESPN",
+   "title": "No. 7 Cards lose second straight to Michigan, see Trimble exit with ankle injury",
+   "link": "https://www.espn.com/mens-college-basketball/story/_/id/50694263/michigan-pulls-away-beat-no-7-louisville-trimble-injured"
+  },
+  {
+   "outlet": "ABC News",
+   "title": "Southern California's famed Roscoe's House of Chicken and Waffles suspends operations",
+   "link": "https://abcnews.com/Business/wireStory/southern-californias-famed-roscoes-house-chicken-waffles-suspends-138698872"
+  },
+  {
+   "outlet": "ESPN",
+   "title": "Projecting the final College Football Playoff field",
+   "link": "https://www.espn.com/college-football/story/_/id/50692840/projecting-final-2026-playoff-field"
   },
   {
    "outlet": "Electrek",
    "title": "Elon Musk admits millions of Tesla HW3 cars shipped with a defective chip",
    "link": "https://electrek.co/2026/12/04/musk-admits-tesla-hw3-chip-defect-millions/"
+  },
+  {
+   "outlet": "Euronews",
+   "title": "Europe Tonight: Russian nuclear blast kills five; Nvidia CEO admits chip smuggling",
+   "link": "https://www.euronews.com/2026/12/04/europe-tonight-russian-nuclear-blast-kills-five-nvidia-ceo-admits-chip-smuggling"
+  },
+  {
+   "outlet": "Ars Technica",
+   "title": "Research roundup: 6 cool science stories we almost missed",
+   "link": "https://arstechnica.com/science/2026/12/research-roundup-6-cool-science-stories-we-almost-missed-8/"
+  },
+  {
+   "outlet": "Kotaku",
+   "title": "Wolverine Gets Free Update Adding Permadeath, Boss Rush, And More Ways To Slice Through Foes",
+   "link": "https://kotaku.com/wolverine-free-december-update-permadeath-boss-rush-2001004226"
   },
   {
    "outlet": "TechCrunch",
@@ -7987,19 +7447,9 @@
    "link": "https://www.nytimes.com/2026/12/04/technology/taiwan-tsmc-ai-chips-arizona-trump.html"
   },
   {
-   "outlet": "Ars Technica",
-   "title": "\u201cUnbelievable\u201d: Jensen Huang\u2019s biggest stumbles at the Senate hearing",
-   "link": "https://arstechnica.com/tech-policy/2026/12/10-times-nvidias-jensen-huang-looked-dumb-during-senate-hearing/"
-  },
-  {
    "outlet": "CNBC",
    "title": "TSMC adds $100 billion to Arizona chipmaking buildout ahead of Trump speech",
    "link": "https://www.cnbc.com/2026/12/04/tsmc-arizona-groundbreaking-trump-su.html"
-  },
-  {
-   "outlet": "CNBC",
-   "title": "Jensen Huang to testify at closed-door House Intelligence hearing Dec. 10, committee says",
-   "link": "https://www.cnbc.com/2026/12/04/jensen-huang-nvidia-testimony-congress-intelligence.html"
   },
   {
    "outlet": "The Straits Times",
@@ -8017,6 +7467,11 @@
    "link": "https://www.ign.com/articles/fortnite-infinite-kicks-off-new-era-with-major-gameplay-changes-in-launch-trailer"
   },
   {
+   "outlet": "The Straits Times",
+   "title": "Five injured as torrential rains lash Portugal\u2019s Azores archipelago",
+   "link": "https://www.straitstimes.com/world/europe/five-injured-as-torrential-rains-lash-portugals-azores-archipelago"
+  },
+  {
    "outlet": "The Next Web",
    "title": "China wants humanoid robots to have a one-click off switch for emotions",
    "link": "https://thenextweb.com/news/china-humanoid-robot-ethics-standard-one-click-emotional-switch"
@@ -8025,6 +7480,16 @@
    "outlet": "Polygon",
    "title": "10 Cozy Indie Gems From Wholesome Snack Showcase 2026 That Deserve Your Wishlist",
    "link": "https://www.polygon.com/10-best-games-wholesome-snack-showcase-2026/"
+  },
+  {
+   "outlet": "New York Post",
+   "title": "Kirby Smart brutally trolls Texas in Georgia\u2019s statement win in SEC title game",
+   "link": "https://nypost.com/2026/12/05/sports/kirby-smart-brutally-trolls-texas-in-georgias-sec-title-game-win/"
+  },
+  {
+   "outlet": "New York Post",
+   "title": "Rangers put up fight but fall to red-hot Avalanche in overtime",
+   "link": "https://nypost.com/2026/12/05/sports/rangers-put-up-fight-but-fall-to-red-hot-avalanche-in-ot/"
   }
  ]
 }

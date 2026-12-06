@@ -1,6 +1,6 @@
 {
  "_doc": "Written by the daily X pass (Grok Bot public X reads). Posts only corroborate stories already in the RSS feeds; they never create one. kind 'official' = an organisation's/agency's/executive's own account stating a checkable fact; kind 'reporter' = a named journalist reporting on the record (org = employer). Anonymous-source wording is rejected. has_video marks posts with native video. See README 'Daily X pass'.",
- "pass_utc": "2026-12-06T02:15:00Z",
+ "pass_utc": "2026-12-06T04:58:00Z",
  "posts": [
   {
    "url": "https://x.com/OpenAI/status/2129265016436334731",
@@ -35,6 +35,8 @@
    "created_at": "2026-12-05T01:30:18Z",
    "text": "Today, Select Committee Chairman @RepMoolenaar and @HouseForeignGOP Chairman @RepBrianMast released the transcript of the December 1 transcribed interview with NVIDIA CEO Jensen Huang, conducted under oath before the Chairmen and Ranking Members of both committees.",
    "match_urls": [
+    "jensen-huang-does-not-recall",
+    "jensen-huang-nvidia-house-interview-transcript",
     "jensen-huang-said-i-do-not-recall-138-times"
    ]
   },
@@ -75,6 +77,19 @@
    "match_urls": [
     "king-charles-ai-regulation-ditchley",
     "king-charles-iii-tech-leaders-unveil-principles"
+   ]
+  },
+  {
+   "url": "https://x.com/Reuters/status/2129221879852384581",
+   "handle": "Reuters",
+   "name": "Reuters",
+   "org": "Reuters",
+   "kind": "official",
+   "created_at": "2026-12-05T14:30:29Z",
+   "text": "US rejects petition seeking recall of 2.2 million Tesla vehicles over acceleration claims",
+   "match_urls": [
+    "tesla-big-win-sudden-acceleration-recall-nhtsa",
+    "us-rejects-petition-seeking-recall-22-million-tesla"
    ]
   }
  ]

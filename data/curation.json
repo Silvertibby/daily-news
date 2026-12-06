@@ -26,6 +26,10 @@
   },
   {
    "match_urls": [
+    "jensen-huang-does-not-recall",
+    "jensen-huang-nvidia-house-interview-transcript",
+    "jensen-huang-transcript-house-138-times",
+    "nvidia-ceo-huang-said-he-couldnt-recall",
     "jensen-huang-said-i-do-not-recall-138-times"
    ],
    "section": "tech",
@@ -34,6 +38,10 @@
   },
   {
    "match_urls": [
+    "nvidia-delays-quarterly-filing-citing-material-weaknesses",
+    "nvidia-misses-deadline-to-file-quarterly-report",
+    "nvidia-material-weaknesses-10-q",
+    "nvidia-quarterly-deadline",
     "nvidia-shares-plunge-8-on-report-quarterly-filing"
    ],
    "section": "tech",
@@ -48,6 +56,22 @@
    "section": "tech",
    "headline": "Bitcoin falls below $50,000 on fears advanced AI could crack its encryption",
    "summary": "Bitcoin dropped below $50,000 for the first time in two years as investors worried that AI-assisted cryptography research could weaken the encryption that protects it; CNBC reports it later traded below $41,000."
+  },
+  {
+   "match_urls": [
+    "tesla-big-win-sudden-acceleration-recall-nhtsa",
+    "us-rejects-petition-seeking-recall-22-million-tesla"
+   ],
+   "section": "tech",
+   "headline": "NHTSA rejects petition to recall 2.2 million Teslas over sudden-acceleration claims, citing driver error",
+   "summary": "The U.S. National Highway Traffic Safety Administration closed a 2023 petition that sought a recall of about 2.2 million Tesla Model S, 3, X and Y vehicles from 2013 to 2023. The agency said it found no basis for an electronics defect and that the cited incidents were likely caused by driver error, such as pedal misapplication."
+  },
+  {
+   "match_urls": [
+    "10-times-nvidias-jensen-huang-looked-dumb"
+   ],
+   "drop": true,
+   "reason": "Opinion wrap ('looked dumb'); the transcript facts are already on the main Huang card."
   },
   {
    "match_urls": [

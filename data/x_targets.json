@@ -1,18 +1,38 @@
 {
- "generated_utc": "2026-12-06T02:17:00.723806+00:00",
+ "generated_utc": "2026-12-06T04:58:14.481854+00:00",
  "_doc": "Tech clusters found in today's RSS. The daily X pass looks for official/on-the-record X posts about these and writes data/x_corroboration.json.",
  "targets": [
+  {
+   "status": "published",
+   "headline": "NHTSA rejects petition to recall 2.2 million Teslas over sudden-acceleration claims, citing driver error",
+   "tech_level": 2.0,
+   "keywords": [
+    "2",
+    "tesla",
+    "vehicle",
+    "recall",
+    "acceleration",
+    "million"
+   ],
+   "match_urls": [
+    "https://www.teslarati.com/tesla-big-win-sudden-acceleration-recall-nhtsa/"
+   ],
+   "outlets": [
+    "Teslarati"
+   ],
+   "has_x": true
+  },
   {
    "status": "single_source",
    "headline": "'Pretty foolish': Elon Musk's 2026 election donations topped $500 million, FEC filings reveal",
    "tech_level": 2.0,
    "keywords": [
-    "topped",
-    "500",
+    "2026",
     "donation",
-    "reveal",
+    "fec",
     "musk",
-    "filing"
+    "million",
+    "pretty"
    ],
    "match_urls": [
     "https://www.cnbc.com/2026/12/04/elon-musk-election-spending-republicans-texas-talarico.html"
@@ -27,11 +47,11 @@
    "headline": "Grok Bot adding Apple Health integration in latest update",
    "tech_level": 2.0,
    "keywords": [
-    "adding",
-    "integration",
     "bot",
-    "apple",
+    "integration",
+    "adding",
     "health",
+    "apple",
     "grok"
    ],
    "match_urls": [
@@ -47,11 +67,11 @@
    "headline": "Elon Musk Says Bitcoin Is Safe as He Pursues His \u2018Reverse Cramer\u2019 Arc",
    "tech_level": 2.0,
    "keywords": [
-    "safe",
-    "musk",
-    "reverse",
     "arc",
+    "safe",
     "pursue",
+    "cramer",
+    "musk",
     "elon"
    ],
    "match_urls": [
@@ -64,15 +84,35 @@
   },
   {
    "status": "single_source",
+   "headline": "Tesla Chair Pumps the Brakes on Elon Musk\u2019s SpaceX Merger Hype",
+   "tech_level": 2.0,
+   "keywords": [
+    "brake",
+    "chair",
+    "tesla",
+    "musk",
+    "elon",
+    "pump"
+   ],
+   "match_urls": [
+    "https://gizmodo.com/tesla-chair-pumps-the-brakes-on-elon-musks-spacex-merger-hype-2000849149"
+   ],
+   "outlets": [
+    "Gizmodo"
+   ],
+   "has_x": false
+  },
+  {
+   "status": "single_source",
    "headline": "\u2018SpaceX is a gatekeeper\u2019: Europe risks being left with satellites it cannot launch, warns industry chief",
    "tech_level": 2.0,
    "keywords": [
-    "europe",
-    "cannot",
-    "industry",
     "satellite",
-    "gatekeeper",
-    "spacex"
+    "cannot",
+    "warn",
+    "risk",
+    "industry",
+    "chief"
    ],
    "match_urls": [
     "https://www.euronews.com/2026/12/05/spacex-is-a-gatekeeper-europe-risks-being-left-with-satellites-it-cannot-launch-warns-indu"
@@ -87,12 +127,12 @@
    "headline": "Port of Oakland gets a new charging depot \u2013 and 300 Tesla Semis to go with it",
    "tech_level": 2.0,
    "keywords": [
-    "depot",
-    "semi",
     "oakland",
+    "charging",
     "port",
     "tesla",
-    "300"
+    "300",
+    "depot"
    ],
    "match_urls": [
     "https://electrek.co/2026/12/05/port-of-oakland-gets-a-new-charging-depot-and-300-tesla-semis-to-go-with-it/"
@@ -107,12 +147,12 @@
    "headline": "Elon Musk fires back after Lewis Hamilton\u2019s \u2018trillionaire\u2019 jab",
    "tech_level": 2.0,
    "keywords": [
-    "trillionaire",
-    "musk",
-    "elon",
     "lewi",
     "jab",
-    "hamilton"
+    "hamilton",
+    "trillionaire",
+    "musk",
+    "elon"
    ],
    "match_urls": [
     "https://www.nbcnews.com/news/us-news/elon-musk-slams-lewis-hamilton-rcna612959"
@@ -127,12 +167,12 @@
    "headline": "Elon Musk\u2019s father Errol hospitalised in Rome after suspected mini-stroke",
    "tech_level": 2.0,
    "keywords": [
-    "mini",
-    "musk",
+    "hospitalised",
+    "suspected",
     "father",
-    "errol",
-    "rome",
-    "elon"
+    "stroke",
+    "musk",
+    "mini"
    ],
    "match_urls": [
     "https://www.straitstimes.com/world/europe/elon-musks-father-errol-hospitalised-in-rome-after-suspected-mini-stroke"
@@ -147,12 +187,12 @@
    "headline": "Tesla\u2019s Robovan Diner is coming to Superchargers, with one big catch",
    "tech_level": 2.0,
    "keywords": [
-    "supercharger",
-    "big",
-    "tesla",
     "catch",
+    "coming",
+    "tesla",
+    "robovan",
     "diner",
-    "robovan"
+    "big"
    ],
    "match_urls": [
     "https://www.teslarati.com/tesla-robovan-diner-supercharger/"
@@ -164,35 +204,15 @@
   },
   {
    "status": "single_source",
-   "headline": "Tesla gets a big win regarding 2.2 million vehicle sudden acceleration recall petition",
-   "tech_level": 2.0,
-   "keywords": [
-    "recall",
-    "2",
-    "regarding",
-    "big",
-    "petition",
-    "tesla"
-   ],
-   "match_urls": [
-    "https://www.teslarati.com/tesla-big-win-sudden-acceleration-recall-nhtsa/"
-   ],
-   "outlets": [
-    "Teslarati"
-   ],
-   "has_x": false
-  },
-  {
-   "status": "single_source",
    "headline": "Tesla, Zoox, Waymo get clear path for robotaxi airport pickups in California after CPUC vote",
    "tech_level": 2.0,
    "keywords": [
-    "vote",
-    "zoox",
-    "tesla",
+    "california",
+    "path",
+    "waymo",
+    "cpuc",
     "clear",
-    "robotaxi",
-    "waymo"
+    "tesla"
    ],
    "match_urls": [
     "https://www.teslarati.com/tesla-zoox-waymo-get-clear-path-for-robotaxi-airport-pickups-in-california-after-cpuc-vote/"
@@ -204,24 +224,22 @@
   },
   {
    "status": "no_agreement",
-   "headline": "Elon Musk confirms Tesla Cybertruck v2, but it isn\u2019t what you think",
+   "headline": "Elon Musk admits millions of Tesla HW3 cars shipped with a defective chip",
    "tech_level": 2.0,
    "keywords": [
-    "musk",
     "tesla",
+    "musk",
     "elon",
-    "shipped",
-    "cars",
-    "defective"
+    "defective",
+    "chip",
+    "hw3"
    ],
    "match_urls": [
     "https://electrek.co/2026/12/04/musk-admits-tesla-hw3-chip-defect-millions/",
-    "https://www.teslarati.com/elon-musk-confirms-tesla-cybertruck-v2-isnt-what-you-think/",
-    "https://gizmodo.com/tesla-chair-pumps-the-brakes-on-elon-musks-spacex-merger-hype-2000849149"
+    "https://www.teslarati.com/elon-musk-confirms-tesla-cybertruck-v2-isnt-what-you-think/"
    ],
    "outlets": [
     "Electrek",
-    "Gizmodo",
     "Teslarati"
    ],
    "has_x": false
@@ -234,8 +252,8 @@
     "chief",
     "warn",
     "mi6",
-    "spy",
     "risk",
+    "spy",
     "catastrophic"
    ],
    "match_urls": [
@@ -255,7 +273,6 @@
     "The Globe and Mail",
     "The Guardian",
     "The Independent",
-    "The New York Times",
     "The Next Web",
     "The Straits Times",
     "The Washington Post"
@@ -267,8 +284,8 @@
    "headline": "OpenAI and Anthropic issue joint statement on cryptography weaknesses, pledge faster encryption upgrades",
    "tech_level": 1.5,
    "keywords": [
-    "openai",
     "anthropic",
+    "openai",
     "cryptography",
     "speed",
     "attack",
@@ -302,27 +319,26 @@
    "tech_level": 1.5,
    "keywords": [
     "huang",
-    "recall",
+    "house",
     "jensen",
-    "know",
-    "138",
-    "testimony"
+    "recall",
+    "closed",
+    "nvidia"
    ],
    "match_urls": [
-    "https://www.straitstimes.com/world/united-states/jensen-huang-said-i-do-not-recall-138-times-and-i-dont-know-122-times-during-testimony",
-    "https://www.pbs.org/newshour/politics/nvidia-ceo-huang-said-he-did-not-know-or-could-not-recall-more-than-200-times-in-private-interview",
+    "https://www.cnbc.com/2026/12/04/jensen-huang-nvidia-testimony-congress-intelligence.html",
+    "https://www.cbsnews.com/news/jensen-huang-nvidia-house-interview-transcript-read/",
     "https://www.bbc.co.uk/news/articles/c3zxv7r15wpno"
    ],
    "outlets": [
     "BBC News",
+    "CBS News",
     "CNBC",
-    "Gizmodo",
     "NPR",
     "PBS News",
     "Sky News",
     "TechCrunch",
-    "The Next Web",
-    "The Straits Times"
+    "The Next Web"
    ],
    "has_x": true
   },
@@ -333,19 +349,18 @@
    "keywords": [
     "nvidia",
     "quarterly",
-    "misse",
     "material",
     "weaknesse",
+    "control",
     "deadline"
    ],
    "match_urls": [
-    "https://nypost.com/2026/12/04/business/nvidia-shares-plunge-8-on-report-quarterly-filing-will-be-further-delayed/",
-    "https://thenextweb.com/news/nvidia-material-weaknesses-10-q-delay-puri-board-investigation",
-    "https://www.theinformation.com/briefings/nvidia-delays-quarterly-filing-citing-material-weaknesses-internal-controls"
+    "https://www.theinformation.com/briefings/nvidia-delays-quarterly-filing-citing-material-weaknesses-internal-controls",
+    "https://www.theinformation.com/articles/nvidia-delays-quarterly-filing-citing-material-weaknesses-internal-controls",
+    "https://gizmodo.com/nvidia-misses-deadline-to-file-quarterly-report-over-material-weaknesses-in-financial-reporting-2000849397"
    ],
    "outlets": [
     "Gizmodo",
-    "New York Post",
     "PBS News",
     "The Information",
     "The New York Times",
@@ -359,11 +374,11 @@
    "tech_level": 1.5,
    "keywords": [
     "ground",
-    "break",
-    "arizona",
     "tsmc",
-    "tout",
-    "tim"
+    "arizona",
+    "break",
+    "chip",
+    "cook"
    ],
    "match_urls": [
     "https://9to5mac.com/2026/12/04/tim-cook-touts-apples-us-chip-production-as-tsmc-breaks-ground-on-arizona-expansion/",
@@ -380,17 +395,17 @@
    "headline": "Tech giants agree to 10 rules for AI development after meeting with the King",
    "tech_level": 1.5,
    "keywords": [
-    "king",
     "tech",
+    "king",
     "charle",
-    "principle",
-    "head",
-    "leader"
+    "giant",
+    "wait",
+    "service"
    ],
    "match_urls": [
-    "https://abcnews.com/International/wireStory/king-charles-iii-tech-leaders-unveil-principles-head-138661349",
+    "https://www.nytimes.com/2026/12/04/world/europe/king-charles-ai-regulation-ditchley.html",
     "https://abcnews.com/Technology/wireStory/king-charles-iii-tech-leaders-unveil-principles-head-138661350",
-    "https://www.nytimes.com/2026/12/04/world/europe/king-charles-ai-regulation-ditchley.html"
+    "https://www.bbc.co.uk/news/articles/cq4gnw481y3mo"
    ],
    "outlets": [
     "ABC News",
@@ -405,11 +420,11 @@
    "tech_level": 1.5,
    "keywords": [
     "warn",
-    "extinction",
-    "human",
-    "investor",
     "anthropic",
-    "few"
+    "investor",
+    "human",
+    "extinction",
+    "cause"
    ],
    "match_urls": [
     "https://www.the-independent.com/tech/ai-human-extinction-warning-anthropic-b3097247.html",
@@ -428,9 +443,9 @@
    "headline": "Bitcoin falls below $50,000 on fears advanced AI could crack its encryption",
    "tech_level": 1.5,
    "keywords": [
-    "below",
     "fear",
     "000",
+    "below",
     "bitcoin",
     "50",
     "encryption"
@@ -448,192 +463,15 @@
   },
   {
    "status": "single_source",
-   "headline": "Trump says he hopes Nvidia\u2019s Jensen Huang will stay while telling Republicans to press him as they wish",
-   "tech_level": 1.5,
-   "keywords": [
-    "huang",
-    "telling",
-    "republican",
-    "jensen",
-    "press",
-    "hope"
-   ],
-   "match_urls": [
-    "https://www.theglobeandmail.com/business/article-nvidia-jensen-huang-donald-trump-comments-after-congressional-hearing/"
-   ],
-   "outlets": [
-    "The Globe and Mail"
-   ],
-   "has_x": false
-  },
-  {
-   "status": "single_source",
-   "headline": "AI-wielding crooks help themselves to DoorDash user data",
-   "tech_level": 1.5,
-   "keywords": [
-    "user",
-    "doordash",
-    "wielding",
-    "data",
-    "help",
-    "themselve"
-   ],
-   "match_urls": [
-    "https://www.theregister.com/cyber-crime/2026/12/04/ai-wielding-crooks-help-themselves-to-doordash-user-data/5314694"
-   ],
-   "outlets": [
-    "The Register"
-   ],
-   "has_x": false
-  },
-  {
-   "status": "single_source",
-   "headline": "Why the Data Center Bond Drought Puts Bridge Loans in Focus",
-   "tech_level": 1.5,
-   "keywords": [
-    "bond",
-    "loan",
-    "puts",
-    "drought",
-    "focu",
-    "center"
-   ],
-   "match_urls": [
-    "https://www.theinformation.com/articles/data-center-bond-drought-puts-bridge-loans-focus"
-   ],
-   "outlets": [
-    "The Information"
-   ],
-   "has_x": false
-  },
-  {
-   "status": "single_source",
-   "headline": "Neoclouds, chip stocks plunge as WSJ reports OpenAI fourth-quarter revenue weakness",
-   "tech_level": 1.5,
-   "keywords": [
-    "revenue",
-    "openai",
-    "future",
-    "target",
-    "weigh",
-    "fear"
-   ],
-   "match_urls": [
-    "https://www.cnbc.com/2026/12/04/fears-over-openais-revenue-target-weighs-on-nasdaq-futures.html",
-    "https://www.cnbc.com/2026/12/04/openai-revenue-target-wsj.html"
-   ],
-   "outlets": [
-    "CNBC"
-   ],
-   "has_x": false
-  },
-  {
-   "status": "single_source",
-   "headline": "Uncrustables Is the Nvidia of Snacks",
-   "tech_level": 1.5,
-   "keywords": [
-    "uncrustable",
-    "snack",
-    "nvidia"
-   ],
-   "match_urls": [
-    "https://www.wired.com/story/uncrustables-is-the-nvidia-of-snacks/"
-   ],
-   "outlets": [
-    "Wired"
-   ],
-   "has_x": false
-  },
-  {
-   "status": "single_source",
-   "headline": "Expanding AI access for California\u2019s public servants",
-   "tech_level": 1.5,
-   "keywords": [
-    "access",
-    "servant",
-    "public",
-    "california",
-    "expanding"
-   ],
-   "match_urls": [
-    "https://openai.com/index/expanding-ai-access-california-government"
-   ],
-   "outlets": [
-    "OpenAI (official)"
-   ],
-   "has_x": false
-  },
-  {
-   "status": "single_source",
-   "headline": "Amazon Chases Google\u2019s TPU Momentum With a Fast Inference Chip",
-   "tech_level": 1.5,
-   "keywords": [
-    "chase",
-    "momentum",
-    "fast",
-    "google",
-    "tpu",
-    "chip"
-   ],
-   "match_urls": [
-    "https://www.theinformation.com/articles/amazon-chases-googles-tpu-momentum-fast-inference-chip"
-   ],
-   "outlets": [
-    "The Information"
-   ],
-   "has_x": false
-  },
-  {
-   "status": "single_source",
-   "headline": "AMD says neural rendering is in the works to match Nvidia\u2014and of backporting FSR, 'we did it for love'",
-   "tech_level": 1.5,
-   "keywords": [
-    "rendering",
-    "neural",
-    "love",
-    "work",
-    "fsr",
-    "amd"
-   ],
-   "match_urls": [
-    "https://www.pcgamer.com/hardware/graphics-cards/amd-says-neural-rendering-is-in-the-works-to-match-nvidia-and-of-backporting-fsr-we-did-it-for-love/"
-   ],
-   "outlets": [
-    "PC Gamer"
-   ],
-   "has_x": false
-  },
-  {
-   "status": "single_source",
-   "headline": "LinkedIn Pushes Back on Research Spotlighting AI and Slop on Its Platform",
-   "tech_level": 1.5,
-   "keywords": [
-    "research",
-    "slop",
-    "pushe",
-    "spotlighting",
-    "platform",
-    "linkedin"
-   ],
-   "match_urls": [
-    "https://www.cnet.com/tech/linkedin-pushes-back-on-ai-slop-reports/"
-   ],
-   "outlets": [
-    "CNET"
-   ],
-   "has_x": false
-  },
-  {
-   "status": "single_source",
    "headline": "The Nvidia Hearing Took A Turn When Romance Came Up",
    "tech_level": 1.5,
    "keywords": [
-    "romance",
-    "took",
-    "hearing",
-    "turn",
     "came",
-    "nvidia"
+    "romance",
+    "turn",
+    "nvidia",
+    "took",
+    "hearing"
    ],
    "match_urls": [
     "https://www.dailywire.com/news/the-nvidia-hearing-took-a-turn-when-romance-came-up"
@@ -648,12 +486,12 @@
    "headline": "Google, Mozilla kicking out P-256 in wake of mystery cryptographic algo weakness",
    "tech_level": 1.5,
    "keywords": [
-    "cryptographic",
     "mozilla",
-    "algo",
-    "wake",
     "google",
-    "mystery"
+    "weakness",
+    "wake",
+    "algo",
+    "256"
    ],
    "match_urls": [
     "https://www.theregister.com/security/2026/12/04/google-mozilla-kicking-out-p-256-in-wake-of-mystery-cryptographic-algo-weakness/5314707"
@@ -668,12 +506,12 @@
    "headline": "Scams, Lawsuits and Data Centers: The Man Married to Alice Huang",
    "tech_level": 1.5,
    "keywords": [
-    "huang",
-    "man",
+    "center",
     "alice",
+    "lawsuit",
     "scam",
-    "married",
-    "lawsuit"
+    "huang",
+    "married"
    ],
    "match_urls": [
     "https://www.nytimes.com/2026/12/04/business/alice-huang-husband-nvidia.html"
@@ -688,12 +526,12 @@
    "headline": "The MacRumors Show: Apple's New (RED) Products and Siri AI Problems",
    "tech_level": 1.5,
    "keywords": [
-    "siri",
+    "problem",
+    "product",
     "macrumor",
     "red",
-    "problem",
     "show",
-    "apple"
+    "siri"
    ],
    "match_urls": [
     "https://www.macrumors.com/2026/12/04/the-macrumors-show-new-red-products/"
@@ -708,12 +546,12 @@
    "headline": "Robot dogs and drones win DARPA's disaster triage challenge",
    "tech_level": 1.5,
    "keywords": [
-    "win",
-    "dogs",
+    "triage",
+    "darpa",
     "robot",
+    "dogs",
     "challenge",
-    "drone",
-    "darpa"
+    "win"
    ],
    "match_urls": [
     "https://arstechnica.com/science/2026/12/robot-dogs-and-drones-win-darpas-disaster-triage-challenge/"
@@ -728,10 +566,10 @@
    "headline": "How cryptography guards what matters most: Visualization",
    "tech_level": 1.5,
    "keywords": [
-    "matter",
     "guard",
-    "cryptography",
-    "visualization"
+    "visualization",
+    "matter",
+    "cryptography"
    ],
    "match_urls": [
     "https://www.cnbc.com/2026/12/04/cryptography-explainer.html"
@@ -746,12 +584,12 @@
    "headline": "Latest brain-reading LLM can see into your mind's eye with startling accuracy",
    "tech_level": 1.5,
    "keywords": [
-    "startling",
-    "llm",
-    "brain",
-    "accuracy",
+    "reading",
     "mind",
-    "reading"
+    "eye",
+    "accuracy",
+    "brain",
+    "see"
    ],
    "match_urls": [
     "https://www.theregister.com/ai-and-ml/2026/12/04/latest-brain-reading-llm-can-see-into-your-minds-eye-with-startling-accuracy/5314721"
@@ -766,12 +604,12 @@
    "headline": "5 long-range EVs, one charge \u2014 Which goes the farthest? [Video]",
    "tech_level": 1.5,
    "keywords": [
-    "5",
-    "long",
-    "range",
+    "evs",
     "goes",
-    "charge",
-    "evs"
+    "range",
+    "5",
+    "farthest",
+    "charge"
    ],
    "match_urls": [
     "https://electrek.co/2026/12/04/5-long-range-evs-one-charge-which-goes-farthest-video/"
@@ -786,12 +624,12 @@
    "headline": "Magnetic dopants help hot electrons go the distance in quantum dot solids",
    "tech_level": 1.5,
    "keywords": [
-    "distance",
     "help",
-    "electron",
-    "hot",
-    "quantum",
-    "solid"
+    "dopant",
+    "solid",
+    "distance",
+    "dot",
+    "hot"
    ],
    "match_urls": [
     "https://phys.org/news/2026-12-magnetic-dopants-hot-electrons-distance.html"
@@ -806,12 +644,12 @@
    "headline": "Google finds a way to train reasoning AI without worked examples",
    "tech_level": 1.5,
    "keywords": [
-    "without",
-    "example",
-    "way",
+    "reasoning",
     "train",
+    "google",
+    "without",
     "worked",
-    "google"
+    "find"
    ],
    "match_urls": [
     "https://thenextweb.com/news/google-commitment-tuning-reasoning-models-without-rationales"
@@ -826,12 +664,12 @@
    "headline": "MOD Christmas e-bike Sale drops Easy 3 cruiser to $2,159 low, EcoFlow PowerPulse EV charger new $549 low in flash sale, more",
    "tech_level": 1.5,
    "keywords": [
-    "ecoflow",
-    "charger",
-    "flash",
-    "3",
     "549",
-    "2"
+    "bike",
+    "2",
+    "christma",
+    "drop",
+    "3"
    ],
    "match_urls": [
     "https://electrek.co/2026/12/04/mod-christmas-e-bike-sale-easy-3-cruiser-ecoflow-flash-sale-more/"
@@ -846,10 +684,10 @@
    "headline": "Midpoint amplifier could overcome a key barrier to long-distance quantum communication",
    "tech_level": 1.5,
    "keywords": [
-    "long",
-    "overcome",
+    "communication",
     "distance",
-    "barrier",
+    "key",
+    "overcome",
     "midpoint",
     "amplifier"
    ],
@@ -866,12 +704,12 @@
    "headline": "IBM open-sources CoFrNets, a way to build AI models with fewer parameters",
    "tech_level": 1.5,
    "keywords": [
-    "way",
-    "model",
     "ibm",
-    "cofrnet",
-    "parameter",
-    "source"
+    "model",
+    "way",
+    "open",
+    "build",
+    "parameter"
    ],
    "match_urls": [
     "https://thenextweb.com/news/ibm-cofrnets-open-source-continued-fraction-networks",
@@ -887,12 +725,12 @@
    "headline": "DoorDash Customers Face Another Data Breach, but This Time AI Is to Blame",
    "tech_level": 1.5,
    "keywords": [
-    "breach",
-    "blame",
     "customer",
+    "blame",
+    "doordash",
+    "breach",
     "face",
-    "data",
-    "doordash"
+    "another"
    ],
    "match_urls": [
     "https://www.cnet.com/tech/services-and-software/doordash-ai-data-breach/"
@@ -907,12 +745,12 @@
    "headline": "Toronto city council set to consider moratorium on data centres",
    "tech_level": 1.5,
    "keywords": [
-    "moratorium",
+    "city",
+    "consider",
     "toronto",
     "centre",
-    "city",
     "council",
-    "data"
+    "moratorium"
    ],
    "match_urls": [
     "https://www.theglobeandmail.com/canada/toronto/article-toronto-city-council-data-centre-moratorium/"
@@ -927,12 +765,12 @@
    "headline": "Researchers try and pin down exactly how fickle AI is with its changing answers",
    "tech_level": 1.5,
    "keywords": [
-    "pin",
-    "changing",
+    "fickle",
     "exactly",
     "answer",
     "try",
-    "researcher"
+    "researcher",
+    "changing"
    ],
    "match_urls": [
     "https://www.theregister.com/ai-and-ml/2026/12/04/researchers-try-and-pin-down-exactly-how-fickle-ai-is-with-its-changing-answers/5314777"
@@ -947,12 +785,12 @@
    "headline": "OpenAI tells employees it must \u2018lean into the pressures\u2019 of being public company",
    "tech_level": 1.5,
    "keywords": [
-    "pressure",
+    "must",
+    "lean",
     "public",
-    "company",
-    "openai",
     "employee",
-    "must"
+    "company",
+    "openai"
    ],
    "match_urls": [
     "https://www.cnbc.com/2026/12/04/openai-tells-employees-it-must-lean-into-the-pressures-of-being-public-company.html"
@@ -968,11 +806,11 @@
    "tech_level": 1.5,
    "keywords": [
     "independent",
-    "research",
-    "restricting",
-    "openai",
     "apollo",
-    "exec"
+    "restricting",
+    "research",
+    "exec",
+    "evaluator"
    ],
    "match_urls": [
     "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/"
@@ -987,12 +825,12 @@
    "headline": "Nvidia shares tumble and US markets slide on ongoing AI concerns",
    "tech_level": 1.5,
    "keywords": [
-    "share",
-    "market",
-    "tumble",
     "concern",
-    "slide",
-    "nvidia"
+    "tumble",
+    "market",
+    "share",
+    "nvidia",
+    "slide"
    ],
    "match_urls": [
     "https://www.bbc.co.uk/news/articles/cqgm340l8x41o"
@@ -1007,12 +845,12 @@
    "headline": "Rocky Huang hearing is a big setback for Nvidia, experts say",
    "tech_level": 1.5,
    "keywords": [
-    "expert",
-    "huang",
+    "rocky",
     "setback",
-    "big",
-    "hearing",
-    "rocky"
+    "expert",
+    "nvidia",
+    "huang",
+    "big"
    ],
    "match_urls": [
     "https://www.cbsnews.com/news/jensen-huang-senate-hearing-nvidia-china-megaspeed/"
@@ -1027,12 +865,12 @@
    "headline": "Business leaders warn AI boom could be leaving Black Americans behind",
    "tech_level": 1.5,
    "keywords": [
+    "warn",
     "business",
-    "american",
     "black",
-    "behind",
-    "boom",
-    "leader"
+    "leader",
+    "leaving",
+    "behind"
    ],
    "match_urls": [
     "https://www.cnbc.com/2026/12/04/ai-black-workers-jobs.html"
@@ -1047,11 +885,11 @@
    "headline": "Delivery robots are learning sidewalk manners",
    "tech_level": 1.5,
    "keywords": [
+    "learning",
+    "delivery",
     "sidewalk",
     "robot",
-    "manner",
-    "learning",
-    "delivery"
+    "manner"
    ],
    "match_urls": [
     "https://www.foxnews.com/tech/delivery-robots-learning-sidewalk-manners"
@@ -1066,12 +904,12 @@
    "headline": "Anthropic Reveals Key Metrics in Answer to OpenAI Pacing Proposal",
    "tech_level": 1.5,
    "keywords": [
-    "reveal",
-    "proposal",
-    "openai",
+    "anthropic",
     "answer",
-    "pacing",
-    "anthropic"
+    "proposal",
+    "key",
+    "reveal",
+    "pacing"
    ],
    "match_urls": [
     "https://www.theinformation.com/briefings/anthropic-reveals-key-metrics-answer-openai-pacing-proposal"
@@ -1086,12 +924,12 @@
    "headline": "California to chatbot-weary customers: Starting in 2027, you can demand a human agent",
    "tech_level": 1.5,
    "keywords": [
-    "chatbot",
-    "weary",
-    "demand",
-    "customer",
+    "california",
     "starting",
-    "california"
+    "customer",
+    "agent",
+    "demand",
+    "weary"
    ],
    "match_urls": [
     "https://arstechnica.com/tech-policy/2026/12/california-to-chatbot-weary-customers-starting-in-2027-you-can-demand-a-human-agent/"
@@ -1106,12 +944,12 @@
    "headline": "Chamberlain is giving itself a permanent license to your data and may use it to train AI",
    "tech_level": 1.5,
    "keywords": [
-    "use",
-    "train",
-    "itself",
     "permanent",
+    "itself",
+    "train",
     "license",
-    "giving"
+    "giving",
+    "use"
    ],
    "match_urls": [
     "https://www.theverge.com/tech/1050757/chamberlain-garage-door-smart-home-camera-tos-terms-service-train-ai-license"
@@ -1126,11 +964,11 @@
    "headline": "Why the U.S. wants to keep advanced AI chips out of China's hands",
    "tech_level": 1.5,
    "keywords": [
-    "keep",
-    "china",
-    "chip",
     "advanced",
     "want",
+    "keep",
+    "chip",
+    "china",
     "hand"
    ],
    "match_urls": [
@@ -1143,15 +981,35 @@
   },
   {
    "status": "single_source",
+   "headline": "Nvidia delays 10-Q report, investigates ex-sales chief for relationship with customer",
+   "tech_level": 1.5,
+   "keywords": [
+    "customer",
+    "chief",
+    "investigate",
+    "sale",
+    "10",
+    "delay"
+   ],
+   "match_urls": [
+    "https://www.cnbc.com/2026/12/04/nvidia-says-quarterly-earnings-filing-will-be-delayed.html"
+   ],
+   "outlets": [
+    "CNBC"
+   ],
+   "has_x": false
+  },
+  {
+   "status": "single_source",
    "headline": "OpenAI\u2019s annualized revenue reportedly hovers at $50B",
    "tech_level": 1.5,
    "keywords": [
-    "revenue",
     "annualized",
     "50b",
     "hover",
-    "reportedly",
-    "openai"
+    "revenue",
+    "openai",
+    "reportedly"
    ],
    "match_urls": [
     "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/"
@@ -1166,10 +1024,10 @@
    "headline": "Nvidia\u2019s Future Is One of Unrelenting Scrutiny",
    "tech_level": 1.5,
    "keywords": [
+    "nvidia",
     "scrutiny",
-    "future",
     "unrelenting",
-    "nvidia"
+    "future"
    ],
    "match_urls": [
     "https://www.nytimes.com/2026/12/04/technology/nvidia-jensen-huang-future.html"
@@ -1184,12 +1042,12 @@
    "headline": "Gemini 4 Neon pushes usage to \u2018all time highs,\u2019 Sundar Pichai says",
    "tech_level": 1.5,
    "keywords": [
-    "4",
-    "usage",
-    "sundar",
-    "pushe",
     "gemini",
-    "pichai"
+    "pushe",
+    "high",
+    "usage",
+    "pichai",
+    "neon"
    ],
    "match_urls": [
     "https://9to5google.com/2026/12/04/gemini-4-neon-pushes-usage-to-all-time-highs-sundar-pichai-says/"
@@ -1204,12 +1062,12 @@
    "headline": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues",
    "tech_level": 1.5,
    "keywords": [
-    "huang",
-    "filing",
-    "fault",
-    "continue",
+    "own",
     "bosse",
-    "sec"
+    "continue",
+    "filing",
+    "nvidia",
+    "huang"
    ],
    "match_urls": [
     "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/"
@@ -1224,12 +1082,12 @@
    "headline": "Fully AI movie hits theaters as Hollywood grapples with its growing use",
    "tech_level": 1.5,
    "keywords": [
-    "fully",
+    "hits",
     "theater",
+    "fully",
     "grapple",
-    "movie",
     "growing",
-    "hollywood"
+    "movie"
    ],
    "match_urls": [
     "https://www.cbsnews.com/news/gods-dont-give-gifts-first-fully-ai-movie-theaters/"
@@ -1241,21 +1099,161 @@
   },
   {
    "status": "single_source",
-   "headline": "How the Nvidia spy scandal revealed the AI arms race of our time",
+   "headline": "Hon Hai Reports 49% Increase in Revenue on Sustained AI Demand",
    "tech_level": 1.5,
    "keywords": [
-    "race",
-    "revealed",
-    "arms",
-    "scandal",
-    "nvidia",
-    "spy"
+    "49",
+    "demand",
+    "sustained",
+    "increase",
+    "hon",
+    "hai"
    ],
    "match_urls": [
-    "https://www.straitstimes.com/world/united-states/how-the-nvidia-spy-scandal-revealed-the-ai-arms-race-of-our-time"
+    "https://www.bloomberg.com/news/articles/2026-12-05/hon-hai-reports-49-increase-in-revenue-on-sustained-ai-demand"
    ],
    "outlets": [
-    "The Straits Times"
+    "Bloomberg"
+   ],
+   "has_x": false
+  },
+  {
+   "status": "single_source",
+   "headline": "Will AI mammogram technology replace doctors? These radiologists aren't worried",
+   "tech_level": 1.5,
+   "keywords": [
+    "radiologist",
+    "replace",
+    "aren't",
+    "worried",
+    "mammogram",
+    "doctor"
+   ],
+   "match_urls": [
+    "https://www.cbc.ca/radio/whitecoat/ai-mammogram-9.7439669"
+   ],
+   "outlets": [
+    "CBC News"
+   ],
+   "has_x": false
+  },
+  {
+   "status": "single_source",
+   "headline": "MPs probe the price of Britain's AI infrastructure ambitions",
+   "tech_level": 1.5,
+   "keywords": [
+    "ambition",
+    "infrastructure",
+    "price",
+    "mps",
+    "britain",
+    "probe"
+   ],
+   "match_urls": [
+    "https://www.theregister.com/on-prem/2026/12/05/mps-probe-the-price-of-britains-ai-infrastructure-ambitions/5314647"
+   ],
+   "outlets": [
+    "The Register"
+   ],
+   "has_x": false
+  },
+  {
+   "status": "single_source",
+   "headline": "A teacher\u2019s project shows how AI can change the search for Holocaust victims",
+   "tech_level": 1.5,
+   "keywords": [
+    "holocaust",
+    "victim",
+    "search",
+    "change",
+    "project",
+    "show"
+   ],
+   "match_urls": [
+    "https://www.washingtonpost.com/world/2026/12/05/ai-is-connecting-names-faces-across-patchwork-holocaust-records/"
+   ],
+   "outlets": [
+    "The Washington Post"
+   ],
+   "has_x": false
+  },
+  {
+   "status": "single_source",
+   "headline": "Nvidia scandal places Trump's inner circle under bipartisan scrutiny",
+   "tech_level": 1.5,
+   "keywords": [
+    "bipartisan",
+    "place",
+    "scandal",
+    "circle",
+    "nvidia",
+    "scrutiny"
+   ],
+   "match_urls": [
+    "https://www.latimes.com/politics/story/2026-12-05/nvidia-scandal-places-trumps-inner-circle-under-bipartisan-scrutiny"
+   ],
+   "outlets": [
+    "Los Angeles Times"
+   ],
+   "has_x": false
+  },
+  {
+   "status": "single_source",
+   "headline": "A Zimbabwean writer won a prestigious literary award, then came the AI allegations",
+   "tech_level": 1.5,
+   "keywords": [
+    "award",
+    "prestigiou",
+    "writer",
+    "came",
+    "won",
+    "allegation"
+   ],
+   "match_urls": [
+    "https://www.npr.org/2026/12/05/nx-s1-6059422/zimbabwe-writer-literary-awards-ai-allegations-caine-atlantic"
+   ],
+   "outlets": [
+    "NPR"
+   ],
+   "has_x": false
+  },
+  {
+   "status": "single_source",
+   "headline": "Jensen Huang\u2019s drubbing in Washington has open-source AI developers on edge",
+   "tech_level": 1.5,
+   "keywords": [
+    "open",
+    "developer",
+    "drubbing",
+    "jensen",
+    "washington",
+    "source"
+   ],
+   "match_urls": [
+    "https://www.cnbc.com/2026/12/05/jensen-huang-dc-hearings-china-open-weight-ai-models.html"
+   ],
+   "outlets": [
+    "CNBC"
+   ],
+   "has_x": false
+  },
+  {
+   "status": "single_source",
+   "headline": "Trump allies are \u2018already doing the math\u2019 on president being impeached over Nvidia scandal: report",
+   "tech_level": 1.5,
+   "keywords": [
+    "doing",
+    "impeached",
+    "math",
+    "nvidia",
+    "scandal",
+    "president"
+   ],
+   "match_urls": [
+    "https://www.independent.co.uk/news/world/americas/us-politics/trump-republicans-nvidia-scandal-impeachment-b3096998.html"
+   ],
+   "outlets": [
+    "The Independent"
    ],
    "has_x": false
   }
