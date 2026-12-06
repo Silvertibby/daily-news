@@ -1,26 +1,26 @@
 {
  "stats": {
-  "generated_utc": "2026-12-06T02:15:11.664423+00:00",
+  "generated_utc": "2026-12-06T02:17:00.723806+00:00",
   "edition": "2026-12-05",
-  "items_considered": 1101,
+  "items_considered": 1083,
   "excluded_opinion_or_nonnews": {
    "question-headline": 29,
-   "url": 123,
+   "url": 122,
    "title-label": 5,
-   "non-news": 94,
+   "non-news": 88,
    "live-or-takeaways": 14,
    "stale-url-date": 1,
    "byline-analysis": 5,
    "category": 11,
    "curation": 0
   },
-  "excluded_total": 282,
-  "clusters": 771,
-  "published": 66,
-  "dropped_single_source": 690,
+  "excluded_total": 275,
+  "clusters": 759,
+  "published": 67,
+  "dropped_single_source": 677,
   "dropped_anonymous_or_weak": 10,
   "dropped_by_curation": 3,
-  "dropped_no_agreement": 16,
+  "dropped_no_agreement": 14,
   "x_posts_used": 6,
   "x_posts_rejected": [],
   "x_sources_on_page": 6,
@@ -31,23 +31,23 @@
   "top": 6,
   "sections": {
    "tech": 8,
-   "world": 28,
+   "world": 30,
    "science": 1,
    "health": 3,
    "gaming": 10,
-   "sports": 8,
+   "sports": 7,
    "more": 2
   },
   "sections_including_front": {
    "tech": 8,
-   "world": 34,
+   "world": 36,
    "science": 1,
    "health": 3,
    "gaming": 10,
-   "sports": 8,
+   "sports": 7,
    "more": 2
   },
-  "cross_spectrum": 16,
+  "cross_spectrum": 15,
   "feeds_failed": [
    {
     "outlet": "The Independent",
@@ -56,15 +56,23 @@
     "error": "no entries",
     "entries": 0,
     "kept": 0
+   },
+   {
+    "outlet": "ESPN",
+    "url": "https://www.espn.com/espn/rss/news",
+    "section": "sports",
+    "error": "HTTP 202",
+    "entries": 0,
+    "kept": 0
    }
   ],
-  "feeds_ok": 118,
+  "feeds_ok": 117,
   "feeds_total": 119
  },
  "published": [
   {
    "id": "029d19c889",
-   "headline": "U.S. military executes Fort Hood shooter by firing squad",
+   "headline": "US Army executes Fort Hood shooter Nidal Hasan by firing squad",
    "summary": "",
    "section": "world",
    "independent_sources": 19,
@@ -294,6 +302,17 @@
      "xkind": null
     },
     {
+     "outlet": "Washington Examiner",
+     "org": "Clarity Media",
+     "lean": "right",
+     "title": "Witnesses recount execution of Fort Hood shooter Nidal Hasan",
+     "link": "https://www.washingtonexaminer.com/news/crime/4824373/witnesses-recount-execution-fort-hood-shooter-nidal-hasan/",
+     "when": "2026-12-06T02:15:09+00:00",
+     "kind": "rss",
+     "official": false,
+     "xkind": null
+    },
+    {
      "outlet": "The Hill",
      "org": "Nexstar",
      "lean": "center",
@@ -398,7 +417,7 @@
      "lean": "lean-left",
      "title": "Fort Hood gunman Nidal Hasan executed by firing squad",
      "link": "https://www.cbsnews.com/news/fort-hood-gunman-execution-firing-squad-today/",
-     "when": "2026-12-06T01:44:15+00:00",
+     "when": "2026-12-06T01:44:00+00:00",
      "kind": "rss",
      "official": false,
      "xkind": null
@@ -1809,96 +1828,6 @@
    ]
   },
   {
-   "id": "0560a5815b",
-   "headline": "Mauricio Pochettino earns first Manchester United win after fan protest at training ground",
-   "summary": "",
-   "section": "sports",
-   "independent_sources": 5,
-   "agreement": 0.46,
-   "cross_spectrum": true,
-   "tech_boost": 0.0,
-   "video": null,
-   "sources": [
-    {
-     "outlet": "Fox News",
-     "org": "syndicated:foxsports.com",
-     "lean": "right",
-     "title": "Manchester United Chaos As Game Delayed, Pochettino Talks Down Protesting Fans",
-     "link": "https://www.foxnews.com/sports/man-united-match-in-premier-league-game-delayed-after-chaotic-trainingground-protest-by-fans",
-     "when": "2026-12-05T17:01:20+00:00",
-     "kind": "rss",
-     "official": false,
-     "xkind": null
-    },
-    {
-     "outlet": "The Independent",
-     "org": "Independent",
-     "lean": "lean-left",
-     "title": "This was the day Manchester United\u2019s crisis descended into all-out war",
-     "link": "https://www.independent.co.uk/sport/football/man-utd-protest-fans-bus-coventry-premier-league-b3097336.html",
-     "when": "2026-12-05T17:24:04+00:00",
-     "kind": "rss",
-     "official": false,
-     "xkind": null
-    },
-    {
-     "outlet": "The Independent",
-     "org": "Independent",
-     "lean": "lean-left",
-     "title": "How protesting Man United fans locked players inside training ground for three hours",
-     "link": "https://www.independent.co.uk/sport/football/man-utd-protest-bus-police-delay-coventry-b3097371.html",
-     "when": "2026-12-05T19:37:57+00:00",
-     "kind": "rss",
-     "official": false,
-     "xkind": null
-    },
-    {
-     "outlet": "The Independent",
-     "org": "Independent",
-     "lean": "lean-left",
-     "title": "Mauricio Pochettino feels Man Utd handled protest drama best they could",
-     "link": "https://www.independent.co.uk/sport/football/mauricio-pochettino-man-united-protests-b3097398.html",
-     "when": "2026-12-05T20:22:24+00:00",
-     "kind": "rss",
-     "official": false,
-     "xkind": null
-    },
-    {
-     "outlet": "ABC News",
-     "org": "Associated Press",
-     "lean": "lean-left",
-     "title": "Protesting fans block Man United bus and forced delayed kickoff in Premier League game",
-     "link": "https://abcnews.com/Sports/wireStory/man-united-match-premier-league-game-delayed-after-138687520",
-     "when": "2026-12-05T19:14:26+00:00",
-     "kind": "rss",
-     "official": false,
-     "xkind": null
-    },
-    {
-     "outlet": "CBS Sports",
-     "org": "Paramount",
-     "lean": "lean-left",
-     "title": "Mauricio Pochettino earns first Manchester United win after fan protest at training ground",
-     "link": "https://www.cbssports.com/soccer/news/mauricio-pochettino-earns-first-manchester-united-win-after-fan-protest-training-ground/",
-     "when": "2026-12-05T19:48:23+00:00",
-     "kind": "rss",
-     "official": false,
-     "xkind": null
-    },
-    {
-     "outlet": "ESPN",
-     "org": "Disney",
-     "lean": "lean-left",
-     "title": "Man United stormed past Coventry, but one win won't stop fan protests",
-     "link": "https://www.espn.com/soccer/story/_/id/50693899/man-united-coventry-premier-league-fan-protests-carrington",
-     "when": "2026-12-06T01:38:46+00:00",
-     "kind": "rss",
-     "official": false,
-     "xkind": null
-    }
-   ]
-  },
-  {
    "id": "2e725ff88f",
    "headline": "Ex-Trump adviser John Bolton sentenced to 6 months for retaining classified documents",
    "summary": "",
@@ -2000,12 +1929,12 @@
    ]
   },
   {
-   "id": "706f0e6dab",
-   "headline": "Small Plane Drops Leaflets Calling for Overthrow of Cuba\u2019s Government in Havana",
+   "id": "93de04f9df",
+   "headline": "Planes drops leaflets over Havana calling for free elections",
    "summary": "",
    "section": "world",
    "independent_sources": 6,
-   "agreement": 0.59,
+   "agreement": 0.63,
    "cross_spectrum": false,
    "tech_boost": 0.0,
    "video": null,
@@ -2017,6 +1946,17 @@
      "title": "Planes drop leaflets over Havana calling for free Cuban elections",
      "link": "https://www.npr.org/2026/12/04/nx-s1-6065247/planes-drop-leaflets-cuba",
      "when": "2026-12-04T17:45:22+00:00",
+     "kind": "rss",
+     "official": false,
+     "xkind": null
+    },
+    {
+     "outlet": "ABC News",
+     "org": "Associated Press",
+     "lean": "lean-left",
+     "title": "Planes drops leaflets over Havana calling for free elections",
+     "link": "https://abcnews.com/International/wireStory/planes-drops-leaflets-havana-calling-free-elections-138667457",
+     "when": "2026-12-04T18:19:16+00:00",
      "kind": "rss",
      "official": false,
      "xkind": null
@@ -2219,6 +2159,85 @@
      "title": "Saudi Arabia accuses Houthis of port attack, and other Mideast news",
      "link": "https://abcnews.com/International/wireStory/saudi-arabia-accuses-houthis-port-attack-mideast-news-138686983",
      "when": "2026-12-05T19:14:24+00:00",
+     "kind": "rss",
+     "official": false,
+     "xkind": null
+    }
+   ]
+  },
+  {
+   "id": "0560a5815b",
+   "headline": "How protesting Man United fans locked players inside training ground for three hours",
+   "summary": "",
+   "section": "sports",
+   "independent_sources": 4,
+   "agreement": 0.45,
+   "cross_spectrum": true,
+   "tech_boost": 0.0,
+   "video": null,
+   "sources": [
+    {
+     "outlet": "Fox News",
+     "org": "syndicated:foxsports.com",
+     "lean": "right",
+     "title": "Manchester United Chaos As Game Delayed, Pochettino Talks Down Protesting Fans",
+     "link": "https://www.foxnews.com/sports/man-united-match-in-premier-league-game-delayed-after-chaotic-trainingground-protest-by-fans",
+     "when": "2026-12-05T17:01:20+00:00",
+     "kind": "rss",
+     "official": false,
+     "xkind": null
+    },
+    {
+     "outlet": "The Independent",
+     "org": "Independent",
+     "lean": "lean-left",
+     "title": "This was the day Manchester United\u2019s crisis descended into all-out war",
+     "link": "https://www.independent.co.uk/sport/football/man-utd-protest-fans-bus-coventry-premier-league-b3097336.html",
+     "when": "2026-12-05T17:24:04+00:00",
+     "kind": "rss",
+     "official": false,
+     "xkind": null
+    },
+    {
+     "outlet": "The Independent",
+     "org": "Independent",
+     "lean": "lean-left",
+     "title": "How protesting Man United fans locked players inside training ground for three hours",
+     "link": "https://www.independent.co.uk/sport/football/man-utd-protest-bus-police-delay-coventry-b3097371.html",
+     "when": "2026-12-05T19:37:57+00:00",
+     "kind": "rss",
+     "official": false,
+     "xkind": null
+    },
+    {
+     "outlet": "The Independent",
+     "org": "Independent",
+     "lean": "lean-left",
+     "title": "Mauricio Pochettino feels Man Utd handled protest drama best they could",
+     "link": "https://www.independent.co.uk/sport/football/mauricio-pochettino-man-united-protests-b3097398.html",
+     "when": "2026-12-05T20:22:24+00:00",
+     "kind": "rss",
+     "official": false,
+     "xkind": null
+    },
+    {
+     "outlet": "ABC News",
+     "org": "Associated Press",
+     "lean": "lean-left",
+     "title": "Protesting fans block Man United bus and forced delayed kickoff in Premier League game",
+     "link": "https://abcnews.com/Sports/wireStory/man-united-match-premier-league-game-delayed-after-138687520",
+     "when": "2026-12-05T19:14:26+00:00",
+     "kind": "rss",
+     "official": false,
+     "xkind": null
+    },
+    {
+     "outlet": "CBS Sports",
+     "org": "Paramount",
+     "lean": "lean-left",
+     "title": "Mauricio Pochettino earns first Manchester United win after fan protest at training ground",
+     "link": "https://www.cbssports.com/soccer/news/mauricio-pochettino-earns-first-manchester-united-win-after-fan-protest-training-ground/",
+     "when": "2026-12-05T19:48:23+00:00",
      "kind": "rss",
      "official": false,
      "xkind": null
@@ -2506,12 +2525,12 @@
    ]
   },
   {
-   "id": "904d94a978",
+   "id": "f3b1ceaa78",
    "headline": "Tech giants agree to 10 rules for AI development after meeting with the King",
    "summary": "",
    "section": "tech",
    "independent_sources": 4,
-   "agreement": 0.39,
+   "agreement": 0.38,
    "cross_spectrum": false,
    "tech_boost": 1.5,
    "video": {
@@ -2525,12 +2544,12 @@
    },
    "sources": [
     {
-     "outlet": "The New York Times",
-     "org": "New York Times",
+     "outlet": "ABC News",
+     "org": "Associated Press",
      "lean": "lean-left",
-     "title": "King Charles Urged Tech Giants to Put A.I. in \u2018Service to Humanity.\u2019 That May Have to Wait.",
-     "link": "https://www.nytimes.com/2026/12/04/world/europe/king-charles-ai-regulation-ditchley.html",
-     "when": "2026-12-04T17:18:53+00:00",
+     "title": "King Charles III and tech leaders unveil principles to head off 'existential risks' of AI",
+     "link": "https://abcnews.com/International/wireStory/king-charles-iii-tech-leaders-unveil-principles-head-138661349",
+     "when": "2026-12-04T14:57:21+00:00",
      "kind": "rss",
      "official": false,
      "xkind": null
@@ -2542,6 +2561,17 @@
      "title": "King Charles III and tech leaders unveil principles to head off 'existential risks' of AI",
      "link": "https://abcnews.com/Technology/wireStory/king-charles-iii-tech-leaders-unveil-principles-head-138661350",
      "when": "2026-12-04T18:21:24+00:00",
+     "kind": "rss",
+     "official": false,
+     "xkind": null
+    },
+    {
+     "outlet": "The New York Times",
+     "org": "New York Times",
+     "lean": "lean-left",
+     "title": "King Charles Urged Tech Giants to Put A.I. in \u2018Service to Humanity.\u2019 That May Have to Wait.",
+     "link": "https://www.nytimes.com/2026/12/04/world/europe/king-charles-ai-regulation-ditchley.html",
+     "when": "2026-12-04T17:18:53+00:00",
      "kind": "rss",
      "official": false,
      "xkind": null
@@ -2576,7 +2606,7 @@
    "summary": "",
    "section": "world",
    "independent_sources": 4,
-   "agreement": 0.57,
+   "agreement": 0.56,
    "cross_spectrum": true,
    "tech_boost": 0.0,
    "video": null,
@@ -2621,63 +2651,6 @@
      "title": "Blast at a Top Russian Nuclear Weapons Center Kills 5, Officials Say",
      "link": "https://www.nytimes.com/2026/12/04/world/europe/russia-sarov-nuclear.html",
      "when": "2026-12-04T18:14:42+00:00",
-     "kind": "rss",
-     "official": false,
-     "xkind": null
-    }
-   ]
-  },
-  {
-   "id": "634e896018",
-   "headline": "Miami\u2019s botched fake field goal attempt dooms Hurricanes in ACC Championship loss",
-   "summary": "",
-   "section": "sports",
-   "independent_sources": 3,
-   "agreement": 0.68,
-   "cross_spectrum": true,
-   "tech_boost": 0.0,
-   "video": null,
-   "sources": [
-    {
-     "outlet": "CBS Sports",
-     "org": "Paramount",
-     "lean": "lean-left",
-     "title": "Mario Cristobal defends costly fake field goal after Miami's ACC title game loss to Wake Forest",
-     "link": "https://www.cbssports.com/college-football/news/mario-cristobal-fake-field-goal-miami-wake-forest-acc-championship-game/",
-     "when": "2026-12-05T22:02:39+00:00",
-     "kind": "rss",
-     "official": false,
-     "xkind": null
-    },
-    {
-     "outlet": "New York Post",
-     "org": "Murdoch family (Fox Corp / News Corp)",
-     "lean": "lean-right",
-     "title": "Miami\u2019s botched fake field goal attempt dooms Hurricanes in ACC Championship loss",
-     "link": "https://nypost.com/2026/12/05/sports/miamis-fake-field-goal-attempt-dooms-hurricanes-in-acc-title-game/",
-     "when": "2026-12-05T22:47:35+00:00",
-     "kind": "rss",
-     "official": false,
-     "xkind": null
-    },
-    {
-     "outlet": "ESPN",
-     "org": "Disney",
-     "lean": "lean-left",
-     "title": "Wake wins ACC title, makes case for top-4 CFP seed: 'You've got to respect us now'",
-     "link": "https://www.espn.com/college-football/story/_/id/50694783/wake-forest-battles-back-upset-miami-acc-title",
-     "when": "2026-12-06T01:03:28+00:00",
-     "kind": "rss",
-     "official": false,
-     "xkind": null
-    },
-    {
-     "outlet": "ESPN",
-     "org": "Disney",
-     "lean": "lean-left",
-     "title": "'Felt we had it': Cristobal defends fake field goal try after Miami falls to Wake",
-     "link": "https://www.espn.com/college-football/story/_/id/50696252/mario-cristobal-defends-fake-field-goal-try-miami-loss",
-     "when": "2026-12-06T01:03:28+00:00",
      "kind": "rss",
      "official": false,
      "xkind": null
@@ -2742,34 +2715,23 @@
    ]
   },
   {
-   "id": "5c2a0c2943",
-   "headline": "Seahawks rookie Jadarian Price suffers torn ACL in blow to defending champs",
+   "id": "634e896018",
+   "headline": "Miami\u2019s botched fake field goal attempt dooms Hurricanes in ACC Championship loss",
    "summary": "",
    "section": "sports",
    "independent_sources": 2,
-   "agreement": 0.44,
+   "agreement": 0.59,
    "cross_spectrum": true,
    "tech_boost": 0.0,
    "video": null,
    "sources": [
     {
-     "outlet": "ESPN",
-     "org": "Disney",
+     "outlet": "CBS Sports",
+     "org": "Paramount",
      "lean": "lean-left",
-     "title": "Fantasy buzz: What to expect from Zach Charbonnet with Jadarian Price out",
-     "link": "https://www.espn.com/fantasy/football/story/_/id/40699880/fantasy-football-injuries-position-battles-nfl-news-analysis",
-     "when": "2026-12-05T21:27:50+00:00",
-     "kind": "rss",
-     "official": false,
-     "xkind": null
-    },
-    {
-     "outlet": "ESPN",
-     "org": "Disney",
-     "lean": "lean-left",
-     "title": "Seahawks rookie RB Price to miss rest of season after tearing ACL in practice",
-     "link": "https://www.espn.com/nfl/story/_/id/50694733/source-seahawks-rookie-rb-jadarian-price-torn-acl",
-     "when": "2026-12-06T01:21:15+00:00",
+     "title": "Mario Cristobal defends costly fake field goal after Miami's ACC title game loss to Wake Forest",
+     "link": "https://www.cbssports.com/college-football/news/mario-cristobal-fake-field-goal-miami-wake-forest-acc-championship-game/",
+     "when": "2026-12-05T22:02:39+00:00",
      "kind": "rss",
      "official": false,
      "xkind": null
@@ -2778,9 +2740,9 @@
      "outlet": "New York Post",
      "org": "Murdoch family (Fox Corp / News Corp)",
      "lean": "lean-right",
-     "title": "Seahawks rookie Jadarian Price suffers torn ACL in blow to defending champs",
-     "link": "https://nypost.com/2026/12/05/sports/seahawks-rookie-jadarian-price-suffers-torn-acl/",
-     "when": "2026-12-05T22:47:43+00:00",
+     "title": "Miami\u2019s botched fake field goal attempt dooms Hurricanes in ACC Championship loss",
+     "link": "https://nypost.com/2026/12/05/sports/miamis-fake-field-goal-attempt-dooms-hurricanes-in-acc-title-game/",
+     "when": "2026-12-05T22:47:35+00:00",
      "kind": "rss",
      "official": false,
      "xkind": null
@@ -3113,7 +3075,7 @@
    "summary": "",
    "section": "world",
    "independent_sources": 3,
-   "agreement": 0.64,
+   "agreement": 0.63,
    "cross_spectrum": false,
    "tech_boost": 0.0,
    "video": null,
@@ -3158,63 +3120,6 @@
      "title": "International leaders voice concern over Iran-U.S. war at Doha Forum",
      "link": "https://www.theglobeandmail.com/world/article-international-leaders-voice-concern-over-iran-us-war-at-doha-forum/",
      "when": "2026-12-05T21:48:56+00:00",
-     "kind": "rss",
-     "official": false,
-     "xkind": null
-    }
-   ]
-  },
-  {
-   "id": "124abf92b9",
-   "headline": "Chelsea find what\u2019s missing with Xabi Alonso to expose Liverpool\u2019s title-race reality",
-   "summary": "",
-   "section": "sports",
-   "independent_sources": 3,
-   "agreement": 0.52,
-   "cross_spectrum": false,
-   "tech_boost": 0.0,
-   "video": null,
-   "sources": [
-    {
-     "outlet": "The Independent",
-     "org": "Independent",
-     "lean": "lean-left",
-     "title": "Why Liverpool \u2018dodged a bullet\u2019 on Xabi Alonso \u2013 but it can still work for Chelsea",
-     "link": "https://www.independent.co.uk/sport/football/xabi-alonso-chelsea-liverpool-andoni-iraola-b3097250.html",
-     "when": "2026-12-05T09:06:46+00:00",
-     "kind": "rss",
-     "official": false,
-     "xkind": null
-    },
-    {
-     "outlet": "The Independent",
-     "org": "Independent",
-     "lean": "lean-left",
-     "title": "Chelsea find what\u2019s missing with Xabi Alonso to expose Liverpool\u2019s title-race reality",
-     "link": "https://www.independent.co.uk/sport/football/chelsea-liverpool-score-result-xabi-alonso-premier-league-b3097316.html",
-     "when": "2026-12-05T17:59:19+00:00",
-     "kind": "rss",
-     "official": false,
-     "xkind": null
-    },
-    {
-     "outlet": "BBC Sport",
-     "org": "BBC",
-     "lean": "center",
-     "title": "Caicedo in midfield, Welbeck up top - Alonso's Chelsea click",
-     "link": "https://www.bbc.co.uk/sport/football/articles/cwm2mr8v3z47o?at_medium=RSS&at_campaign=rss",
-     "when": "2026-12-05T16:36:06+00:00",
-     "kind": "rss",
-     "official": false,
-     "xkind": null
-    },
-    {
-     "outlet": "ESPN",
-     "org": "Disney",
-     "lean": "lean-left",
-     "title": "What could have been: Xabi Alonso enjoys Chelsea high at the hands of Liverpool",
-     "link": "https://www.espn.com/soccer/story/_/id/50693083/chelsea-liverpool-premier-league-xabi-alonso-iraola",
-     "when": "2026-12-05T17:45:02+00:00",
      "kind": "rss",
      "official": false,
      "xkind": null
@@ -3376,7 +3281,7 @@
    "summary": "",
    "section": "world",
    "independent_sources": 2,
-   "agreement": 0.49,
+   "agreement": 0.48,
    "cross_spectrum": false,
    "tech_boost": 0.0,
    "video": null,
@@ -3422,7 +3327,7 @@
    "summary": "",
    "section": "world",
    "independent_sources": 2,
-   "agreement": 0.4,
+   "agreement": 0.39,
    "cross_spectrum": false,
    "tech_boost": 0.0,
    "video": null,
@@ -3492,7 +3397,7 @@
    "summary": "",
    "section": "gaming",
    "independent_sources": 2,
-   "agreement": 0.64,
+   "agreement": 0.63,
    "cross_spectrum": false,
    "tech_boost": 0.0,
    "video": null,
@@ -3713,7 +3618,7 @@
    "summary": "",
    "section": "sports",
    "independent_sources": 2,
-   "agreement": 0.49,
+   "agreement": 0.48,
    "cross_spectrum": false,
    "tech_boost": 0.0,
    "video": null,
@@ -3859,6 +3764,41 @@
    ]
   },
   {
+   "id": "adc65ff641",
+   "headline": "Ukrainian soldier lost eyes, hands and much of his face. His wife wants world to see",
+   "summary": "",
+   "section": "world",
+   "independent_sources": 2,
+   "agreement": 0.48,
+   "cross_spectrum": false,
+   "tech_boost": 0.0,
+   "video": null,
+   "sources": [
+    {
+     "outlet": "The Independent",
+     "org": "Independent",
+     "lean": "lean-left",
+     "title": "A soldier lost his eyes and hands in Ukraine. His wife pleads with public not to look away",
+     "link": "https://www.independent.co.uk/news/world/europe/ukraine-soldier-blind-sasha-pylypets-b3097263.html",
+     "when": "2026-12-05T10:52:40+00:00",
+     "kind": "rss",
+     "official": false,
+     "xkind": null
+    },
+    {
+     "outlet": "ABC News",
+     "org": "Associated Press",
+     "lean": "lean-left",
+     "title": "Ukrainian soldier lost eyes, hands and much of his face. His wife wants world to see",
+     "link": "https://abcnews.com/International/wireStory/ukrainian-soldier-lost-eyes-hands-face-wife-world-138685125",
+     "when": "2026-12-05T18:39:44+00:00",
+     "kind": "rss",
+     "official": false,
+     "xkind": null
+    }
+   ]
+  },
+  {
    "id": "0d04b5ac57",
    "headline": "Teaser Suggests Brand New Day\u2019s Post-Credits Scene Ties Into Upcoming Spider-Verse Film, Not Doomsday",
    "summary": "",
@@ -3964,12 +3904,58 @@
    ]
   },
   {
+   "id": "124abf92b9",
+   "headline": "Chelsea find what\u2019s missing with Xabi Alonso to expose Liverpool\u2019s title-race reality",
+   "summary": "",
+   "section": "sports",
+   "independent_sources": 2,
+   "agreement": 0.41,
+   "cross_spectrum": false,
+   "tech_boost": 0.0,
+   "video": null,
+   "sources": [
+    {
+     "outlet": "The Independent",
+     "org": "Independent",
+     "lean": "lean-left",
+     "title": "Why Liverpool \u2018dodged a bullet\u2019 on Xabi Alonso \u2013 but it can still work for Chelsea",
+     "link": "https://www.independent.co.uk/sport/football/xabi-alonso-chelsea-liverpool-andoni-iraola-b3097250.html",
+     "when": "2026-12-05T09:06:46+00:00",
+     "kind": "rss",
+     "official": false,
+     "xkind": null
+    },
+    {
+     "outlet": "The Independent",
+     "org": "Independent",
+     "lean": "lean-left",
+     "title": "Chelsea find what\u2019s missing with Xabi Alonso to expose Liverpool\u2019s title-race reality",
+     "link": "https://www.independent.co.uk/sport/football/chelsea-liverpool-score-result-xabi-alonso-premier-league-b3097316.html",
+     "when": "2026-12-05T17:59:19+00:00",
+     "kind": "rss",
+     "official": false,
+     "xkind": null
+    },
+    {
+     "outlet": "BBC Sport",
+     "org": "BBC",
+     "lean": "center",
+     "title": "Caicedo in midfield, Welbeck up top - Alonso's Chelsea click",
+     "link": "https://www.bbc.co.uk/sport/football/articles/cwm2mr8v3z47o?at_medium=RSS&at_campaign=rss",
+     "when": "2026-12-05T16:36:06+00:00",
+     "kind": "rss",
+     "official": false,
+     "xkind": null
+    }
+   ]
+  },
+  {
    "id": "c623b28cb8",
    "headline": "New guidelines will result in more Americans being diagnosed with iron deficiency",
    "summary": "",
    "section": "health",
    "independent_sources": 2,
-   "agreement": 0.57,
+   "agreement": 0.56,
    "cross_spectrum": false,
    "tech_boost": 0.0,
    "video": null,
@@ -4039,7 +4025,7 @@
    "summary": "",
    "section": "sports",
    "independent_sources": 2,
-   "agreement": 0.43,
+   "agreement": 0.44,
    "cross_spectrum": false,
    "tech_boost": 0.0,
    "video": null,
@@ -4062,6 +4048,41 @@
      "title": "Lethargic Liverpool struggle to maintain Iraola intensity",
      "link": "https://www.bbc.co.uk/sport/football/articles/cqx2w4jwkvv1o?at_medium=RSS&at_campaign=rss",
      "when": "2026-12-05T16:39:43+00:00",
+     "kind": "rss",
+     "official": false,
+     "xkind": null
+    }
+   ]
+  },
+  {
+   "id": "436eed1e01",
+   "headline": "Ethiopia scraps the prime minister\u2019s post. 3 things to know as Abiy moves to the presidency",
+   "summary": "",
+   "section": "world",
+   "independent_sources": 2,
+   "agreement": 0.37,
+   "cross_spectrum": false,
+   "tech_boost": 0.0,
+   "video": null,
+   "sources": [
+    {
+     "outlet": "ABC News",
+     "org": "Associated Press",
+     "lean": "lean-left",
+     "title": "Ethiopia scraps the prime minister\u2019s post. 3 things to know as Abiy moves to the presidency",
+     "link": "https://abcnews.com/International/wireStory/ethiopia-scraps-prime-ministers-post-3-things-abiy-138664389",
+     "when": "2026-12-04T14:47:38+00:00",
+     "kind": "rss",
+     "official": false,
+     "xkind": null
+    },
+    {
+     "outlet": "France 24",
+     "org": "France Medias Monde",
+     "lean": "center",
+     "title": "Ethiopia: Major constitutional reform paves the way for PM Abiy Ahmed to become president",
+     "link": "https://www.france24.com/en/ethiopia-major-constitutional-reform-paves-the-way-for-pm-abiy-ahmed-to-become-president",
+     "when": "2026-12-05T15:30:46+00:00",
      "kind": "rss",
      "official": false,
      "xkind": null
@@ -4190,7 +4211,7 @@
    "summary": "",
    "section": "world",
    "independent_sources": 2,
-   "agreement": 0.45,
+   "agreement": 0.44,
    "cross_spectrum": false,
    "tech_boost": 0.0,
    "video": null,
@@ -4467,20 +4488,6 @@
  ],
  "dropped_anonymous_or_weak": [
   {
-   "reason": "anonymous or rumour attribution: TheGamer: \"Reportedly\"",
-   "headline": "Activision acquires Methodical Games to lead development on next Halo title",
-   "sources": [
-    [
-     "GamesIndustry.biz",
-     "https://www.gamesindustry.biz/activision-acquires-methodical-games-to-lead-development-on-next-halo-title"
-    ],
-    [
-     "TheGamer",
-     "https://www.thegamer.com/activision-halo-franchise-last-chance/"
-    ]
-   ]
-  },
-  {
    "reason": "could not read any report to confirm on-the-record sourcing",
    "headline": "Game Informer Veterans Respond To GameStop\u2019s Attempt To Auction Off Vault",
    "sources": [
@@ -4591,6 +4598,20 @@
    ]
   },
   {
+   "reason": "anonymous or rumour attribution: CBS Sports: \", per\"",
+   "headline": "Seahawks RB Jadarian Price suffers season-ending injury in practice, per report",
+   "sources": [
+    [
+     "CBS Sports",
+     "https://www.cbssports.com/nfl/news/seahawks-rb-jadarian-price-suffers-season-ending-injury-update/"
+    ],
+    [
+     "New York Post",
+     "https://nypost.com/2026/12/05/sports/seahawks-rookie-jadarian-price-suffers-torn-acl/"
+    ]
+   ]
+  },
+  {
    "reason": "anonymous or rumour attribution: CBS Sports: \"rumors\"",
    "headline": "Kansas coach Bill Self undergoes heart procedure, will miss rivalry game against Missouri",
    "sources": [
@@ -4620,11 +4641,6 @@
   }
  ],
  "dropped_single_source": [
-  {
-   "outlet": "BBC News",
-   "title": "What you eat could be making your hangovers worse - four meal swaps to try instead",
-   "link": "https://www.bbc.co.uk/news/articles/cq23jm3lde5vo?at_medium=RSS&at_campaign=rss"
-  },
   {
    "outlet": "ABC News",
    "title": "The US opposes a proposal to change the way the BBC is funded in the UK: What to know",
@@ -5111,29 +5127,24 @@
    "link": "https://nypost.com/2026/12/04/health/accidental-soccer-ball-to-the-stomach-saves-6-year-old-boys-life-revealing-stage-4-cancer/"
   },
   {
+   "outlet": "Ars Technica",
+   "title": "Research roundup: 6 cool science stories we almost missed",
+   "link": "https://arstechnica.com/science/2026/12/research-roundup-6-cool-science-stories-we-almost-missed-8/"
+  },
+  {
    "outlet": "The Guardian",
    "title": "Gallery\u2019s Gaza disclaimer \u2018outrageous and unnecessary\u2019, says Nan Goldin",
    "link": "https://www.theguardian.com/artanddesign/2026/dec/04/disclaimer-about-gaza-film-hayward-gallery-nan-goldin-southbank-centre"
   },
   {
-   "outlet": "ESPN",
-   "title": "NBA pays tribute to Hinkle Fieldhouse with 2026 Cup final court design",
-   "link": "https://www.espn.com/nba/story/_/id/50678928/nba-cup-final-2026-court"
-  },
-  {
-   "outlet": "ESPN",
-   "title": "A potential reason for the Bills' recent defensive surge? An optical illusion",
-   "link": "https://www.espn.com/nfl/story/_/id/50679101/buffalo-bills-davison-igbinosun-matching-gloves"
+   "outlet": "STAT",
+   "title": "STAT+: Roche wins FDA approval for Gazyva to treat the most common form of lupus",
+   "link": "https://www.statnews.com/2026/12/04/fda-approval-roche-gazyva-new-treatment-lupus-sle/?utm_campaign=rss"
   },
   {
    "outlet": "The New York Times",
    "title": "Scams, Lawsuits and Data Centers: The Man Married to Alice Huang",
    "link": "https://www.nytimes.com/2026/12/04/business/alice-huang-husband-nvidia.html"
-  },
-  {
-   "outlet": "ESPN",
-   "title": "The strange case of the NFL player who never was",
-   "link": "https://www.espn.com/nfl/story/_/id/50656073/uras-agee-iv-ruse-nfl-player-social-media"
   },
   {
    "outlet": "STAT",
@@ -5394,6 +5405,11 @@
    "outlet": "Phys.org",
    "title": "Rewriting the rules on how a spin glass can form",
    "link": "https://phys.org/news/2026-12-rewriting-glass.html"
+  },
+  {
+   "outlet": "Phys.org",
+   "title": "Midpoint amplifier could overcome a key barrier to long-distance quantum communication",
+   "link": "https://phys.org/news/2026-12-midpoint-amplifier-key-barrier-distance.html"
   },
   {
    "outlet": "BBC News",
@@ -5836,6 +5852,11 @@
    "link": "https://electrek.co/2026/12/04/samsung-sdi-ships-its-first-us-made-lfp-batteries-from-its-stellantis-plant/"
   },
   {
+   "outlet": "PBS News",
+   "title": "Brooks and Capehart on the reaction to Huang's Capitol Hill testimony",
+   "link": "https://www.pbs.org/newshour/show/brooks-and-capehart-on-the-reaction-to-huangs-capitol-hill-testimony"
+  },
+  {
    "outlet": "PC Gamer",
    "title": "Twitch's new CEO donated more than $160,000 to MAGA-aligned politicians and PACs over the past 4 years",
    "link": "https://www.pcgamer.com/hardware/streaming/twitchs-new-ceo-donated-more-than-usd160-000-to-maga-aligned-politicians-and-pacs-over-the-past-4-years/"
@@ -6261,11 +6282,6 @@
    "link": "https://phys.org/news/2026-12-icebreaker-antarctica-climate-mysteries-abound.html"
   },
   {
-   "outlet": "The Independent",
-   "title": "A soldier lost his eyes and hands in Ukraine. His wife pleads with public not to look away",
-   "link": "https://www.independent.co.uk/news/world/europe/ukraine-soldier-blind-sasha-pylypets-b3097263.html"
-  },
-  {
    "outlet": "Los Angeles Times",
    "title": "Nvidia scandal places Trump's inner circle under bipartisan scrutiny",
    "link": "https://www.latimes.com/politics/story/2026-12-05/nvidia-scandal-places-trumps-inner-circle-under-bipartisan-scrutiny"
@@ -6396,6 +6412,11 @@
    "link": "https://www.dailywire.com/news/two-men-arrested-more-details-revealed-in-beloved-police-chiefs-fatal-shooting"
   },
   {
+   "outlet": "TheGamer",
+   "title": "Activision\u2019s Halo Is Reportedly The Franchise\u2019s \u201cLast Chance\u201d",
+   "link": "https://www.thegamer.com/activision-halo-franchise-last-chance/"
+  },
+  {
    "outlet": "BBC News",
    "title": "Community cafe tackles food poverty and isolation",
    "link": "https://www.bbc.co.uk/news/articles/c9ly4dnlyd5mo?at_medium=RSS&at_campaign=rss"
@@ -6404,11 +6425,6 @@
    "outlet": "Bloomberg",
    "title": "Wall Street\u2019s Bitcoin Embrace Comes With a $35 Billion Hangover",
    "link": "https://www.bloomberg.com/news/articles/2026-12-05/wall-street-s-bitcoin-embrace-comes-with-a-35-billion-hangover"
-  },
-  {
-   "outlet": "ESPN",
-   "title": "Why Barry Sanders and Emmitt Smith see themselves in Jahmyr Gibbs and Bijan Robinson -- and liken their rivalry to Rocky and Apollo Creed",
-   "link": "https://www.espn.com/nfl/story/_/id/50687174/gibbs-robinson-barry-sanders-emmitt-smith-rb-rivalry"
   },
   {
    "outlet": "The Register",
@@ -6556,11 +6572,6 @@
    "link": "https://9to5mac.com/2026/12/05/claris-brings-ai-agents-to-filemaker/"
   },
   {
-   "outlet": "ESPN",
-   "title": "The impact the lockout has on the free agent market -- and best fits for those left",
-   "link": "https://www.espn.com/mlb/story/_/id/50647164/lockout-impact-remaining-free-agents-market"
-  },
-  {
    "outlet": "The Independent",
    "title": "Inside one community\u2019s David and Goliath battle against Trump\u2019s $7.5bn Big Bend border wall",
    "link": "https://www.independent.co.uk/news/world/americas/trump-border-wall-big-bend-protest-b3081940.html"
@@ -6699,11 +6710,6 @@
    "outlet": "Gizmodo",
    "title": "\u2018Hexed\u2019 Is Yet Another Disney Movie Killed by Creative Changes",
    "link": "https://gizmodo.com/hexed-is-yet-another-disney-movie-killed-by-creative-changes-2000849379"
-  },
-  {
-   "outlet": "France 24",
-   "title": "Ethiopia: Major constitutional reform paves the way for PM Abiy Ahmed to become president",
-   "link": "https://www.france24.com/en/ethiopia-major-constitutional-reform-paves-the-way-for-pm-abiy-ahmed-to-become-president"
   },
   {
    "outlet": "TheGamer",
@@ -6921,11 +6927,6 @@
    "link": "https://www.gematsu.com/2026/12/cozy-mermaid-adventure-game-merky-bay-announced-for-pc"
   },
   {
-   "outlet": "Washington Examiner",
-   "title": "Spanberger and Mullin spar over Virginia\u2019s refusal to cooperate with ICE",
-   "link": "https://www.washingtonexaminer.com/policy/immigration/4824284/spanberger-mullin-spar-virginia-sanctuary-state-status/"
-  },
-  {
    "outlet": "The Independent",
    "title": "Democrats see a new path for restricting Trump\u2019s Iran war as possible government shutdown looms",
    "link": "https://www.independent.co.uk/news/world/americas/us-politics/trump-iran-war-government-shutdown-democrats-b3097352.html"
@@ -6984,11 +6985,6 @@
    "outlet": "TheGamer",
    "title": "GTA 6 Modder Restores Removed Prone Mechanic",
    "link": "https://www.thegamer.com/gta-6-cut-prone-mechanic-restored-pc-version-leaks/"
-  },
-  {
-   "outlet": "ESPN",
-   "title": "Transfer rumors, news: Liverpool under pressure to extend Rio Ngumoha amid Bayern interest",
-   "link": "https://www.espn.com/soccer/story/_/id/50690750/transfer-rumors-news-liverpool-rio-ngumoha-bayern-munich"
   },
   {
    "outlet": "The Globe and Mail",
@@ -7206,16 +7202,6 @@
    "link": "https://www.aljazeera.com/news/2026/12/5/serbias-next-govt-to-stop-arms-exports-to-israel-says-student-movement?traffic_source=rss"
   },
   {
-   "outlet": "ESPN",
-   "title": "Inside the Sacramento Kings' mess of their own creation",
-   "link": "https://www.espn.com/nba/story/_/id/50679190/inside-kings-doug-christie-fired-vivek"
-  },
-  {
-   "outlet": "ESPN",
-   "title": "'This is his team': Why a team of champions and MVPs defers to Tyrese Maxey",
-   "link": "https://www.espn.com/nba/story/_/id/50666436/philadelphia-76ers-team-mvp-tyrese-maxey"
-  },
-  {
    "outlet": "The Independent",
    "title": "Lionesses secure World Cup spot on Lucy Bronze\u2019s special night",
    "link": "https://www.independent.co.uk/sport/football/england-ukraine-lionesses-world-cup-qualification-b3097394.html"
@@ -7382,6 +7368,11 @@
   },
   {
    "outlet": "ABC News",
+   "title": "Youngstown State earns 69-59 victory over Robert Morris",
+   "link": "https://abcnews.com/Sports/wireStory/youngstown-state-earns-69-59-victory-robert-morris-138693901"
+  },
+  {
+   "outlet": "ABC News",
    "title": "Daughtry scores 31 as Stony Brook downs Maine 65-50",
    "link": "https://abcnews.com/Sports/wireStory/daughtry-scores-31-stony-brook-downs-maine-65-138693386"
   },
@@ -7389,11 +7380,6 @@
    "outlet": "The Independent",
    "title": "UFC star Ian Machado Garry defies doubters in style with TKO of Yaroslav Amosov",
    "link": "https://www.independent.co.uk/sport/ufc/ian-garry-amosov-ufc-saudi-arabia-result-ko-b3097415.html"
-  },
-  {
-   "outlet": "ESPN",
-   "title": "Last-minute pickups for Week 13: Lemon, Perine among top candidates",
-   "link": "https://www.espn.com/fantasy/football/story/_/id/50674973/fantasy-football-streamers-last-minute-pickups-week-13"
   },
   {
    "outlet": "Engadget",
@@ -7429,6 +7415,11 @@
    "outlet": "The Daily Caller",
    "title": "China Fumes As Congress Pushes To Ban Its Cars From American Roads",
    "link": "https://dailycaller.com/2026/12/05/connected-vehicle-security-act-chinese-cars-ban-china-bernie-moreno-elissa-slotkin-john-moolenaar-debbie-dingell"
+  },
+  {
+   "outlet": "The Straits Times",
+   "title": "While You Were Sleeping: 5 stories you might have missed, Dec 6, 2026",
+   "link": "https://www.straitstimes.com/world/while-you-were-sleeping-5-stories-you-might-have-missed-dec-6-2026"
   },
   {
    "outlet": "BBC Sport",
@@ -7656,6 +7647,11 @@
    "link": "https://www.theguardian.com/world/2026/dec/05/british-businessman-released-18-years-imprisonment-dubai-ryan-cornelius-uae-dib"
   },
   {
+   "outlet": "ABC News",
+   "title": "Evelyn Shores scores and the USWNT downs Mexico 3-1 for 3rd place at the W Championship",
+   "link": "https://abcnews.com/Sports/wireStory/evelyn-shores-scores-uswnt-downs-mexico-3-1-138695505"
+  },
+  {
    "outlet": "Fox News",
    "title": "Two in custody after Minnesota police chief shot, killed confronting suspects allegedly breaking into his car",
    "link": "https://www.foxnews.com/us/two-custody-minnesota-police-chief-shot-killed-confronting-suspects-allegedly-breaking-into-car"
@@ -7686,19 +7682,9 @@
    "link": "https://abcnews.com/Sports/wireStory/cherry-scores-37-mercer-knocks-off-wofford-74-138696346"
   },
   {
-   "outlet": "ABC News",
-   "title": "Freshman Jordan Smith Jr. scores season-high 31 to lead Arkansas to 80-69 victory over Oral Roberts",
-   "link": "https://abcnews.com/Sports/wireStory/freshman-jordan-smith-jr-scores-season-high-31-138696348"
-  },
-  {
    "outlet": "BBC News",
    "title": "The lowest-quality title race in years? Man City and Co stumble again",
    "link": "https://www.bbc.co.uk/sport/football/articles/c63rgz3wpz4ro?at_medium=RSS&at_campaign=rss"
-  },
-  {
-   "outlet": "ABC News",
-   "title": "Alijah Arenas scores 20, leads No. 22 USC to 81-75 over Oregon",
-   "link": "https://abcnews.com/Sports/wireStory/alijah-arenas-scores-20-leads-22-usc-81-138696536"
   },
   {
    "outlet": "New York Post",
@@ -7866,21 +7852,6 @@
    "link": "https://nypost.com/2026/12/05/sports/lakers-offensive-slippage-corrections/"
   },
   {
-   "outlet": "ESPN",
-   "title": "Top Dawgs: Georgia wins third straight SEC title, secures No. 1 CFP seed",
-   "link": "https://www.espn.com/college-football/story/_/id/50697469/georgia-holds-texas-wins-third-straight-sec-title"
-  },
-  {
-   "outlet": "ESPN",
-   "title": "FSU hires Ohio State assistant Guerreri, Cowboys assistant Uzo-Diribe as DCs",
-   "link": "https://www.espn.com/college-football/story/_/id/50696079/fsu-hires-ohio-state-guerreri-cowboys-uzu-diribe-co-dcs"
-  },
-  {
-   "outlet": "ESPN",
-   "title": "No. 7 Cards lose second straight to Michigan, see Trimble exit with ankle injury",
-   "link": "https://www.espn.com/mens-college-basketball/story/_/id/50694263/michigan-pulls-away-beat-no-7-louisville-trimble-injured"
-  },
-  {
    "outlet": "Fox News",
    "title": "Texas, Arch Manning unable to overcome early deficit as Georgia wins SEC championship",
    "link": "https://www.foxnews.com/outkick-sports/texas-arch-manning-unable-overcome-early-deficit-georgia-wins-sec-championship"
@@ -7904,11 +7875,6 @@
    "outlet": "New York Post",
    "title": "Eloise doll sporting Harry Winston diamonds and Oscar de la Renta boa could fetch $30K at auction",
    "link": "https://nypost.com/2026/12/05/us-news/eloise-doll-sporting-harry-winston-diamonds-and-oscar-de-la-renta-boa-could-fetch-30k-at-auction/"
-  },
-  {
-   "outlet": "ESPN",
-   "title": "Sources: QB Shough fined $50K for taking knee, not leaving field after injury",
-   "link": "https://www.espn.com/nfl/story/_/id/50693489/sources-saints-shough-fined-50k-attempt-delay-game"
   },
   {
    "outlet": "BBC News",
@@ -8011,11 +7977,6 @@
    "link": "https://electrek.co/2026/12/04/musk-admits-tesla-hw3-chip-defect-millions/"
   },
   {
-   "outlet": "Ars Technica",
-   "title": "Research roundup: 6 cool science stories we almost missed",
-   "link": "https://arstechnica.com/science/2026/12/research-roundup-6-cool-science-stories-we-almost-missed-8/"
-  },
-  {
    "outlet": "TechCrunch",
    "title": "Jensen Huang\u2019s testimony has made Nvidia\u2019s mess a lot bigger",
    "link": "https://techcrunch.com/2026/12/04/jensen-huangs-testimony-has-made-nvidias-mess-a-lot-bigger/"
@@ -8064,11 +8025,6 @@
    "outlet": "Polygon",
    "title": "10 Cozy Indie Gems From Wholesome Snack Showcase 2026 That Deserve Your Wishlist",
    "link": "https://www.polygon.com/10-best-games-wholesome-snack-showcase-2026/"
-  },
-  {
-   "outlet": "ABC News",
-   "title": "Evelyn Shores scores and the USWNT downs Mexico 3-1 for 3rd place at the W Championship",
-   "link": "https://abcnews.com/Sports/wireStory/evelyn-shores-scores-uswnt-downs-mexico-3-1-138695505"
   }
  ]
 }
