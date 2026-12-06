@@ -21,6 +21,9 @@
 <li><strong>Two independent sources, minimum.</strong> A story is published only when at least two independent news organisations reported it. Outlets with the same owner, two outlets running the same wire copy, or an outlet whose report only cites another outlet count as one source. Stories reported by a single organisation are left out.</li>
 <li><strong>One card per event.</strong> Reports of the same event are grouped together, and the group is listed once, with every source linked.</li>
 <li><strong>On-the-record sourcing.</strong> Reports whose headline, summary or opening paragraphs rest on anonymous or unnamed sources ("people familiar with", "sources said"), leaks, rumours or "reportedly" do not count as a confirmation. If fewer than two independent on-the-record reports remain, or none of the reports could be read to check, the story is left out.</li>
+<li><strong>Tesla, AI and tech lead.</strong> Tesla, SpaceX, xAI, AI, chips, robotics and EV stories are ranked up and get their own lead section, using tech outlets such as The Verge, TechCrunch, Ars Technica, Wired, Engadget, Electrek, Teslarati, InsideEVs, CNBC, Bloomberg and MIT Technology Review. Outlets with the same owner (for example TechCrunch and Engadget, or Electrek and 9to5Mac) count as one source.</li>
+<li><strong>X posts.</strong> An X post is shown, with its handle and a link, only when it comes from an organisation's official account or a named reporter stating a checkable fact, and only on a story that already has an independent news report. An X post never creates a story, and opinion, rumour and anonymous-source posts are ignored. A company's own statement (an official newsroom feed or official X account) counts as one source and still needs at least one independent news outlet next to it. X posts are added by a separate daily step, not by the automatic build, so the page may show none.</li>
+<li><strong>Videos.</strong> A video appears only when the story's own source embeds it or posts it: a YouTube video from one of the story's outlets or an official channel, or an X post with video from a source above. Review, reaction and commentary videos are excluded.</li>
 <li><strong>No opinion.</strong> Opinion pieces, columns, editorials, analysis, reviews, live blogs, deals and sponsored content are filtered out by their section, URL and labels.</li>
 <li><strong>A broad mix of outlets.</strong> Feeds are drawn on purpose from outlets rated left, centre and right by public media-bias ratings, plus specialist science, health, gaming and sports outlets. Stories reported across that spread rank higher.</li>
 <li><strong>Plain headlines.</strong> The headline shown is the plainest wording among the sources, or a short factual line written from what the sources agree on. Open "sources" on any card to see each outlet's own headline.</li>
@@ -28,9 +31,25 @@
 <h2>Limits</h2>
 <p>The grouping and filtering are automated. They can occasionally miss a duplicate or a mislabelled opinion piece. "Two outlets reported it" is not the same as independent verification, and no site is perfectly neutral. Always check the linked reporting.</p>
 <h2>Outlets checked for this edition</h2>
-<p class="outlets">ABC News, Al Jazeera, Ars Technica, Axios, BBC News, BBC Sport, CBC News, CBS News, CBS Sports, DW, Daily Mail, Dexerto, Eurogamer, Euronews, Fox News, France 24, GameSpot, GamesIndustry.biz, Gematsu, Global News, IGN, Kotaku, Los Angeles Times, NASA, NBC News, NPR, New Scientist, New York Post, Nintendo Life, PBS News, PC Gamer, Phys.org, Polygon, Pure Xbox, Push Square, RTÉ News, Rock Paper Shotgun, STAT, ScienceDaily, Sky News, Sportsnet, TechCrunch, The Daily Caller, The Daily Wire, The Globe and Mail, The Guardian, The Hill, The Independent, The New York Times, The Register, The Straits Times, The Washington Post, TheGamer, Video Games Chronicle, Washington Examiner, Wired.</p>
-<p>Last run: 809 news reports considered, 266 opinion or non-news items filtered out, 503 single-source stories and 6 stories resting on anonymous or unconfirmed sourcing left out, 65 stories published.</p>
+<p class="outlets">9to5Google, 9to5Mac, ABC News, Al Jazeera, Apple Newsroom (official), Ars Technica, Axios, BBC News, BBC Sport, Bloomberg, CBC News, CBS News, CBS Sports, CNBC, CNET, DW, Daily Mail, Dexerto, ESPN, Electrek, Engadget, Eurogamer, Euronews, Fox News, France 24, GameSpot, GamesIndustry.biz, Gematsu, Gizmodo, Global News, Google (official), IGN, InsideEVs, Kotaku, Los Angeles Times, MIT Technology Review, MacRumors, Meta (official), Microsoft (official), NASA, NBC News, NPR, NVIDIA (official), New Scientist, New York Post, Nintendo Life, OpenAI (official), PBS News, PC Gamer, Phys.org, Polygon, Pure Xbox, Push Square, RTÉ News, Rock Paper Shotgun, STAT, ScienceDaily, Sky News, Sportsnet, TechCrunch, Teslarati, The Daily Caller, The Daily Wire, The Globe and Mail, The Guardian, The Hill, The Independent, The Information, The New York Times, The Next Web, The Register, The Straits Times, The Verge, The Washington Post, TheGamer, Video Games Chronicle, Washington Examiner, Wired, ZDNET.</p>
+<p>Last run: 1103 news reports considered, 283 opinion or non-news items filtered out, 686 single-source stories and 11 stories resting on anonymous or unconfirmed sourcing left out, 67 stories published.</p>
 </main>
-<footer class="wrap foot"><p>Headlines summarize what the linked outlets reported. Every story links to its original sources. No ads, no tracking.</p></footer>
+<footer class="wrap foot"><p>Headlines summarize what the linked sources reported. Every story links to its sources. No ads and no analytics. An embedded video (YouTube, in privacy-enhanced mode, or X) loads from that service only when it scrolls into view.</p></footer>
+<script>
+(function () {
+  var posts = document.querySelectorAll('.twitter-tweet');
+  if (!posts.length) return;
+  var loaded = false;
+  function load() {
+    if (loaded) return; loaded = true;
+    var s = document.createElement('script'); s.src = 'https://platform.twitter.com/widgets.js'; s.async = true; s.charset = 'utf-8';
+    document.body.appendChild(s);
+  }
+  if ('IntersectionObserver' in window) {
+    var io = new IntersectionObserver(function (es) { es.forEach(function (e) { if (e.isIntersecting) { load(); io.disconnect(); } }); }, { rootMargin: '300px' });
+    posts.forEach(function (p) { io.observe(p); });
+  } else { load(); }
+})();
+</script>
 </body>
 </html>

@@ -1,14 +1,81 @@
 {
-  "_doc": "Optional input written by a Grok Bot routine (or by hand). Each post corroborates an existing RSS story; posts never create a story on their own. Only kind 'official' (an organisation's own account stating a checkable fact) or 'reporter' (a named journalist reporting on the record) are used. 'org' is the organisation behind the account so independence can be checked; set 'amplifies_org' if the post only repeats another outlet's report. Posts older than the --hours window are ignored.",
-  "posts": [
-    {"url": "https://x.com/USGS_Quakes/status/2126736275256291381", "handle": "USGS_Quakes", "name": "USGS Earthquakes", "org": "U.S. Geological Survey", "kind": "official",
-     "created_at": "2026-11-28T17:53:35Z", "text": "Notable quake, preliminary info: M 5.0 - 6 km WSW of Manhattan Beach, CA",
-     "match_keywords": ["earthquake", "Los Angeles"]},
-    {"url": "https://x.com/MSF/status/2126437061452275776", "handle": "MSF", "name": "MSF International", "org": "Medecins Sans Frontieres", "kind": "official",
-     "created_at": "2026-11-27T22:04:37Z", "text": "We are devastated and outraged by the killing of two of our colleagues, both watchmen, in an Israeli strike on one of our Gaza clinics tonight. This is a direct hit on MSF, bringing the total number of MSF colleagues killed in Gaza to 17.",
-     "match_keywords": ["Gaza", "Doctors", "Borders"]},
-    {"url": "https://x.com/FDICgov/status/2126472023928967494", "handle": "FDICgov", "name": "FDIC", "org": "FDIC", "kind": "official",
-     "created_at": "2026-11-28T00:23:33Z", "text": "United Fidelity Bank, Evansville, IN was closed today by the @USOCC, which appointed the FDIC as receiver. First-Citizens Bank & Trust, Raleigh, NC will assume substantially all deposits and purchase substantially all assets of the failed institution.",
-     "match_keywords": ["United", "Fidelity"]}
-  ]
+ "_doc": "Written by the daily X pass (Grok Bot public X reads). Posts only corroborate stories already in the RSS feeds; they never create one. kind 'official' = an organisation's/agency's/executive's own account stating a checkable fact; kind 'reporter' = a named journalist reporting on the record (org = employer). Anonymous-source wording is rejected. has_video marks posts with native video. See README 'Daily X pass'.",
+ "pass_utc": "2026-12-06T02:15:00Z",
+ "posts": [
+  {
+   "url": "https://x.com/OpenAI/status/2129265016436334731",
+   "handle": "OpenAI",
+   "name": "OpenAI",
+   "org": "OpenAI",
+   "kind": "official",
+   "created_at": "2026-12-05T17:21:54Z",
+   "text": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+   "match_urls": [
+    "joint-statement-recent-advances-cryptography"
+   ]
+  },
+  {
+   "url": "https://x.com/AnthropicAI/status/2129264898932899987",
+   "handle": "AnthropicAI",
+   "name": "Anthropic",
+   "org": "Anthropic",
+   "kind": "official",
+   "created_at": "2026-12-05T17:21:26Z",
+   "text": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+   "match_urls": [
+    "joint-statement-recent-advances-cryptography"
+   ]
+  },
+  {
+   "url": "https://x.com/ChinaSelect/status/2129025538693960016",
+   "handle": "ChinaSelect",
+   "name": "Select Committee on China",
+   "org": "U.S. House Select Committee on the CCP",
+   "kind": "official",
+   "created_at": "2026-12-05T01:30:18Z",
+   "text": "Today, Select Committee Chairman @RepMoolenaar and @HouseForeignGOP Chairman @RepBrianMast released the transcript of the December 1 transcribed interview with NVIDIA CEO Jensen Huang, conducted under oath before the Chairmen and Ranking Members of both committees.",
+   "match_urls": [
+    "jensen-huang-said-i-do-not-recall-138-times"
+   ]
+  },
+  {
+   "url": "https://x.com/tim_cook/status/2128956706797576596",
+   "handle": "tim_cook",
+   "name": "Tim Cook",
+   "org": "Apple",
+   "kind": "official",
+   "created_at": "2026-12-04T20:56:47Z",
+   "text": "We're proud to be TSMC Arizona's first and largest customer and we're thrilled to support their expansion as part of our $600 billion commitment to America. This year alone, this facility will produce over 100 million cutting-edge chips for Apple products.",
+   "match_urls": [
+    "tim-cook-touts-apples-us-chip-production"
+   ]
+  },
+  {
+   "url": "https://x.com/AMD/status/2128979622792777928",
+   "handle": "AMD",
+   "name": "AMD",
+   "org": "AMD",
+   "kind": "official",
+   "created_at": "2026-12-04T22:27:51Z",
+   "has_video": true,
+   "text": "Congratulations, TSMC! We're proud to be part of this next chapter for advanced U.S. chipmaking.",
+   "match_urls": [
+    "tim-cook-touts-apples-us-chip-production"
+   ]
+  },
+  {
+   "url": "https://x.com/RoyalFamily/status/2128934267962937492",
+   "handle": "RoyalFamily",
+   "name": "The Royal Family",
+   "org": "Royal Household",
+   "kind": "official",
+   "created_at": "2026-12-04T19:27:37Z",
+   "has_video": true,
+   "text": "The King has hosted a reception at Buckingham Palace to mark the publication of the Dumfries House Principles on Artificial Intelligence.",
+   "match_urls": [
+    "king-charles-ai-regulation-ditchley",
+    "king-charles-iii-tech-leaders-unveil-principles"
+   ]
+  }
+ ]
 }

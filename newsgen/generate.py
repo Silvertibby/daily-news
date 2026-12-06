@@ -28,8 +28,9 @@ ROOT = Path(__file__).resolve().parent.parent
 UA = "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0 Safari/537.36 DailyBrief/1.0"
 BOT_UA = "Mozilla/5.0 (compatible; DailyBriefBot/1.0; RSS reader)"
 SECTIONS = [
+    ("tech", "Tesla, AI & Tech"),
     ("world", "World and National"),
-    ("scitech", "Science and Tech"),
+    ("science", "Science"),
     ("health", "Health and Wellness"),
     ("gaming", "Gaming"),
     ("sports", "Sports"),
@@ -38,7 +39,11 @@ SECTIONS = [
 SECTION_NAMES = dict(SECTIONS)
 LEAN_SCORE = {"left": -2, "lean-left": -1, "center": 0, "lean-right": 1, "right": 2, "na": None}
 ARCHIVE_DAYS = 7
-TOP_N = 8
+TOP_N = 6            # "Most interesting today" (non-tech stories; tech has its own lead section)
+SECTION_CAP = {"tech": 14, "world": 8, "science": 6, "health": 6, "gaming": 6, "sports": 6, "more": 6}
+# A primary source (an organisation's own on-the-record statement: official newsroom feed or
+# official X account) counts as one source. A story still needs >=1 independent news outlet.
+PRIMARY_COUNTS_AS_SOURCE = True
 
 # ---------------------------------------------------------------- filtering
 OPINION_URL = re.compile(
@@ -60,7 +65,7 @@ JUNK_TITLE = re.compile(
     r"where to find|codes \(|redeem codes|treasure hours|daily deals|review:|review –|- review|\breview\b$|"
     r"\bopinion\b|\bcolumn\b|\beditorial\b|home page featured|newsletter|apod:|the week in|this week in|"
     r"week in review|fans (are )?(divided|react|furious|angry|slam)|players (are )?angry|internet (takes sides|reacts)|sparks debate|"
-    r"goes viral|viral video|\bgifts? (to buy|for|ideas)|best gifts|stocking stuffers|to buy or wishlist|preview|updates and more|backlash|exceeded expectations|appears to pick side|our favourite|our favorite|what we're playing|you should|should you|we need|why i |i tried)",
+    r"sound off|big reaction|sparks? (a )?(big )?reaction|goes viral|viral video|app spotlight|the download:|\bhow to\b|\bhands-on\b|\bvs\.?\s|\bunboxing\b|price drop|drops to \$|\$\d+ off|\bon sale\b|\bbest (\w+ ){0,3}(phones?|laptops?|tablets?|headphones?|apps?|chargers?|cases?|deals?)\b|\btop \d+\b|^\d+ (best|ways|things|tips|reasons)\b|\bgift guide|\bpodcast\b|\bspoiler|\bgifts? (to buy|for|ideas)|best gifts|stocking stuffers|to buy or wishlist|preview|updates and more|backlash|exceeded expectations|appears to pick side|our favourite|our favorite|what we're playing|you should|should you|we need|why i |i tried)",
     re.I)
 OPINION_CATEGORY = re.compile(r"\b(opinion|editorial|commentary|column|columnist|op-ed|review|reviews|analysis|"
                               r"perspective|sponsored|deals|shopping|podcast|video|gift guides?|tips & guides|feature|features|explainer|quiz)\b", re.I)
@@ -108,6 +113,22 @@ def tokens(s: str) -> list[str]:
                 continue
             out.append(part)
     return out
+
+# ---------------------------------------------------------------- tech focus
+TECH_TOP = re.compile(r"\b(Tesla|SpaceX|xAI|Grok|Starlink|Starship|Musk|Optimus|Cybertruck|Robotaxi|Neuralink|Full Self-Driving|FSD|Model [3YSX]|Giga(factory|texas))\b", re.I)
+TECH_AI = re.compile(r"\b(OpenAI|ChatGPT|Anthropic|Claude|Gemini|DeepMind|Nvidia|NVIDIA|artificial intelligence|machine learning|LLMs?|chatbots?|AGI|data cent(?:er|re)s?|GPUs?|semiconductors?|chips?|TSMC|Intel|AMD|Qualcomm|robots?|robotics|humanoids?|autonomous|self-driving|driverless|Waymo|Zoox|quantum|cryptograph\w*|encryption|Copilot|Perplexity|Mistral|DeepSeek|Llama)\b", re.I)
+TECH_AI_CASE = re.compile(r"\b(AI|A\.I\.|EVs?)\b")           # case-sensitive: avoids 'ai' / 'ev' in other words
+TECH_GEN = re.compile(r"\b(Apple|iPhone|iPad|MacBook|iOS|Google|Alphabet|Microsoft|Windows|Meta Platforms|Meta's|Samsung|Android|Amazon Web Services|AWS|open[- ]source|electric vehicles?|batter(?:y|ies)|satellites?|smartphones?|cyberattack|ransomware|data breach|software|startup|IPO)\b", re.I)
+
+def tech_level(text: str) -> float:
+    """Ranking boost for Tesla / SpaceX / xAI / AI / chips / robotics / EVs etc."""
+    if TECH_TOP.search(text):
+        return 2.0
+    if TECH_AI.search(text) or TECH_AI_CASE.search(text):
+        return 1.5
+    if TECH_GEN.search(text):
+        return 0.8
+    return 0.0
 
 # ---------------------------------------------------------------- fetching
 def fetch(feed: dict) -> tuple[dict, list, str | None]:
@@ -200,7 +221,8 @@ def collect(hours: float, now: dt.datetime):
                 wire = "Associated Press"  # ABC News "wireStory" pages carry AP copy
             items.append(dict(
                 title=title, link=link, summary=summary, when=when, outlet=feed["outlet"],
-                org=wire or feed["org"], wire=wire, lean=feed["lean"], section=feed["section"], kind="rss"))
+                org=wire or feed["org"], wire=wire, lean=feed["lean"], section=feed["section"], kind="rss",
+                official=bool(feed.get("official"))))
             kept += 1
         feed_status.append(dict(outlet=feed["outlet"], url=feed["url"], section=feed["section"], error=err, entries=len(entries), kept=kept))
     return items, feed_status, excluded
@@ -260,6 +282,25 @@ def jaccard(a, b):
     a, b = set(a), set(b)
     return len(a & b) / max(1, len(a | b))
 
+CITED = {
+    "new york times": r"new york times|nyt|ny times", "wall street journal": r"wall street journal|wsj", "financial times": r"financial times",
+    "washington post": r"washington post|wapo", "reuters": "reuters", "bloomberg": "bloomberg", "the information": "the information",
+    "axios": "axios", "politico": "politico", "cnbc": "cnbc", "the verge": "the verge", "techcrunch": "techcrunch", "electrek": "electrek",
+    "cnn": "cnn", "fox news": "fox news", "bbc": "bbc", "the guardian": "the guardian", "semafor": "semafor", "wired": "wired",
+    "ars technica": "ars technica", "business insider": "business insider", "the telegraph": "the telegraph", "daily mail": "daily mail",
+    "nbc news": "nbc news", "cbs news": "cbs news", "abc news": "abc news", "sky news": "sky news", "teslarati": "teslarati", "9to5mac": "9to5mac",
+    "the atlantic": "the atlantic", "forbes": "forbes", "yahoo finance": "yahoo finance",
+}
+CITED_RE = {k: (re.compile(r"(?:according to|reported by|reports? from|per|via|citing|cited by|told|first reported by|originally reported by)\s+(?:the\s+)?(?:%s)\b" % v, re.I),
+                re.compile(r"\b(?:%s)\s+(?:first\s+)?(?:reports?|reported|is reporting|has reported|said|says|cites|found|obtained|revealed)\b" % v, re.I))
+            for k, v in CITED.items()}
+
+def cited_outlets(m) -> set:
+    txt = m["title"] + " . " + m["summary"] + " . " + m.get("lede", "")[:1500]
+    out = {k for k, (a, b) in CITED_RE.items() if a.search(txt) or b.search(txt)}
+    own = norm_name(m["outlet"])
+    return {k for k in out if k != own and not own.endswith(k)}
+
 def independent_groups(c):
     """Union members into groups that are NOT independent of each other:
     same ownership org (or same wire), near-identical copy, or explicit attribution."""
@@ -282,12 +323,29 @@ def independent_groups(c):
             if a["title"].lower() == b["title"].lower():
                 union(i, j); continue
             for x, y in ((a, b), (b, a)):
-                txt = (x["title"] + " " + x["summary"]).lower()
-                name = y["outlet"].lower().replace("the ", "")
-                if re.search(r"(according to|first reported by|reported by|told|cited by|citing|per)\s+(the\s+)?" + re.escape(name), txt):
+                if y["kind"] == "x" or y.get("official") or x["kind"] == "x":
+                    continue  # an outlet quoting a company/agency statement is still independent of it
+                txt = (x["title"] + " " + x["summary"] + " " + x.get("lede", "")[:1500]).lower()
+                name = re.escape(re.sub(r"\s*\(official\)$", "", y["outlet"].lower()).replace("the ", ""))
+                if (re.search(r"(according to|first reported by|reported by|originally reported by|told|cited by|citing|per|via|h/t)\s+(the\s+)?" + name, txt)
+                        or re.search(r"\b" + name + r"\s+(first\s+)?(reported|reports|is reporting|said|says|has reported)\b", txt)):
                     union(i, j)
             if a.get("about_org") and a["about_org"] == b["org"] or b.get("about_org") and b["about_org"] == a["org"]:
                 union(i, j)
+    # reports citing the same third-party outlet rest on that outlet's report: not independent of each other,
+    # nor of that outlet's own article when it is in the cluster
+    cites = {}
+    for i, m in enumerate(its):
+        if m["kind"] == "x" or m.get("official"):
+            continue
+        for k in cited_outlets(m):
+            if k in cites:
+                union(i, cites[k])
+            else:
+                cites[k] = i
+            for j, o in enumerate(its):
+                if j != i and o["kind"] == "rss" and not o.get("official") and (norm_name(o["outlet"]) == k or norm_name(o["outlet"]).endswith(k)):
+                    union(i, j)
     groups = defaultdict(list)
     for i in range(len(its)):
         groups[find(i)].append(its[i])
@@ -313,15 +371,39 @@ def paragraphs(html_text: str) -> list[str]:
             out.append(t)
     return out
 
-def fetch_body(url: str) -> list[str] | None:
+YT_ID = re.compile(r"(?:youtube(?:-nocookie)?\.com/embed/|youtube\.com/watch\?v=|youtu\.be/)([A-Za-z0-9_-]{11})")
+
+def youtube_ids(page_html: str) -> list[str]:
+    """YouTube videos the article itself embeds (iframes, og:video, VideoObject).
+    Plain links to other videos are ignored."""
+    cands = re.findall(r"<iframe[^>]+(?:src|data-src)=[\"']([^\"']+)[\"']", page_html, re.I)
+    cands += re.findall(r"<meta[^>]+property=[\"']og:video(?::url|:secure_url)?[\"'][^>]+content=[\"']([^\"']+)", page_html, re.I)
+    cands += re.findall(r'"embedUrl"\s*:\s*"([^"]+)"', page_html)
+    ids = []
+    for u in cands:
+        m = YT_ID.search(u.replace("\\/", "/"))
+        if m and m.group(1) not in ids:
+            ids.append(m.group(1))
+    return ids
+
+def fetch_page(url: str) -> dict:
     try:
         r = requests.get(url, headers={"User-Agent": UA}, timeout=15)
         if r.status_code != 200 or "html" not in r.headers.get("content-type", ""):
-            return None
-        ps = paragraphs(r.text[:600_000])
-        return ps or None
+            return dict(paras=None, yt=[])
+        txt = r.text[:900_000]
+        canon = re.search(r'<link[^>]+rel=["\']canonical["\'][^>]*href=["\']([^"\']+)', txt[:200_000]) or re.search(r'<link[^>]+href=["\']([^"\']+)["\'][^>]*rel=["\']canonical', txt[:200_000])
+        return dict(paras=paragraphs(txt[:600_000]) or None, yt=youtube_ids(txt), canon=canon.group(1) if canon else "")
     except Exception:  # noqa: BLE001
-        return None
+        return dict(paras=None, yt=[], canon="")
+
+def site_key(url: str) -> str:
+    host = (urlparse(url).hostname or "").lower().removeprefix("www.")
+    parts = host.split(".")
+    return ".".join(parts[-3:] if len(parts) >= 3 and parts[-2] in ("co", "com", "org") else parts[-2:])
+
+def fetch_body(url: str) -> list[str] | None:
+    return fetch_page(url)["paras"]
 
 def assess_sourcing(clusters):
     """Mark each report: anon=True if its headline, RSS summary, or opening
@@ -329,8 +411,18 @@ def assess_sourcing(clusters):
     attribution. body_checked=True when we could read the article's opening."""
     todo = [m for c in clusters for m in c["items"] if m["kind"] == "rss"]
     with ThreadPoolExecutor(24) as ex:
-        bodies = list(ex.map(lambda m: fetch_body(m["link"]), todo))
-    for m, body in zip(todo, bodies):
+        pages = list(ex.map(lambda m: fetch_page(m["link"]), todo))
+    dom_org = {}
+    for m in todo:
+        dom_org.setdefault(site_key(m["link"]), m["org"])
+    for m, pg in zip(todo, pages):
+        body = pg["paras"]
+        m["yt"] = pg["yt"]
+        canon = pg.get("canon") or ""
+        if canon.startswith("http") and site_key(canon) != site_key(m["link"]):
+            # a syndicated copy: the article is another outlet's (e.g. a NYT story republished by Straits Times)
+            m["syndicated_from"] = site_key(canon)
+            m["org"] = dom_org.get(site_key(canon), "syndicated:" + site_key(canon))
         lede = " ".join((body or [])[:5])
         slug = urlparse(m["link"]).path.replace("-", " ")
         hit = (ANON.search(m["title"]) or ANON.search(m["summary"]) or (ANON.search(lede) if lede else None)
@@ -411,25 +503,44 @@ def pick_headline(c):
 KW = {
     "sports": "nfl nba nhl mlb mls fifa uefa premier league cup match season coach quarterback touchdown goal goals striker playoff championship tournament olympic olympics tennis golf cricket rugby f1 grand prix boxing ufc stanley football basketball hockey baseball soccer athlete".split(),
     "health": "health hospital disease virus vaccine vaccines cancer drug drugs fda medical patients patient doctors nurses outbreak measles flu covid dementia obesity mental nutrition diet who".split(),
-    "scitech": "scientist scientists study researchers space nasa spacex rocket planet asteroid climate species fossil ai artificial intelligence openai anthropic google apple microsoft meta nvidia chip chips software cyber hacker hackers hack breach data quantum robot tech technology starlink satellite".split(),
+    "science": "scientist scientists study researchers space nasa rocket planet asteroid climate species fossil astronomer physics biology".split(),
     "gaming": "nintendo playstation xbox switch steam game gaming gamer esports".split(),
 }
 WORLD_HINT = set("""ukraine russia israel gaza iran china india pakistan japan korea syria lebanon yemen sudan africa europe
 european eu un nato mexico brazil venezuela canada canadian britain uk france germany spain italy poland turkey saudi
 netanyahu putin zelensky xi minister president election parliament embassy war ceasefire""".split())
 
+def cluster_tech_level(c) -> float:
+    """Highest tech level among the cluster's outlet headlines (so one loose mention in a
+    summary does not pull a world story into the tech section)."""
+    lv = [tech_level(m["title"]) for m in c["items"] if m["kind"] == "rss"]
+    if not lv:
+        return 0.0
+    strong = max(lv)
+    if strong >= 1.5:
+        return strong
+    return 0.8 if sum(1 for x in lv if x >= 0.8) >= 2 else 0.0
+
 def choose_section(c):
     votes = Counter(m["section"] for m in c["items"] if m["section"] != "general")
-    if votes:
-        top = votes.most_common()
-        # specialist sections win if any specialist feed carried it and no world feed outvotes it
-        return top[0][0]
+    top_vote = votes.most_common(1)[0][0] if votes else None
+    if top_vote in ("gaming", "sports"):
+        return top_vote
+    if top_vote == "scitech":
+        top_vote = "tech"
+    lvl = cluster_tech_level(c)
+    if lvl > 0:
+        return "tech"
+    if top_vote == "tech":
+        return "more"      # filed by a tech feed, but nothing in the headlines is about tech
+    if top_vote:
+        return top_vote
     toks = Counter()
     for m in c["items"]:
         toks.update(m["_tt"] + m["_st"])
     scores = {k: sum(toks[w] for w in v) for k, v in KW.items()}
-    k, s = max(scores.items(), key=lambda kv: kv[1])
-    if s >= 3:
+    k, sc = max(scores.items(), key=lambda kv: kv[1])
+    if sc >= 3:
         return k
     if sum(toks[w] for w in WORLD_HINT) >= 2:
         return "world"
@@ -455,33 +566,152 @@ def matches(entry, c):
         return bool(need) and all(t in toks for t in need)
     return False
 
+def norm_name(x: str) -> str:
+    x = re.sub(r"\(official\)", "", x.lower())
+    x = re.sub(r"[^a-z0-9 ]", " ", x)
+    x = re.sub(r"^the ", "", x.strip())
+    return re.sub(r"\s+", " ", x).strip()
+
+def parse_when(v: str) -> dt.datetime:
+    return dt.datetime.fromisoformat(v.replace("Z", "+00:00"))
+
 def apply_x(clusters, xdata, cutoff=None):
     """X posts only corroborate an existing cluster; they never create a story.
-    Only posts marked kind 'official' or 'reporter' (on-the-record factual
-    statements) are accepted."""
-    used = 0
+    Accepted: kind 'official' (an organisation's or agency's own account stating a
+    checkable fact) and kind 'reporter' (a named journalist reporting on the record;
+    set org to the reporter's employer so independence can be checked).
+    Posts that use anonymous-source wording are rejected. Returns (used, rejected)."""
+    used, rejected = 0, []
     if not xdata:
-        return used
+        return used, rejected
     for entry in xdata.get("posts", []):
-        if entry.get("kind") not in ("official", "reporter"):
+        if entry.get("kind") not in ("official", "reporter") or not entry.get("url") or not entry.get("handle"):
+            rejected.append((entry.get("url"), "not an official/reporter post"))
             continue
-        created = dt.datetime.fromisoformat(entry["created_at"].replace("Z", "+00:00"))
+        created = parse_when(entry["created_at"])
         if cutoff and created < cutoff:
             continue  # stale corroboration file: ignore old posts
+        text = entry.get("text", "")
+        if ANON.search(text):
+            rejected.append((entry["url"], "anonymous-source wording"))
+            continue
         hits = [c for c in clusters if matches(entry, c)]
         if not hits:
             continue
         c = max(hits, key=lambda c: len(c["items"]))  # the main cluster for this event
+        sid = re.search(r"/status/(\d+)", entry["url"])
         c["items"].append(dict(
-            title=entry.get("text", "")[:280], link=entry["url"], summary=entry.get("text", ""),
+            title=text[:280], link=entry["url"], summary=text,
             when=created, outlet=f"{entry.get('name', entry['handle'])} on X (@{entry['handle']})",
             org=entry.get("org") or entry["handle"], wire=None, lean=entry.get("lean", "na"),
-            section="general", kind="x", about_org=entry.get("amplifies_org"),
+            section="general", kind="x", xkind=entry["kind"], handle=entry["handle"], name=entry.get("name", entry["handle"]),
+            post_id=sid.group(1) if sid else None, has_video=bool(entry.get("has_video")),
+            official=entry["kind"] == "official", about_org=entry.get("amplifies_org"),
             anon=False, body_checked=True, _tt=[], _st=[], _v={}, _key=set()))
         used += 1
-    return used
+    return used, rejected
+
+# ---------------------------------------------------------------- videos
+OEMBED_CACHE: dict = {}
+BAD_VIDEO_TITLE = re.compile(r"\b(best|ever|everything|ranked|top \d+|guide|how to|review|reaction|reacts?|reacting|my (take|thoughts|opinion)|opinion|rant|tier list|unboxing|hands[- ]on|podcast|commentary|vs\.?|live ?stream|livestream|compilation|prediction|explained by)\b", re.I)
+OFFICIAL_CHANNELS = {"tesla", "spacex", "xai", "openai", "nvidia", "google", "google deepmind", "apple", "microsoft", "anthropic",
+                     "meta", "nasa", "samsung", "waymo", "amd", "intel", "boston dynamics", "figure", "starlink", "neuralink"}
+
+def youtube_oembed(vid: str):
+    if vid in OEMBED_CACHE:
+        return OEMBED_CACHE[vid]
+    info = None
+    try:
+        r = requests.get("https://www.youtube.com/oembed", params={"url": f"https://www.youtube.com/watch?v={vid}", "format": "json"},
+                         headers={"User-Agent": UA}, timeout=12)
+        if r.status_code == 200:
+            j = r.json()
+            info = dict(id=vid, title=j.get("title", ""), channel=j.get("author_name", ""))
+    except Exception:  # noqa: BLE001
+        info = None
+    OEMBED_CACHE[vid] = info
+    return info
+
+def channel_ok(channel: str, c, story_text: str) -> str | None:
+    """A video qualifies only if its channel is one of the story's own sources
+    (outlet or wire) or an official channel of an organisation the story names."""
+    ch = norm_name(channel)
+    if not ch:
+        return None
+    names = {norm_name(m["outlet"]) for m in c["items"] if m["kind"] == "rss"} | {norm_name(m["org"]) for m in c["items"] if m.get("wire")}
+    for n in names:
+        if n and len(n) >= 4 and (n in ch or ch in n):
+            return "source"
+    low = story_text.lower()
+    for off in OFFICIAL_CHANNELS:
+        if (ch == off or ch.startswith(off + " ")) and re.search(r"\b" + re.escape(off) + r"\b", low):
+            return "official"
+    return None
+
+def story_tokens(c) -> set:
+    t = set()
+    for m in c["items"]:
+        t |= set(m["_tt"]) | set(m["_st"])
+    return t
+
+def attach_videos(clusters, vdata):
+    """One video per card at most, each video on one card only.
+    YouTube: embedded by one of the story's own articles (or supplied in the input file), from a source
+    outlet's channel or an official channel of an organisation the story names, whose title is mostly
+    covered by that article's headline, summary and opening paragraphs, and not a review / reaction /
+    commentary / listicle. Otherwise: an X post with video from the story's sources."""
+    extra = []
+    for v in (vdata or {}).get("videos", []):
+        m = YT_ID.search(v.get("youtube", ""))
+        if m:
+            extra.append((m.group(1), v))
+    best = {}
+    for c in clusters:
+        c["video"] = None
+        story_text = " ".join(m["title"] + " " + m["summary"] for m in c["items"] if m["kind"] == "rss")
+        cands = []
+        for m in sorted((m for m in c["items"] if m["kind"] == "rss"), key=lambda m: m["when"]):
+            ctx = set(tokens(m["title"] + " " + m["summary"] + " " + m.get("lede", "")[:1200]))
+            cands += [(i, m["outlet"], ctx) for i in m.get("yt", [])]
+        for vid, v in extra:
+            if matches(v, c):
+                cands.append((vid, v.get("outlet", "supplied"), set(tokens(story_text))))
+        for vid, via, ctx in cands:
+            info = youtube_oembed(vid)
+            if not info or BAD_VIDEO_TITLE.search(info["title"]):
+                continue
+            role = channel_ok(info["channel"], c, story_text)
+            vt = set(tokens(info["title"]))
+            shared = vt & ctx
+            ratio = len(shared) / max(1, len(vt))
+            if role and len(shared) >= 3 and ratio >= 0.4:
+                if vid not in best or ratio > best[vid][0]:
+                    best[vid] = (ratio, c, info, via, role)
+    for vid, (ratio, c, info, via, role) in best.items():
+        cur = c.get("video")
+        if not cur or ratio > cur["ratio"]:
+            c["video"] = dict(kind="youtube", id=vid, title=info["title"], channel=info["channel"], via=via, channel_role=role, ratio=round(ratio, 2))
+    for c in clusters:
+        if c["video"]:
+            continue
+        for m in c["items"]:
+            if m["kind"] == "x" and m.get("has_video") and m.get("post_id"):
+                c["video"] = dict(kind="x", handle=m["handle"], name=m["name"], post_id=m["post_id"], text=m["title"], url=m["link"], when=m["when"])
+                break
+    return sum(1 for c in clusters if c["video"])
 
 # ---------------------------------------------------------------- build
+def outlet_groups(groups):
+    return [g for g in groups if any(m["kind"] == "rss" and not m.get("official") for m in g)]
+
+def source_ok(groups) -> bool:
+    og = outlet_groups(groups)
+    if not og:
+        return False   # primary sources and X posts can corroborate but never carry a story alone
+    if PRIMARY_COUNTS_AS_SOURCE:
+        return len(groups) >= 2
+    return len(og) >= 2
+
 def build(args):
     now = dt.datetime.now(dt.timezone.utc)
     local_now = now.astimezone(TZ)
@@ -503,12 +733,14 @@ def build(args):
             for m in hit[0]["items"]:
                 m["_forced"] = id(hit[0])  # a person/routine confirmed these reports are the same event
     xdata = load_json(args.x_input)
-    x_used = apply_x(clusters, xdata, now - dt.timedelta(hours=args.hours))
+    x_used, x_rejected = apply_x(clusters, xdata, now - dt.timedelta(hours=args.hours))
 
     published, single, weak, curated_drops = [], [], [], []
-    multi = [c for c in clusters if len(independent_groups(c)) >= 2]
+    multi = []
     for c in clusters:
-        if len(independent_groups(c)) < 2:
+        if len(independent_groups(c)) >= 2:
+            multi.append(c)
+        else:
             single.append(c)
     assess_sourcing(multi)
     for c in multi:
@@ -518,13 +750,15 @@ def build(args):
         solid = [m for m in c["items"] if not m["anon"]]
         groups, link = agreeing_core(dict(items=solid)) if solid else ([], 0)
         solid = [m for g in groups for m in g]
-        checked = any(m["body_checked"] for m in solid)
-        if len(groups) < 2 and len(independent_groups(dict(items=[m for m in c["items"] if not m["anon"]]))) >= 2 and not any(m["anon"] for m in c["items"]):
+        checked = any(m["body_checked"] for m in solid if m["kind"] == "rss")
+        any_anon = any(m["anon"] for m in c["items"])
+        if len(groups) < 2 and len(independent_groups(dict(items=[m for m in c["items"] if not m["anon"]]))) >= 2 and not any_anon:
             c["no_agreement"] = True
             single.append(c)
             continue
-        if len(groups) < 2 or not checked:
-            c["weak_reason"] = ("anonymous or rumour attribution: " + "; ".join(sorted({f'{m["outlet"]}: "{m["anon_phrase"]}"' for m in c["items"] if m["anon"]}))) if any(m["anon"] for m in c["items"]) else "could not read any report to confirm on-the-record sourcing"
+        if not source_ok(groups) or not checked:
+            c["weak_reason"] = ("anonymous or rumour attribution: " + "; ".join(sorted({f'{m["outlet"]}: "{m["anon_phrase"]}"' for m in c["items"] if m["anon"]}))) if any_anon else (
+                "only a primary source (official statement or X post) and no independent news outlet" if solid and not outlet_groups(groups) else "could not read any report to confirm on-the-record sourcing")
             weak.append(c)
             continue
         c["items"] = solid
@@ -547,24 +781,32 @@ def build(args):
                 c["curated"] = "headline" in entry
                 c["summary"] = entry.get("summary", "")
                 if entry.get("section"):
-                    c["section"] = entry["section"]
+                    c["section"] = {"scitech": "tech"}.get(entry["section"], entry["section"])
                 break
         if c.get("dropped_by_curation"):
             curated_drops.append(c)
             continue
-        age_h = (now - c["latest"]).total_seconds() / 3600
-        c["score"] = c["n_indep"] * 1.0 + (1.5 if c["cross"] else 0) + max(0, 1 - age_h / 36)
         published.append(c)
 
     # merge pass: any two published clusters that are clearly the same story (safety net vs. doubles)
     published = dedupe(published, idf)
+    now_ = now
+    for c in published:
+        age_h = (now_ - c["latest"]).total_seconds() / 3600
+        c["base_score"] = c["n_indep"] * 1.0 + (1.5 if c["cross"] else 0) + max(0, 1 - age_h / 36)
+        c["boost"] = tech_level(" ".join(m["title"] for m in c["items"] if m["kind"] == "rss")) if c["section"] == "tech" else 0.0
+        c["score"] = c["base_score"] + c["boost"]
+    attach_videos(published, xdata)
 
     published.sort(key=lambda c: -c["score"])
-    # front page: the most widely corroborated stories of the day, from any section
-    top = sorted(published, key=lambda c: (-c["score"]))[:TOP_N]
+    # "Most interesting today": the most widely corroborated non-tech stories (tech has its own lead section)
+    top = sorted((c for c in published if c["section"] != "tech"), key=lambda c: -c["base_score"])[:TOP_N]
     top_ids = {c["id"] for c in top}
     by_section = {k: [c for c in published if c["section"] == k and c["id"] not in top_ids] for k, _ in SECTIONS}
 
+    x_sources = sum(1 for c in published for m in c["items"] if m["kind"] == "x")
+    x_cards = sum(1 for c in published if any(m["kind"] == "x" for m in c["items"]))
+    videos = [c["video"] for c in published if c.get("video")]
     stats = dict(
         generated_utc=now.isoformat(), edition=edition.isoformat(), items_considered=len(items),
         excluded_opinion_or_nonnews=dict(excluded), excluded_total=sum(excluded.values()),
@@ -572,7 +814,9 @@ def build(args):
         dropped_anonymous_or_weak=len(weak),
         dropped_by_curation=len(curated_drops),
         dropped_no_agreement=sum(1 for c in single if c.get("no_agreement")),
-        x_posts_used=x_used, top=len(top),
+        x_posts_used=x_used, x_posts_rejected=x_rejected, x_sources_on_page=x_sources, cards_with_x=x_cards,
+        videos_on_page=len(videos), videos_youtube=sum(1 for v in videos if v["kind"] == "youtube"), videos_x=sum(1 for v in videos if v["kind"] == "x"),
+        top=len(top),
         sections={k: len(v) for k, v in by_section.items()},
         sections_including_front={k: len([c for c in published if c["section"] == k]) for k, _ in SECTIONS},
         cross_spectrum=sum(1 for c in published if c["cross"]),
@@ -581,7 +825,6 @@ def build(args):
     )
     out = Path(args.out)
     render(out, edition, local_now, top, by_section, stats, feed_status)
-    # audit trail of what was dropped (not published on the site's pages; kept for review)
     (ROOT / "data").mkdir(exist_ok=True)
     (ROOT / "data" / "last_run.json").write_text(json.dumps(dict(
         stats=stats,
@@ -589,6 +832,26 @@ def build(args):
         dropped_anonymous_or_weak=[dict(reason=c["weak_reason"], headline=c["items"][0]["title"], sources=[(m["outlet"], m["link"]) for m in c["items"]]) for c in weak],
         dropped_single_source=[dict(outlet=c["items"][0]["outlet"], title=c["items"][0]["title"], link=c["items"][0]["link"]) for c in single],
     ), indent=1, default=str))
+    # Targets for the daily X pass: every tech-flavoured cluster (published or not) with its URLs.
+    cand = [(c, "published") for c in published if c["section"] == "tech"] + \
+           [(c, "single_source" if not c.get("no_agreement") else "no_agreement") for c in single if cluster_tech_level(c) > 0] + \
+           [(c, "weak_sourcing") for c in weak if cluster_tech_level(c) > 0]
+    targets = []
+    for c, status in cand:
+        rss = [m for m in c["items"] if m["kind"] == "rss"]
+        if not rss:
+            continue
+        keyc = Counter(w for m in rss for w in set(m["_tt"]) if idf.get(w, 0) > 2.5)
+        targets.append(dict(
+            status=status, headline=c.get("headline") or pick_headline(c), tech_level=cluster_tech_level(c),
+            keywords=[w for w, _ in keyc.most_common(6)],
+            match_urls=[m["link"].split("?")[0] for m in rss[:3]],
+            outlets=sorted({m["outlet"] for m in rss}), has_x=any(m["kind"] == "x" for m in c["items"])))
+    targets.sort(key=lambda t: (-t["tech_level"], t["status"] != "published"))
+    (ROOT / "data" / "x_targets.json").write_text(json.dumps(dict(
+        generated_utc=now.isoformat(),
+        _doc="Tech clusters found in today's RSS. The daily X pass looks for official/on-the-record X posts about these and writes data/x_corroboration.json.",
+        targets=targets[:60]), indent=1))
     return stats
 
 def cluster_terms(c, idf):
@@ -624,7 +887,6 @@ def dedupe(cs, idf):
                     a["items"] = a["items"] + b["items"]
                     a["groups"] = independent_groups(a)
                     a["n_indep"] = len(a["groups"])
-                    a["score"] = max(a["score"], b["score"]) + 0.5
                     a["cross"] = a["cross"] or b["cross"]
                     a["latest"] = max(a["latest"], b["latest"])
                     a["headline"] = a["headline"] if a.get("curated") else pick_headline(a)
@@ -636,9 +898,12 @@ def dedupe(cs, idf):
     return cs
 
 def serial(c):
+    v = c.get("video")
     return dict(id=c["id"], headline=c["headline"], summary=c["summary"], section=c["section"], independent_sources=c["n_indep"], agreement=c.get("agreement"),
-                cross_spectrum=c["cross"],
-                sources=[dict(outlet=m["outlet"], org=m["org"], lean=m["lean"], title=m["title"], link=m["link"], when=m["when"].isoformat(), kind=m["kind"]) for m in c["items"]])
+                cross_spectrum=c["cross"], tech_boost=c.get("boost", 0),
+                video=({k: (x.isoformat() if hasattr(x, "isoformat") else x) for k, x in v.items()} if v else None),
+                sources=[dict(outlet=m["outlet"], org=m["org"], lean=m["lean"], title=m["title"], link=m["link"], when=m["when"].isoformat(), kind=m["kind"],
+                              official=bool(m.get("official")), xkind=m.get("xkind")) for m in c["items"]])
 
 # ---------------------------------------------------------------- rendering
 def fmt_date(d: dt.date) -> str:
@@ -661,25 +926,64 @@ def fmt_short(t: dt.datetime, edition: dt.date) -> str:
 
 E = html.escape
 
+def video_block(c) -> str:
+    v = c.get("video")
+    if not v:
+        return ""
+    if v["kind"] == "youtube":
+        role = "from the outlet" if v["channel_role"] == "source" else "from an official channel"
+        return (f'<figure class="video"><div class="frame"><iframe loading="lazy" src="https://www.youtube-nocookie.com/embed/{E(v["id"])}" '
+                f'title="{E(v["title"])}" referrerpolicy="strict-origin-when-cross-origin" '
+                f'allow="accelerometer; encrypted-media; gyroscope; picture-in-picture; fullscreen" allowfullscreen></iframe></div>'
+                f'<figcaption>Video {role}: {E(v["title"])}, {E(v["channel"])}. '
+                f'<a href="https://www.youtube.com/watch?v={E(v["id"])}" rel="noopener" target="_blank">Watch on YouTube</a></figcaption></figure>')
+    tw = f'https://twitter.com/{E(v["handle"])}/status/{E(v["post_id"])}'
+    return (f'<figure class="video xvideo"><blockquote class="twitter-tweet" data-dnt="true" data-conversation="none">'
+            f'<p lang="en" dir="ltr">{E(v["text"][:280])}</p>&mdash; {E(v["name"])} (@{E(v["handle"])}) <a href="{tw}">{fmt_short(v["when"], v["when"].astimezone(TZ).date())}</a></blockquote>'
+            f'<figcaption>Video in an X post by <a href="{E(v["url"])}" rel="noopener" target="_blank">@{E(v["handle"])}</a>. '
+            f'Loads from X when it scrolls into view; the link works without it.</figcaption></figure>')
+
 def card(c, edition, rank=None):
     seen, srcs = set(), []
-    for m in sorted(c["items"], key=lambda m: m["when"]):
+    for m in sorted(c["items"], key=lambda m: (m["kind"] == "x", m["when"])):
         if m["link"] in seen:
             continue
         seen.add(m["link"])
         srcs.append(m)
-    li = "".join(
-        f'<li><a href="{E(m["link"])}" rel="noopener" target="_blank">{E(m["outlet"])}</a>'
-        f'<span class="orig">{E(m["title"] if m["kind"] == "rss" else "Post on X: " + m["title"][:160])}</span>'
-        + (f'<span class="via">Wire copy: {E(m["wire"])}</span>' if m.get("wire") else "") +
-        f'<time datetime="{m["when"].isoformat()}">{fmt_short(m["when"], edition)}</time></li>' for m in srcs)
+    def li_for(m):
+        if m["kind"] == "x":
+            tag = "official account" if m.get("xkind") == "official" else "named reporter"
+            vid = " · includes video" if m.get("has_video") else ""
+            return (f'<li class="x"><a href="{E(m["link"])}" rel="noopener" target="_blank"><span class="xbadge">X</span> @{E(m["handle"])}</a>'
+                    f'<span class="orig">{E(m["name"])} ({tag}{vid}): {E(m["title"][:200])}</span>'
+                    f'<time datetime="{m["when"].isoformat()}">{fmt_short(m["when"], edition)}</time></li>')
+        badge = '<span class="tag">Official statement</span>' if m.get("official") else ""
+        return (f'<li><a href="{E(m["link"])}" rel="noopener" target="_blank">{E(m["outlet"])}</a>{badge}'
+                f'<span class="orig">{E(m["title"])}</span>'
+                + (f'<span class="via">Wire copy: {E(m["wire"])}</span>' if m.get("wire") else "") +
+                f'<time datetime="{m["when"].isoformat()}">{fmt_short(m["when"], edition)}</time></li>')
+    li = "".join(li_for(m) for m in srcs)
+    xs = [m for m in srcs if m["kind"] == "x"]
+    xrow = ""
+    if xs:
+        xrow = ('<p class="xrow">On X: ' + ", ".join(
+            f'<a href="{E(m["link"])}" rel="noopener" target="_blank">@{E(m["handle"])}</a>' for m in xs) + "</p>")
     summ = f'<p class="dek">{E(c["summary"])}</p>' if c.get("summary") else ""
     label = SECTION_NAMES.get(c["section"], "")
     kicker = f'<p class="kicker">{E(label)}</p>' if rank else ""
     n = c["n_indep"]
-    return (f'<article class="story" id="s-{c["id"]}">{kicker}<h3>{E(c["headline"])}</h3>{summ}'
+    return (f'<article class="story{" has-video" if c.get("video") else ""}" id="s-{c["id"]}">{kicker}<h3>{E(c["headline"])}</h3>{summ}'
+            f'{video_block(c)}{xrow}'
             f'<details><summary>{n} independent sources <span class="muted">({len(srcs)} reports)</span></summary>'
             f'<ul class="sources">{li}</ul></details></article>')
+
+def grid(cs, edition, cap, rank=False, cls="grid"):
+    vis, rest = cs[:cap], cs[cap:]
+    h = f'<div class="{cls}">' + "".join(card(c, edition, rank=rank) for c in vis) + "</div>"
+    if rest:
+        h += (f'<details class="more"><summary>Show {len(rest)} more</summary><div class="{cls}">'
+              + "".join(card(c, edition, rank=rank) for c in rest) + "</div></details>")
+    return h
 
 CSS = (ROOT / "newsgen" / "style.css")
 
@@ -702,27 +1006,49 @@ def page(title, body, rel="", desc="Daily straight-news digest. Each story is cl
 <main id="main" class="wrap">
 {body}
 </main>
-<footer class="wrap foot"><p>Headlines summarize what the linked outlets reported. Every story links to its original sources. No ads, no tracking.</p></footer>
+<footer class="wrap foot"><p>Headlines summarize what the linked sources reported. Every story links to its sources. No ads and no analytics. An embedded video (YouTube, in privacy-enhanced mode, or X) loads from that service only when it scrolls into view.</p></footer>
+<script>
+(function () {{
+  var posts = document.querySelectorAll('.twitter-tweet');
+  if (!posts.length) return;
+  var loaded = false;
+  function load() {{
+    if (loaded) return; loaded = true;
+    var s = document.createElement('script'); s.src = 'https://platform.twitter.com/widgets.js'; s.async = true; s.charset = 'utf-8';
+    document.body.appendChild(s);
+  }}
+  if ('IntersectionObserver' in window) {{
+    var io = new IntersectionObserver(function (es) {{ es.forEach(function (e) {{ if (e.isIntersecting) {{ load(); io.disconnect(); }} }}); }}, {{ rootMargin: '300px' }});
+    posts.forEach(function (p) {{ io.observe(p); }});
+  }} else {{ load(); }}
+}})();
+</script>
 </body>
 </html>
 """
 
 def edition_body(edition, local_now, top, by_section, stats, archive=False):
-    nav = "".join(f'<a href="#{k}">{E(n)}</a>' for k, n in SECTIONS)
+    order = [("top", "Most interesting today")] + [(k, n) for k, n in SECTIONS]
+    order.insert(0, order.pop(1))  # tech first, then "Most interesting today"
+    nav = "".join(f'<a href="#{k}">{E(n)}</a>' for k, n in order)
+    xs, vs = stats["x_sources_on_page"], stats["videos_on_page"]
+    extras = (f" · {xs} X post{'s' if xs != 1 else ''}" if xs else "") + (f" · {vs} video{'s' if vs != 1 else ''}" if vs else "")
     parts = [f'<div class="dateline"><h1>{fmt_date(edition)}</h1>'
              f'<p class="updated">Updated <time datetime="{local_now.isoformat()}">{fmt_time(local_now)}</time> · '
-             f'{stats["published"]} stories, each reported by at least two independent sources</p>'
-             f'<nav class="sections" aria-label="Sections"><a href="#top">Most interesting today</a>{nav}</nav></div>']
-    parts.append('<section id="top" class="top" aria-labelledby="top-h"><h2 id="top-h">Most interesting today</h2><div class="grid lead">'
-                 + "".join(card(c, edition, rank=True) for c in top) + "</div></section>")
-    for k, name in SECTIONS:
-        cs = by_section.get(k) or []
+             f'{stats["published"]} stories, each reported by at least two independent sources{extras}</p>'
+             f'<nav class="sections" aria-label="Sections">{nav}</nav></div>']
+    def sec(k, name, cs, cls="grid", rank=False):
         if not cs:
-            parts.append(f'<section id="{k}" aria-labelledby="{k}-h"><h2 id="{k}-h">{E(name)}</h2>'
-                         f'<p class="note">No {E(name.lower())} story in this edition was reported by two independent outlets with on-the-record sourcing.</p></section>')
+            return (f'<section id="{k}" aria-labelledby="{k}-h"><h2 id="{k}-h">{E(name)}</h2>'
+                    f'<p class="note">No {E(name.lower())} story in this edition was reported by two independent sources with on-the-record sourcing.</p></section>')
+        return (f'<section id="{k}" class="{"lead-tech" if k == "tech" else ""}" aria-labelledby="{k}-h"><h2 id="{k}-h">{E(name)}</h2>'
+                + grid(cs, edition, SECTION_CAP.get(k, 6), rank=rank, cls=cls) + "</section>")
+    parts.append(sec("tech", SECTION_NAMES["tech"], by_section.get("tech") or [], cls="grid lead"))
+    parts.append(sec("top", "Most interesting today", top, cls="grid", rank=True))
+    for k, name in SECTIONS:
+        if k == "tech":
             continue
-        parts.append(f'<section id="{k}" aria-labelledby="{k}-h"><h2 id="{k}-h">{E(name)}</h2><div class="grid">'
-                     + "".join(card(c, edition) for c in cs) + "</div></section>")
+        parts.append(sec(k, name, by_section.get(k) or []))
     return "\n".join(parts)
 
 def render(out: Path, edition, local_now, top, by_section, stats, feed_status):
@@ -749,6 +1075,9 @@ def render(out: Path, edition, local_now, top, by_section, stats, feed_status):
 <li><strong>Two independent sources, minimum.</strong> A story is published only when at least two independent news organisations reported it. Outlets with the same owner, two outlets running the same wire copy, or an outlet whose report only cites another outlet count as one source. Stories reported by a single organisation are left out.</li>
 <li><strong>One card per event.</strong> Reports of the same event are grouped together, and the group is listed once, with every source linked.</li>
 <li><strong>On-the-record sourcing.</strong> Reports whose headline, summary or opening paragraphs rest on anonymous or unnamed sources ("people familiar with", "sources said"), leaks, rumours or "reportedly" do not count as a confirmation. If fewer than two independent on-the-record reports remain, or none of the reports could be read to check, the story is left out.</li>
+<li><strong>Tesla, AI and tech lead.</strong> Tesla, SpaceX, xAI, AI, chips, robotics and EV stories are ranked up and get their own lead section, using tech outlets such as The Verge, TechCrunch, Ars Technica, Wired, Engadget, Electrek, Teslarati, InsideEVs, CNBC, Bloomberg and MIT Technology Review. Outlets with the same owner (for example TechCrunch and Engadget, or Electrek and 9to5Mac) count as one source.</li>
+<li><strong>X posts.</strong> An X post is shown, with its handle and a link, only when it comes from an organisation's official account or a named reporter stating a checkable fact, and only on a story that already has an independent news report. An X post never creates a story, and opinion, rumour and anonymous-source posts are ignored. A company's own statement (an official newsroom feed or official X account) counts as one source and still needs at least one independent news outlet next to it. X posts are added by a separate daily step, not by the automatic build, so the page may show none.</li>
+<li><strong>Videos.</strong> A video appears only when the story's own source embeds it or posts it: a YouTube video from one of the story's outlets or an official channel, or an X post with video from a source above. Review, reaction and commentary videos are excluded.</li>
 <li><strong>No opinion.</strong> Opinion pieces, columns, editorials, analysis, reviews, live blogs, deals and sponsored content are filtered out by their section, URL and labels.</li>
 <li><strong>A broad mix of outlets.</strong> Feeds are drawn on purpose from outlets rated left, centre and right by public media-bias ratings, plus specialist science, health, gaming and sports outlets. Stories reported across that spread rank higher.</li>
 <li><strong>Plain headlines.</strong> The headline shown is the plainest wording among the sources, or a short factual line written from what the sources agree on. Open "sources" on any card to see each outlet's own headline.</li>

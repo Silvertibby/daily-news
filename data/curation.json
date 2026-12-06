@@ -1,483 +1,76 @@
 {
- "_doc": "Optional hand or Grok Bot curation for the current edition. 'stories' sets a factual headline/summary/section for the cluster containing any of match_urls (URL substrings). 'drop' removes a cluster. 'merge' joins clusters that are the same event. 'exclude' removes single reports. Entries whose URLs are not in today's feeds simply never match, so stale entries are harmless.",
+ "_doc": "Hand or Grok Bot curation for the current edition. 'stories' sets a factual headline/summary/section for the cluster containing any of match_urls (URL substrings) or drops it (drop:true). 'merge' joins clusters that are the same event. 'exclude' removes single reports. Entries whose URLs are not in today's feeds never match, so stale entries are harmless.",
  "merge": [
   [
-   "skate-is-dropping-seasons",
-   "skate-ending-seasonal-updates"
-  ],
-  [
-   "sea-of-sorrow-dlc-is-coming-to-xbox",
-   "hollow-knight-silksong-dlc-sea-of-sorrow"
+   "uk-mi6-spy-chief-warns-of-ai-peril",
+   "mi6-chief-urges-ai-crisis-hotlines"
   ]
  ],
- "exclude": [
-  {
-   "url": "the-botanist-and-the-translator-is-a-planet-wide",
-   "reason": "different game; matched the Silksong story only by name"
-  }
- ],
+ "exclude": [],
  "stories": [
   {
    "match_urls": [
-    "israeli-strike-killed-two-staff-outside-gaza",
-    "israeli-strike-gaza-kills-2-doct"
+    "joint-statement-recent-advances-cryptography"
    ],
-   "section": "world",
-   "headline": "Israeli strike kills two Doctors Without Borders staff at Gaza clinic",
-   "summary": "Doctors Without Borders (MSF) says the two staff members were killed in an Israeli strike outside one of its clinics in Gaza. Israel has said the men were linked to Hamas."
+   "section": "tech",
+   "headline": "OpenAI and Anthropic issue joint statement on cryptography weaknesses, pledge faster encryption upgrades",
+   "summary": "OpenAI and Anthropic published a joint statement on recent advances in cryptography. Both companies say their AI models helped find weaknesses in some widely used ways of protecting data, and that they are speeding up the move to stronger encryption."
   },
   {
    "match_urls": [
-    "magnitude-5-earthquake-california",
-    "earthquake-los-angeles-manhattan-beach"
+    "uk-mi6-spy-chief-warns-of-ai-peril"
    ],
-   "section": "world",
-   "headline": "Magnitude 5.0 earthquake near Los Angeles followed by aftershocks",
-   "summary": "The U.S. Geological Survey's preliminary reading put the quake at magnitude 5.0, centred about 6 km west-southwest of Manhattan Beach, Calif."
+   "section": "tech",
+   "headline": "MI6 chief warns of 'catastrophic risks' from AI and urges crisis hotlines and pre-release testing",
+   "summary": "The head of Britain's MI6 spy agency said AI and rapid technological change bring unprecedented danger, called for international crisis hotlines including with China, and for AI systems to be tested before release."
   },
   {
    "match_urls": [
-    "netanyahu-stepping-down",
-    "netanyahu-willing-to-let-eisenkot"
+    "jensen-huang-said-i-do-not-recall-138-times"
    ],
-   "section": "world",
-   "headline": "Netanyahu offers rival Gadi Eisenkot the first term as prime minister in a rotating unity government",
-   "summary": "Netanyahu and Eisenkot are scheduled to hold coalition talks on Sunday, Nov. 29."
+   "section": "tech",
+   "headline": "Nvidia CEO Jensen Huang said 'I do not recall' or 'I don't know' more than 200 times in closed-door House interview",
+   "summary": "Transcript of Huang's December 1 interview with two House committees, released Friday, shows him repeatedly saying he did not recall or did not know, including on export controls and China. Nvidia has not disputed the transcript."
   },
   {
    "match_urls": [
-    "argentina-loses-bid-to-halt-oil-drilling",
-    "court-rejects-argentinas-bid"
+    "nvidia-shares-plunge-8-on-report-quarterly-filing"
    ],
-   "section": "world",
-   "headline": "International court rejects Argentina's bid to halt oil drilling off the Falkland Islands"
+   "section": "tech",
+   "headline": "Nvidia misses 10-Q deadline after finding 'material weaknesses' in internal controls",
+   "summary": "Nvidia delayed its quarterly filing, saying it found material weaknesses in internal controls tied to senior management not disclosing certain relationships. Its shares fell sharply."
   },
   {
    "match_urls": [
-    "uk-pensions-department-hit-by-cyber",
-    "cyberattack-hits-uk-work-and-pensions"
+    "bitcoin-price-today-quantum-fears",
+    "bitcoin-fell-50-000-cybersecurity-fears"
    ],
-   "section": "world",
-   "headline": "U.K. Department for Work and Pensions confirms cyberattack; some systems taken offline"
+   "section": "tech",
+   "headline": "Bitcoin falls below $50,000 on fears advanced AI could crack its encryption",
+   "summary": "Bitcoin dropped below $50,000 for the first time in two years as investors worried that AI-assisted cryptography research could weaken the encryption that protects it; CNBC reports it later traded below $41,000."
   },
   {
    "match_urls": [
-    "mike-love-beach-boys",
-    "mike-love-co-founder-beach-boys"
-   ],
-   "section": "more",
-   "headline": "Mike Love, co-founder of the Beach Boys, dies at 85"
-  },
-  {
-   "match_urls": [
-    "united-fidelity-bank-failure",
-    "fdic-seize-united-fidelity"
-   ],
-   "section": "more",
-   "headline": "Regulators close United Fidelity Bank in the largest U.S. bank failure since 2024",
-   "summary": "The FDIC was appointed receiver, and First-Citizens Bank & Trust will take over substantially all deposits, the FDIC said."
-  },
-  {
-   "match_urls": [
-    "macys-100th-thanksgiving-day-parade"
-   ],
-   "section": "more",
-   "headline": "Macy's 100th Thanksgiving Day Parade held in New York after weather postponement"
-  },
-  {
-   "match_urls": [
-    "openai-countersues-apple",
-    "openais-new-countersuit"
-   ],
-   "section": "scitech",
-   "headline": "OpenAI files countersuit accusing Apple of trade secret theft"
-  },
-  {
-   "match_urls": [
-    "albania-protesters-call-for-pm-resignation",
-    "clashes-erupt-albanias-capital"
-   ],
-   "section": "world",
-   "headline": "Anti-government protests in Albania turn violent as demonstrators call for PM Edi Rama to resign"
-  },
-  {
-   "match_urls": [
-    "spain-heads-to-polls",
-    "spain-votes-in-election",
-    "spain-elections-pedro-sanchez"
-   ],
-   "section": "world",
-   "headline": "Spain holds general election, with far-right Vox seeking a role in government"
-  },
-  {
-   "match_urls": [
-    "epa-says-no-rise-in-contamination",
-    "iowa-army-detonation-lead-epa",
-    "iowa-lead-azide"
-   ],
-   "section": "world",
-   "headline": "EPA says tests show no rise in lead contamination after Army detonation in Iowa"
-  },
-  {
-   "match_urls": [
-    "un-rapporteur-albanese-arrives-in-mexico",
-    "albanese-leaves-costa-rica"
-   ],
-   "section": "world",
-   "headline": "UN special rapporteur Albanese travels to Mexico after Costa Rica denies her entry"
-  },
-  {
-   "match_urls": [
-    "american-airlines-jets-clip-wings"
-   ],
-   "section": "world",
-   "headline": "Two American Airlines jets clip wings at Reagan National Airport"
-  },
-  {
-   "match_urls": [
-    "college-board-hacked",
-    "college-board-investigate-ai-cyberattack"
-   ],
-   "section": "scitech",
-   "headline": "College Board investigating cyberattack involving user data"
-  },
-  {
-   "match_urls": [
-    "pregnant-prisoner-escapes",
-    "pregnant-inmate-escapes"
-   ],
-   "section": "more",
-   "headline": "Pregnant inmate escapes custody in corrections vehicle during fast-food stop"
-  },
-  {
-   "match_urls": [
-    "aclu-seeks-court-order-blocking",
-    "trump-admin-sued-bid-unmask-ice-critics"
-   ],
-   "section": "more",
-   "headline": "ACLU asks court to block Trump administration effort to identify ICE critics on social media"
-  },
-  {
-   "match_urls": [
-    "swiss-vote-on-easing",
-    "switzerland-votes"
-   ],
-   "section": "world",
-   "headline": "Swiss voters decide on easing arms export rules"
-  },
-  {
-   "match_urls": [
-    "eight-countries-urge-palestinian-authority",
-    "eight-european-countries-call-on-palestinian"
-   ],
-   "section": "world",
-   "headline": "Eight countries urge the Palestinian Authority to hold elections by early 2027"
-  },
-  {
-   "match_urls": [
-    "trump-says-flooding-east-potomac",
-    "trump-pressures-judge-dc-golf",
-    "trump-dc-golf-course-renovations"
-   ],
-   "section": "more",
-   "headline": "Trump cites flooding at East Potomac golf course in push for court approval of renovations"
-  },
-  {
-   "match_urls": [
-    "9-reported-killed-ukraine",
-    "1600998-ukraine-russia",
-    "russia-says-it-downed-hundreds-of-drones"
-   ],
-   "section": "world",
-   "headline": "At least nine killed in Russian drone and missile attacks across Ukraine"
-  },
-  {
-   "match_urls": [
-    "trump-sec-mandates-si-term",
-    "trump-sec-chairman-super-intelligence"
-   ],
-   "section": "more",
-   "headline": "Trump says SEC chair will make the term 'super intelligence' mandatory"
-  },
-  {
-   "match_urls": [
-    "explosion-school-eastern-afghanistan",
-    "afghanistan-school-explosion"
-   ],
-   "section": "world",
-   "headline": "Explosion at a school in eastern Afghanistan kills 10 and injures more than 100"
-  },
-  {
-   "match_urls": [
-    "rivers-overflow-peru-ecuador",
-    "rivers-overflow-in-peru-and-ecuador",
-    "el-nino-linked-deluges"
-   ],
-   "section": "world",
-   "headline": "Floods hit Peru and Ecuador as El Niño brings heavy rain"
-  },
-  {
-   "match_urls": [
-    "new-zealand-storms-back-rain-sink-england",
-    "england-new-zealand-result-score"
-   ],
-   "section": "sports",
-   "headline": "New Zealand beat England in Nations Championship rugby at Twickenham"
-  },
-  {
-   "match_urls": [
-    "taipei-s-kuomintang-mayor-re-elected",
-    "taiwan-awaits-local-election-results"
-   ],
-   "section": "world",
-   "headline": "Taiwan holds local elections; opposition Kuomintang keeps Taipei mayor's office"
-  },
-  {
-   "match_urls": [
-    "princess-kate-wants-people-learn-cancer",
-    "princess-kates-new-film"
-   ],
-   "section": "more",
-   "headline": "Catherine, Princess of Wales, releases documentary film about her cancer recovery"
-  },
-  {
-   "match_urls": [
-    "us-military-fires-at-a-ship-that-violated-blockade",
-    "1600973-us-iran"
-   ],
-   "section": "world",
-   "headline": "U.S. military says it fired on a ship trying to breach its blockade of Iranian ports"
-  },
-  {
-   "match_urls": [
-    "two-migrants-die-as-more-than-1100",
-    "greece-retrieves-two-dead-migrants"
-   ],
-   "section": "world",
-   "headline": "Two migrants die as more than 1,100 reach the Greek islands of Crete and Gavdos in two days"
-  },
-  {
-   "match_urls": [
-    "philippine-president-duterte-faces-icc-trial"
-   ],
-   "section": "world",
-   "headline": "Former Philippine president Rodrigo Duterte goes on trial at the ICC over drug war killings"
-  },
-  {
-   "match_urls": [
-    "wizards-fire-coach-brian-keefe"
-   ],
-   "section": "sports",
-   "headline": "Washington Wizards fire head coach Brian Keefe"
-  },
-  {
-   "match_urls": [
-    "mexico-files-formal-complaint-us-dea-tip-line",
-    "mexico-condemns-dea-tip-line",
-    "us-opens-hotline"
-   ],
-   "section": "world",
-   "headline": "Mexico files formal complaint over U.S. DEA tip line for reporting cartel activity"
-  },
-  {
-   "match_urls": [
-    "east-coast-thanksgiving-storm-power-outages",
-    "cre3dj5n7dpwo"
-   ],
-   "section": "world",
-   "headline": "Thousands still without power in the U.S. after Thanksgiving storms"
-  },
-  {
-   "match_urls": [
-    "demonstrators-in-austria-france-and-italy-rally",
-    "men-in-vienna-rally"
-   ],
-   "section": "world",
-   "headline": "Rallies in Austria, France and Italy call for an end to violence against women"
-  },
-  {
-   "match_urls": [
-    "iran-urges-iraq-to-reject-us-interference",
-    "iran-warns-iraq-against-becoming"
-   ],
-   "section": "world",
-   "headline": "Iran calls on Iraq to reject U.S. involvement in cross-border trade"
-  },
-  {
-   "match_urls": [
-    "luke-humphries-michael-van-gerwen",
-    "ck1ewd49xvw5o"
-   ],
-   "section": "sports",
-   "headline": "Luke Humphries knocked out of the darts Players Championship Finals"
-  },
-  {
-   "match_urls": [
-    "la-school-district-block-google-ai-search",
-    "la-school-district-suspends-googles-ai"
-   ],
-   "section": "scitech",
-   "headline": "Los Angeles school district blocks Google's AI search on school devices"
-  },
-  {
-   "match_urls": [
-    "ny-senate-leader-andrea-stewart-cousins",
-    "new-york-senate-leader-death"
-   ],
-   "section": "more",
-   "headline": "New York Senate leader Andrea Stewart-Cousins dies at 76"
-  },
-  {
-   "match_urls": [
-    "tom-moore-charity-disbanded",
-    "uk-charity-honoring-wwii-veteran"
-   ],
-   "section": "more",
-   "headline": "U.K. charity honouring pandemic fundraiser Captain Tom Moore to be disbanded"
-  },
-  {
-   "match_urls": [
-    "carlos-alcaraz-davis-cup-final",
-    "cr0jxq709ngxo"
-   ],
-   "section": "sports",
-   "headline": "Spain beat Great Britain to reach the Davis Cup final"
-  },
-  {
-   "match_urls": [
-    "capsized-tanker-carrying-7000-tonnes",
-    "cvrlgz6g0ekgo"
-   ],
-   "section": "world",
-   "headline": "Capsized tanker carrying 7,000 tonnes of diesel to be towed away from Ibiza"
-  },
-  {
-   "match_urls": [
-    "wesley-fofana-chelsea-fans",
-    "cmqlqeqd4wg5o"
-   ],
-   "section": "sports",
-   "headline": "Chelsea fans chant at defender Wesley Fofana during another defeat"
-  },
-  {
-   "match_urls": [
-    "ukraines-attack-on-russian-ship-in-libya",
-    "keep-russia-ukraine-war-out-of-the-mediterranean"
-   ],
-   "section": "world",
-   "headline": "Ukrainian attack hits Russian ships in Libya"
-  },
-  {
-   "match_urls": [
-    "prosecutors-25-years-canadian-man",
-    "canadian-prosecutors-seek-25-year-sentence"
-   ],
-   "section": "world",
-   "headline": "Prosecutors seek 25-year sentence for Canadian man who sold substances used in suicides"
-  },
-  {
-   "match_urls": [
-    "canada-supreme-court-quebec-religion-bill-21",
-    "a-80082571"
-   ],
-   "section": "world",
-   "headline": "Supreme Court of Canada largely upholds Quebec's secularism law, Bill 21"
-  },
-  {
-   "match_urls": [
-    "2026-11-satellite-reveal-worsen-africa-coastal",
-    "cq074p95z4llo"
-   ],
-   "section": "scitech",
-   "headline": "Satellite data shows land sinking in several African coastal cities"
-  },
-  {
-   "match_urls": [
-    "lauren-hemp-jess-carter-england-ukraine",
-    "cwe9krv444mjo"
-   ],
-   "section": "sports",
-   "headline": "England women will be without Lauren Hemp and Jess Carter for World Cup play-off against Ukraine"
-  },
-  {
-   "match_urls": [
-    "blow-to-alabamas-cfp-hopes",
-    "alabama-cfp-hopes-peril"
-   ],
-   "section": "sports",
-   "headline": "Auburn beats Alabama in the Iron Bowl"
-  },
-  {
-   "match_urls": [
-    "beckham-black-commits-texas",
-    "beckham-black"
-   ],
-   "section": "sports",
-   "headline": "Top-ranked 2027 basketball recruit Beckham Black commits to Texas"
-  },
-  {
-   "match_urls": [
-    "uber-driver-attacked-dies-mohamed-yusuf",
-    "minnesota-somali-uber-driver-death"
-   ],
-   "section": "world",
-   "headline": "Somali American Uber driver dies after attack in Minneapolis"
-  },
-  {
-   "match_urls": [
-    "myanmar-military-airstrikes-on-wedding",
-    "cm752q30q5leo"
-   ],
-   "section": "world",
-   "headline": "Myanmar military airstrikes on a wedding venue kill dozens"
-  },
-  {
-   "match_urls": [
-    "indiana-routs-purdue",
-    "becker-helps-12-indiana-beat-rival-purdue"
-   ],
-   "section": "sports",
-   "headline": "Indiana beats Purdue and clinches a spot in the Big Ten title game"
-  },
-  {
-   "match_urls": [
-    "sea-of-sorrow-dlc-is-coming-to-xbox",
-    "hollow-knight-silksong-dlc-sea-of-sorrow"
-   ],
-   "section": "gaming",
-   "headline": "Hollow Knight: Silksong's free Sea of Sorrow expansion arrives in December"
-  },
-  {
-   "match_urls": [
-    "ucla-backs-into-big-ten-title-game",
-    "ucla-flops"
-   ],
-   "section": "sports",
-   "headline": "UCLA loses to USC but reaches the Big Ten title game"
-  },
-  {
-   "match_urls": [
-    "skate-is-dropping-seasons",
-    "skate-ending-seasonal-updates"
-   ],
-   "section": "gaming",
-   "headline": "Skate drops seasons and season passes in favour of regular content updates"
-  },
-  {
-   "match_urls": [
-    "rayman-legends-retold-launch-edition",
-    "rayman-2-and-3-revivals"
+    "china-linked-hackers-eyed-ai-powered-breaches",
+    "china-linked-hackers-used-ai-to-breach-us-agencies"
    ],
    "drop": true,
-   "reason": "reports cover different facts (sales, outfit, possible sequels); no two independent outlets report the same core fact"
+   "reason": "Straits Times and Daily Wire both rest on one NYT report; the Bloomberg item is a different story. Not two independent sources."
   },
   {
    "match_urls": [
-    "gta-6-rockstar-questioning-launch",
-    "rockstar-knows-gta-6-players"
+    "1601779-nvidia-jensen-huang",
+    "sympathy-and-indignation-in-china"
    ],
    "drop": true,
-   "reason": "reports cover different facts from different interviews; not the same core fact"
+   "reason": "Cluster mixes several different Huang stories; covered by the transcript card."
+  },
+  {
+   "match_urls": [
+    "bitcoin-faces-a-race-against-time-to-prepare-for-quantum-threat"
+   ],
+   "drop": true,
+   "reason": "Analysis/feature rather than an event; Bitcoin is covered by the price card."
   }
  ]
 }

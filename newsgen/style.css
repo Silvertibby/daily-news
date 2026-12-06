@@ -41,3 +41,18 @@ main h1{font-family:var(--serif)}
 main > h2{margin-top:1.5rem}
 .outlets{color:var(--muted)}
 .sources .via{display:block;color:var(--muted);font-size:.8rem;font-style:italic}
+.lead-tech{border-top:3px solid var(--fg);margin-top:.4rem}
+.lead-tech h2{font-size:1.5rem}
+.xrow{margin:.45rem 0 .2rem;font-size:.88rem;color:var(--muted)}
+.xrow a{font-weight:600;margin-right:.35rem}
+.xbadge{display:inline-block;background:var(--fg);color:var(--bg);font:700 .7rem/1 var(--sans);padding:.15rem .3rem;border-radius:3px;margin-right:.2rem;vertical-align:1px}
+.tag{display:inline-block;margin-left:.4rem;font-size:.72rem;color:var(--muted);border:1px solid var(--rule);padding:0 .3rem;border-radius:3px}
+figure.video{margin:.5rem 0}
+figure.video .frame{position:relative;aspect-ratio:16/9;background:#000;border-radius:4px;overflow:hidden}
+figure.video iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+figure.video figcaption{font-size:.8rem;color:var(--muted);margin-top:.3rem}
+.xvideo .twitter-tweet{margin:0!important}
+details.more{margin-top:1rem}
+details.more>summary{font-size:.95rem;color:var(--fg);margin-bottom:.8rem}
+details.more>.grid{margin-top:.5rem}
+section{scroll-margin-top:1rem}
