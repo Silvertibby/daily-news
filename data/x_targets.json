@@ -1,267 +1,91 @@
 {
- "generated_utc": "2026-12-17T18:33:24.145607+00:00",
+ "generated_utc": "2026-12-18T18:15:35.137889+00:00",
  "_doc": "Tech clusters found in today's RSS. The daily X pass looks for official/on-the-record X posts about these and writes data/x_corroboration.json.",
  "targets": [
   {
    "status": "published",
-   "headline": "Elon Musk says millions of kids to receive free SpaceX shares next week",
+   "headline": "GM EV Drivers Get Seamless Access To Over 2,300 New Fast Chargers",
    "tech_level": 2.0,
    "keywords": [
-    "spacex",
-    "musk",
-    "million",
-    "kids",
-    "christma",
-    "hint"
+    "driver",
+    "access",
+    "charger",
+    "fast",
+    "seamless",
+    "gmc"
    ],
    "match_urls": [
-    "https://www.teslarati.com/spacex-shares-trump-accounts-kids/",
-    "https://www.the-independent.com/tech/elon-musk-spacex-shares-children-b3104381.html"
+    "https://electrek.co/2026/12/17/chevy-gmc-cadillac-ev-drivers-gain-access-to-another-900-fast-chargers/",
+    "https://insideevs.com/news/819309/chevrolet-cadillac-gmc-ev-seamless-red-e-charging/",
+    "https://insideevs.com/news/819330/tesla-supercharger-europe-charge-myhyundai/"
    ],
    "outlets": [
-    "Teslarati",
-    "The Independent"
+    "Electrek",
+    "InsideEVs"
    ],
    "has_x": false
   },
   {
    "status": "published",
-   "headline": "Tesla looks to transition its ride-hailing service into a Robotaxi in California",
+   "headline": "Elon Musk, SpaceXSI sued over Maryland man\u2019s gambling addiction, suicide",
    "tech_level": 2.0,
    "keywords": [
-    "robotaxi",
-    "tesla",
-    "service",
-    "california",
-    "hailing",
-    "look"
+    "sued",
+    "gambling",
+    "suicide",
+    "musk",
+    "man",
+    "spacex"
    ],
    "match_urls": [
-    "https://www.teslarati.com/tesla-looks-transition-ride-hailing-service-into-robotaxi-california/",
-    "https://insideevs.com/news/819105/tesla-robotaxi-california-driverless-permit/"
+    "https://www.straitstimes.com/world/united-states/musk-spacex-sued-over-claims-groks-advice-pushed-a-man-into-gambling-debt-suicide",
+    "https://www.cnbc.com/2026/12/17/musk-spacexsi-gambling-suicide-lawsuit.html"
    ],
    "outlets": [
-    "InsideEVs",
+    "CNBC",
+    "The Straits Times"
+   ],
+   "has_x": false
+  },
+  {
+   "status": "published",
+   "headline": "SpaceX moves its first Florida Starship booster onto pad 39A for a historic test",
+   "tech_level": 2.0,
+   "keywords": [
+    "spacex",
+    "florida",
+    "launch",
+    "heavy",
+    "super",
+    "rocket"
+   ],
+   "match_urls": [
+    "https://www.cbsnews.com/news/spacex-gears-up-for-first-florida-launch-of-giant-starship-super-heavy-rocket/",
+    "https://www.teslarati.com/spacex-starship-booster-24-florida-39a/"
+   ],
+   "outlets": [
+    "CBS News",
     "Teslarati"
    ],
    "has_x": false
   },
   {
    "status": "single_source",
-   "headline": "Tesla Cybertruck shields businessman and daughter from rifle attack",
+   "headline": "SpaceX confirms Starship Flight 16 launch date and double catch attempt",
    "tech_level": 2.0,
    "keywords": [
-    "cybertruck",
-    "businessman",
-    "rifle",
-    "daughter",
-    "attack",
-    "shield"
+    "spacex",
+    "double",
+    "launch",
+    "flight",
+    "date",
+    "catch"
    ],
    "match_urls": [
-    "https://www.teslarati.com/tesla-cybertruck-shields-businessman-and-daughter-from-rifle-attack/"
+    "https://www.teslarati.com/spacex-confirms-starship-flight-16-launch-date-double-catch-attempt/"
    ],
    "outlets": [
     "Teslarati"
-   ],
-   "has_x": false
-  },
-  {
-   "status": "single_source",
-   "headline": "Starlink wins in small countries \u2013 but struggles elsewhere, Cloudflare finds",
-   "tech_level": 2.0,
-   "keywords": [
-    "cloudflare",
-    "struggle",
-    "small",
-    "country",
-    "wins",
-    "starlink"
-   ],
-   "match_urls": [
-    "https://www.zdnet.com/home-and-office/starlink-2026-cloudflare-report/"
-   ],
-   "outlets": [
-    "ZDNET"
-   ],
-   "has_x": false
-  },
-  {
-   "status": "single_source",
-   "headline": "House Democrats seek to pause SpaceX federal funds until Ukraine Starlink probes are complete",
-   "tech_level": 2.0,
-   "keywords": [
-    "ukraine",
-    "democrat",
-    "house",
-    "seek",
-    "spacex",
-    "fund"
-   ],
-   "match_urls": [
-    "https://www.cnbc.com/2026/12/16/dems-bill-would-pause-spacex-federal-funds-until-starlink-probes-done.html"
-   ],
-   "outlets": [
-    "CNBC"
-   ],
-   "has_x": false
-  },
-  {
-   "status": "single_source",
-   "headline": "Four states suing AI companies including Anthropic, SpaceX, over high-risk models: \u2018Breakneck race to the AI bottom\u2019",
-   "tech_level": 2.0,
-   "keywords": [
-    "model",
-    "including",
-    "state",
-    "race",
-    "spacex",
-    "risk"
-   ],
-   "match_urls": [
-    "https://nypost.com/2026/12/16/business/states-suing-openai-anthropic-spacex-meta-over-high-risk-models-breakneck-race-to-the-ai-bottom/"
-   ],
-   "outlets": [
-    "New York Post"
-   ],
-   "has_x": false
-  },
-  {
-   "status": "single_source",
-   "headline": "This Neuralink patient moved his bed with his mind, thanks to an unexpected helper",
-   "tech_level": 2.0,
-   "keywords": [
-    "bed",
-    "mind",
-    "neuralink",
-    "thank",
-    "unexpected",
-    "helper"
-   ],
-   "match_urls": [
-    "https://www.teslarati.com/this-neuralink-patient-moved-his-bed-with-his-mind-thanks-to-an-unexpected-helper/"
-   ],
-   "outlets": [
-    "Teslarati"
-   ],
-   "has_x": false
-  },
-  {
-   "status": "single_source",
-   "headline": "Tesla Made It Even Easier To Talk To Grok In The Car",
-   "tech_level": 2.0,
-   "keywords": [
-    "car",
-    "talk",
-    "easier",
-    "even",
-    "grok",
-    "tesla"
-   ],
-   "match_urls": [
-    "https://insideevs.com/news/819087/tesla-intel-grok-holiday-update/"
-   ],
-   "outlets": [
-    "InsideEVs"
-   ],
-   "has_x": false
-  },
-  {
-   "status": "single_source",
-   "headline": "SpaceX is Working on an Nvidia Alternative with Broadcom",
-   "tech_level": 2.0,
-   "keywords": [
-    "spacex",
-    "alternative",
-    "working",
-    "broadcom",
-    "nvidia"
-   ],
-   "match_urls": [
-    "https://www.theinformation.com/briefings/spacex-working-nvidia-alternative-broadcom"
-   ],
-   "outlets": [
-    "The Information"
-   ],
-   "has_x": false
-  },
-  {
-   "status": "single_source",
-   "headline": "Uber snaps record losing streak as robotaxi pressure drags on the stock",
-   "tech_level": 2.0,
-   "keywords": [
-    "pressure",
-    "record",
-    "robotaxi",
-    "uber",
-    "losing",
-    "drag"
-   ],
-   "match_urls": [
-    "https://www.cnbc.com/2026/12/16/uber-stock-robotaxi-pressures.html"
-   ],
-   "outlets": [
-    "CNBC"
-   ],
-   "has_x": false
-  },
-  {
-   "status": "single_source",
-   "headline": "Rivian Officially Starts Rolling Out Its Answer To Tesla's Full Self-Driving",
-   "tech_level": 2.0,
-   "keywords": [
-    "rivian",
-    "answer",
-    "full",
-    "officially",
-    "self",
-    "start"
-   ],
-   "match_urls": [
-    "https://insideevs.com/news/819135/rivian-point-to-point-launch/"
-   ],
-   "outlets": [
-    "InsideEVs"
-   ],
-   "has_x": false
-  },
-  {
-   "status": "single_source",
-   "headline": "Tesla suspends Robotaxi in Round Rock, TX after crash, just 2 weeks into service",
-   "tech_level": 2.0,
-   "keywords": [
-    "service",
-    "crash",
-    "robotaxi",
-    "rock",
-    "round",
-    "2"
-   ],
-   "match_urls": [
-    "https://electrek.co/2026/12/16/tesla-suspends-robotaxi-in-round-rock-tx-after-crash-just-2-weeks-into-service/"
-   ],
-   "outlets": [
-    "Electrek"
-   ],
-   "has_x": false
-  },
-  {
-   "status": "single_source",
-   "headline": "Tesla spent 2026 quietly quitting the car business",
-   "tech_level": 2.0,
-   "keywords": [
-    "business",
-    "car",
-    "spent",
-    "2026",
-    "quietly",
-    "quitting"
-   ],
-   "match_urls": [
-    "https://www.theverge.com/transportation/1056399/tesla-2026-quitting-car-business-elon-musk-robots-cybercab"
-   ],
-   "outlets": [
-    "The Verge"
    ],
    "has_x": false
   },
@@ -270,12 +94,12 @@
    "headline": "Tesla Cybercab drives onto pedestrian-only Miami Beach walkway, cyclist stops it",
    "tech_level": 2.0,
    "keywords": [
+    "tesla",
+    "onto",
+    "stop",
+    "miami",
     "beach",
-    "drive",
-    "cybercab",
-    "cyclist",
-    "walkway",
-    "onto"
+    "cyclist"
    ],
    "match_urls": [
     "https://electrek.co/2026/12/17/tesla-cybercab-miami-beach-beachwalk-cyclist/"
@@ -287,385 +111,235 @@
   },
   {
    "status": "single_source",
-   "headline": "Musk\u2019s Grok Accused in Suit of Coaching User\u2019s Betting, Suicide",
+   "headline": "Tesla Robotaxi \u2018Hub\u2019 heads to Orlando, smack dab in the middle of tourism",
    "tech_level": 2.0,
    "keywords": [
+    "tesla",
+    "head",
+    "smack",
+    "middle",
+    "orlando",
+    "tourism"
+   ],
+   "match_urls": [
+    "https://www.teslarati.com/tesla-robotaxi-hub-heads-orlando-smack-dab-middle-tourism/"
+   ],
+   "outlets": [
+    "Teslarati"
+   ],
+   "has_x": false
+  },
+  {
+   "status": "single_source",
+   "headline": "Tesla Cybercab crash in Texas comes amid robotaxi expansion",
+   "tech_level": 2.0,
+   "keywords": [
+    "tesla",
+    "crash",
+    "cybercab",
+    "texa",
+    "expansion",
+    "robotaxi"
+   ],
+   "match_urls": [
+    "https://techcrunch.com/2026/12/17/tesla-cybercab-crash-in-texas-comes-amid-robotaxi-expansion/"
+   ],
+   "outlets": [
+    "TechCrunch"
+   ],
+   "has_x": false
+  },
+  {
+   "status": "single_source",
+   "headline": "Jim Cramer: Steer clear of these two rideshare stocks as robotaxi competition heats up",
+   "tech_level": 2.0,
+   "keywords": [
+    "steer",
+    "clear",
+    "rideshare",
+    "competition",
+    "heat",
+    "cramer"
+   ],
+   "match_urls": [
+    "https://www.cnbc.com/2026/12/17/cramer-avoid-these-two-rideshare-stocks-amid-robotaxi-competition.html"
+   ],
+   "outlets": [
+    "CNBC"
+   ],
+   "has_x": false
+  },
+  {
+   "status": "single_source",
+   "headline": "US Senate Democrats say Trump broadband access programme unfairly favours SpaceX",
+   "tech_level": 2.0,
+   "keywords": [
+    "senate",
+    "spacex",
+    "programme",
+    "favour",
+    "democrat",
+    "broadband"
+   ],
+   "match_urls": [
+    "https://www.straitstimes.com/world/united-states/us-senate-democrats-say-trump-broadband-access-programme-unfairly-favours-spacex"
+   ],
+   "outlets": [
+    "The Straits Times"
+   ],
+   "has_x": false
+  },
+  {
+   "status": "single_source",
+   "headline": "Elon Musk boosts the case for keeping oil and gas while betting on solar",
+   "tech_level": 2.0,
+   "keywords": [
+    "solar",
     "betting",
-    "user",
-    "suit",
-    "musk",
-    "grok",
-    "accused"
+    "keeping",
+    "case",
+    "boost",
+    "musk"
    ],
    "match_urls": [
-    "https://www.bloomberg.com/news/articles/2026-12-17/musk-s-grok-accused-in-suit-of-coaching-user-s-betting-suicide"
+    "https://www.teslarati.com/elon-musk-oil-gas-energy-transition/"
    ],
    "outlets": [
-    "Bloomberg"
+    "Teslarati"
    ],
    "has_x": false
   },
   {
-   "status": "no_agreement",
-   "headline": "Anthropic, OpenAI, Meta, SpaceX, Alphabet sued by four states over safety concerns",
+   "status": "single_source",
+   "headline": "Tesla Santa Mode gets a snowy makeover in FSD v15",
    "tech_level": 2.0,
    "keywords": [
-    "state",
-    "safety",
-    "anthropic",
-    "other",
-    "force",
-    "seek"
+    "tesla",
+    "fsd",
+    "makeover",
+    "mode",
+    "snowy",
+    "v15"
    ],
    "match_urls": [
-    "https://www.theinformation.com/briefings/u-s-states-seek-force-anthropic-ai-developers-cede-ai-safety-oversight-independent-firms",
-    "https://www.cnbc.com/2026/12/16/four-states-sue-anthropic-openai-meta-spacex-over-safety-concerns.html"
+    "https://www.teslarati.com/tesla-santa-mode-v15-1-3/"
    ],
    "outlets": [
-    "CNBC",
-    "The Information"
+    "Teslarati"
+   ],
+   "has_x": false
+  },
+  {
+   "status": "single_source",
+   "headline": "Tesla redesigns Model Y and Model 3 product pages with new trim layouts",
+   "tech_level": 2.0,
+   "keywords": [
+    "tesla",
+    "page",
+    "3",
+    "model",
+    "trim",
+    "redesign"
+   ],
+   "match_urls": [
+    "https://www.teslarati.com/tesla-model-3-y-product-pages/"
+   ],
+   "outlets": [
+    "Teslarati"
+   ],
+   "has_x": false
+  },
+  {
+   "status": "single_source",
+   "headline": "Grok Bot comes to CarPlay a week after launching on Apple Watch",
+   "tech_level": 2.0,
+   "keywords": [
+    "bot",
+    "come",
+    "apple",
+    "grok",
+    "launching",
+    "carplay"
+   ],
+   "match_urls": [
+    "https://9to5mac.com/2026/12/18/grok-bot-apple-carplay/"
+   ],
+   "outlets": [
+    "9to5Mac"
    ],
    "has_x": false
   },
   {
    "status": "no_agreement",
-   "headline": "SpaceX gears up for first Florida launch of Starship-Super Heavy rocket",
+   "headline": "GOP military oversight chairman sold entire SpaceX stake as scrutiny of Musk mounts",
    "tech_level": 2.0,
    "keywords": [
     "spacex",
-    "launch",
-    "starship",
-    "confirm",
-    "catch",
-    "flight"
+    "musk",
+    "christma",
+    "million",
+    "own",
+    "hint"
    ],
    "match_urls": [
-    "https://www.teslarati.com/spacex-confirms-starship-flight-16-launch-date-double-catch-attempt/",
-    "https://www.cbsnews.com/news/spacex-gears-up-for-first-florida-launch-of-giant-starship-super-heavy-rocket/"
+    "https://www.teslarati.com/spacex-shares-trump-accounts-kids/",
+    "https://www.cnbc.com/2026/12/17/william-timmons-spacex-stock-sale-military-contracts.html"
    ],
    "outlets": [
-    "CBS News",
+    "CNBC",
+    "Teslarati"
+   ],
+   "has_x": false
+  },
+  {
+   "status": "no_agreement",
+   "headline": "Tesla claims zero Robotaxi injuries, but Waymo\u2019s rules would count two",
+   "tech_level": 2.0,
+   "keywords": [
+    "tesla",
+    "robotaxi",
+    "rule",
+    "waymo",
+    "claim",
+    "zero"
+   ],
+   "match_urls": [
+    "https://electrek.co/2026/12/17/tesla-robotaxi-zero-injuries-waymo-safety-data/",
+    "https://www.teslarati.com/tesla-expand-robotaxi-switzerland/"
+   ],
+   "outlets": [
+    "Electrek",
     "Teslarati"
    ],
    "has_x": false
   },
   {
    "status": "published",
-   "headline": "Commerce Secretary Howard Lutnick testifies to Senate amid Nvidia scandal",
+   "headline": "What we learned from Howard Lutnick's Senate testimony on NVIDIA",
    "tech_level": 1.5,
    "keywords": [
-    "lutnick",
     "nvidia",
+    "lutnick",
+    "chip",
+    "howard",
     "senate",
-    "chip",
-    "china",
-    "howard"
+    "scandal"
    ],
    "match_urls": [
-    "https://www.theglobeandmail.com/world/us-politics/article-lutnicks-senate-hearing-should-shed-light-on-his-role-in-the-nvidia/",
-    "https://www.theglobeandmail.com/world/article-lutnick-testify-us-senate-nvidia-chips-china/",
-    "https://www.bbc.co.uk/news/articles/cm742kd8j9qyo"
+    "https://www.npr.org/2026/12/17/nx-s1-6081313/former-u-s-trade-official-discusses-lutnicks-role-in-nvidia-and-export-controls",
+    "https://www.npr.org/2026/12/17/nx-s1-6071882/commerce-howard-lutnick-senate-hearing-nvidia",
+    "https://www.cnbc.com/2026/12/17/nvidia-lutnick-testimony-chips-tech-rebound.html"
    ],
    "outlets": [
-    "BBC News",
     "CNBC",
+    "Engadget",
     "Los Angeles Times",
     "NPR",
-    "New York Post",
+    "PBS News",
+    "RT\u00c9 News",
     "TechCrunch",
     "The Globe and Mail",
-    "The Guardian",
-    "The Independent",
-    "The New York Times",
-    "Washington Examiner"
-   ],
-   "has_x": false
-  },
-  {
-   "status": "published",
-   "headline": "Lutnick Says Indictment Coming for Alice Huang Over Nvidia Scandal",
-   "tech_level": 1.5,
-   "keywords": [
-    "huang",
-    "lutnick",
-    "alice",
-    "soon",
-    "scandal",
-    "indicted"
-   ],
-   "match_urls": [
-    "https://www.bloomberg.com/news/articles/2026-12-17/alice-huang-to-be-indicted-very-soon-lutnick-tells-senate",
-    "https://www.straitstimes.com/world/united-states/lutnick-says-alice-huang-chinese-businesswoman-in-nvidia-scandal-will-soon-be-indicted",
-    "https://www.aljazeera.com/economy/2026/12/17/lutnick-says-indictment-of-alice-huang-very-soon-amid-nvidia-chip-scandal"
-   ],
-   "outlets": [
-    "Al Jazeera",
-    "Bloomberg",
-    "Euronews",
-    "France 24",
-    "Gizmodo",
-    "NBC News",
-    "New York Post",
-    "The Independent",
-    "The New York Times",
-    "The Straits Times"
-   ],
-   "has_x": false
-  },
-  {
-   "status": "published",
-   "headline": "Google will let schools switch off AI in Search after $1B FTC settlement",
-   "tech_level": 1.5,
-   "keywords": [
-    "google",
-    "search",
-    "school",
-    "let",
-    "ftc",
-    "settlement"
-   ],
-   "match_urls": [
-    "https://nypost.com/2026/12/16/business/google-to-pay-1b-let-schools-opt-out-of-ai-mode-in-ftc-settlement/",
-    "https://techcrunch.com/2026/12/16/google-will-let-schools-switch-off-ai-in-search-after-1b-ftc-settlement/",
-    "https://arstechnica.com/tech-policy/2026/12/google-will-pay-1b-ftc-settlement-let-kids-opt-out-of-ai-in-schools/"
-   ],
-   "outlets": [
-    "ABC News",
-    "Ars Technica",
-    "BBC News",
-    "CBS News",
-    "CNET",
-    "Engadget",
-    "NPR",
-    "New York Post",
-    "TechCrunch",
     "The Information",
-    "The New York Times",
-    "The Verge"
-   ],
-   "has_x": false
-  },
-  {
-   "status": "published",
-   "headline": "Police found $200 million worth of NVIDIA chips in stolen tractor-trailers",
-   "tech_level": 1.5,
-   "keywords": [
-    "chip",
-    "nvidia",
-    "stolen",
-    "california",
-    "200",
-    "million"
-   ],
-   "match_urls": [
-    "https://www.theglobeandmail.com/world/article-stolen-nvidia-chips-california-chase/",
-    "https://www.cnbc.com/2026/12/16/nvidia-chips-stolen-tractor-trailers.html",
-    "https://www.straitstimes.com/world/united-states/california-police-chase-leads-to-recovery-of-us200m-in-stolen-nvidia-chips"
-   ],
-   "outlets": [
-    "Ars Technica",
-    "CNBC",
-    "Engadget",
-    "The Globe and Mail",
-    "The Register",
-    "The Straits Times"
-   ],
-   "has_x": false
-  },
-  {
-   "status": "published",
-   "headline": "Four States Sue OpenAI, Anthropic and More Over 'Catastrophic' AI Risks",
-   "tech_level": 1.5,
-   "keywords": [
-    "state",
-    "sue",
-    "risk",
-    "openai",
-    "anthropic",
-    "ultrahazardou"
-   ],
-   "match_urls": [
-    "https://www.npr.org/2026/12/16/nx-s1-6080100/state-lawsuits-ai-safety-openai-anthropic",
-    "https://www.macrumors.com/2026/12/16/ai-risk-lawsuit-states/",
-    "https://www.bbc.co.uk/news/articles/c3pw4glkp202o"
-   ],
-   "outlets": [
-    "BBC News",
-    "Engadget",
-    "Los Angeles Times",
-    "MacRumors",
-    "NPR",
-    "The New York Times"
-   ],
-   "has_x": false
-  },
-  {
-   "status": "published",
-   "headline": "Gemini Titanium is Google\u2019s new frontier cybersecurity model",
-   "tech_level": 1.5,
-   "keywords": [
-    "titanium",
-    "gemini",
-    "model",
-    "google",
-    "frontier",
-    "cyber"
-   ],
-   "match_urls": [
-    "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
-    "https://9to5google.com/2026/12/16/gemini-titanium/",
-    "https://www.theinformation.com/briefings/google-unveils-new-cybersecurity-model-gemini-titanium"
-   ],
-   "outlets": [
-    "9to5Google",
-    "Google (official)",
-    "TechCrunch",
-    "The Information",
-    "ZDNET"
-   ],
-   "has_x": false
-  },
-  {
-   "status": "published",
-   "headline": "Apple announces $8.5 billion deal with Micron for memory",
-   "tech_level": 1.5,
-   "keywords": [
-    "apple",
-    "memory",
-    "micron",
-    "8",
-    "deal",
-    "billion"
-   ],
-   "match_urls": [
-    "https://www.apple.com/newsroom/2026/12/micron-and-apple-expand-partnership-with-american-made-memory/",
-    "https://9to5mac.com/2026/12/16/apple-5g-modem-memory-micron-virginia/",
-    "https://www.macrumors.com/2026/12/16/apple-strikes-us-memory-deal/"
-   ],
-   "outlets": [
-    "9to5Mac",
-    "Apple Newsroom (official)",
-    "CNBC",
-    "MacRumors",
-    "The Information"
-   ],
-   "has_x": false
-  },
-  {
-   "status": "published",
-   "headline": "Nvidia\u2019s board told to testify publicly about chip smuggling next year",
-   "tech_level": 1.5,
-   "keywords": [
-    "nvidia",
-    "testify",
-    "board",
-    "senator",
-    "summoned",
-    "attorney"
-   ],
-   "match_urls": [
-    "https://www.bloomberg.com/news/articles/2026-12-17/nvidia-board-top-attorney-summoned-by-us-senators-to-testify",
-    "https://www.nytimes.com/2026/12/17/technology/nvidia-board-testify-senate.html",
-    "https://techcrunch.com/2026/12/17/nvidias-board-told-to-testify-publicly-about-chip-smuggling-next-year/"
-   ],
-   "outlets": [
-    "Bloomberg",
-    "TechCrunch",
-    "The Information",
-    "The New York Times"
-   ],
-   "has_x": false
-  },
-  {
-   "status": "published",
-   "headline": "Meta\u2019s Muse can now make images and videos, so brace for holiday AI slop",
-   "tech_level": 1.5,
-   "keywords": [
-    "muse",
-    "meta",
-    "image",
-    "voice",
-    "feature",
-    "story"
-   ],
-   "match_urls": [
-    "https://about.fb.com/news/2026/12/introducing-muse-image-2-muse-video-2-new-ai-features/",
-    "https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop/",
-    "https://techcrunch.com/2026/12/17/metas-muse-wants-to-be-the-voice-of-your-app/"
-   ],
-   "outlets": [
-    "9to5Mac",
-    "Meta (official)",
-    "TechCrunch"
-   ],
-   "has_x": false
-  },
-  {
-   "status": "published",
-   "headline": "Make learning more engaging with Immersive Audio Overviews in Gemini Notebook.",
-   "tech_level": 1.5,
-   "keywords": [
-    "audio",
-    "notebook",
-    "overview",
-    "immersive",
-    "gemini",
-    "rolling"
-   ],
-   "match_urls": [
-    "https://blog.google/innovation-and-ai/products/gemini-notebook/immersive-audio-overviews-gemini-notebook/",
-    "https://9to5google.com/2026/12/16/gemini-notebook-immersive-audio-overviews/",
-    "https://www.cnet.com/tech/services-and-software/google-audio-overviews-gemini-notebook/"
-   ],
-   "outlets": [
-    "9to5Google",
-    "CNET",
-    "Google (official)"
-   ],
-   "has_x": false
-  },
-  {
-   "status": "published",
-   "headline": "Muse arrives on Meta AI glasses in the US",
-   "tech_level": 1.5,
-   "keywords": [
-    "muse",
-    "meta",
-    "glasse",
-    "beta",
-    "running",
-    "giving"
-   ],
-   "match_urls": [
-    "https://www.cnet.com/tech/mobile/meta-muse-ai-agent-glasses-beta/",
-    "https://9to5google.com/2026/12/16/muse-is-finally-rolling-out-to-meta-ai-glasses-and-its-giving-meta-ai-a-big-upgrade/",
-    "https://techcrunch.com/2026/12/16/muse-arrives-on-meta-ai-glasses-in-the-us/"
-   ],
-   "outlets": [
-    "9to5Google",
-    "CNET",
-    "Engadget",
-    "TechCrunch"
-   ],
-   "has_x": false
-  },
-  {
-   "status": "published",
-   "headline": "Anthropic Releases a Trove of Hypotheses in Biology, Generated by A.I.",
-   "tech_level": 1.5,
-   "keywords": [
-    "biology",
-    "anthropic",
-    "need",
-    "scientist",
-    "solve",
-    "want"
-   ],
-   "match_urls": [
-    "https://www.wired.com/story/anthropic-wants-to-solve-biology-it-needs-scientists-help/",
-    "https://www.nytimes.com/2026/12/17/science/anthropic-conjectures-biology-ai.html"
-   ],
-   "outlets": [
     "The New York Times",
     "Wired"
    ],
@@ -673,107 +347,199 @@
   },
   {
    "status": "published",
-   "headline": "U.S. plays down any shift on chips or Taiwan after Trump-Xi dinner",
-   "tech_level": 1.5,
-   "keywords": [
-    "dinner",
-    "chip",
-    "taiwan",
-    "deny",
-    "house",
-    "white"
-   ],
-   "match_urls": [
-    "https://www.washingtonpost.com/world/2026/12/16/white-house-pushes-back-china-account-trump-xi-dinner/",
-    "https://www.nbcnews.com/world/china/us-denies-shift-chips-taiwan-trump-xi-dinner-readout-g20-rcna615119"
-   ],
-   "outlets": [
-    "NBC News",
-    "The Washington Post"
-   ],
-   "has_x": false
-  },
-  {
-   "status": "published",
-   "headline": "Louisiana Teachers Get Second Round Of Huge Bonuses Fueled By Meta Data Center",
-   "tech_level": 1.5,
-   "keywords": [
-    "center",
-    "teacher",
-    "bonuse",
-    "data",
-    "louisiana",
-    "fueled"
-   ],
-   "match_urls": [
-    "https://dailycaller.com/2026/12/16/louisiana-teachers-get-second-round-of-huge-bonuses-fueled-by-meta-data-center",
-    "https://www.dailywire.com/news/data-center-tax-revenue-helps-lift-some-louisiana-teachers-bonuses-above-75k"
-   ],
-   "outlets": [
-    "The Daily Caller",
-    "The Daily Wire"
-   ],
-   "has_x": false
-  },
-  {
-   "status": "published",
-   "headline": "Microsoft and Amazon join Trump's voluntary AI safety pact",
+   "headline": "New York City Council Passes Law Regulating Amazon Deliveries",
    "tech_level": 1.5,
    "keywords": [
     "amazon",
-    "pact",
-    "join",
-    "microsoft",
-    "voluntary",
-    "safety"
+    "delivery",
+    "passe",
+    "york",
+    "bill",
+    "nyc"
    ],
    "match_urls": [
-    "https://www.cnbc.com/2026/12/17/trump-amazon-microsoft-ai-pact.html",
-    "https://www.bbc.co.uk/news/articles/cq98xxl48wy6o"
+    "https://www.independent.co.uk/news/world/americas/amazon-new-york-city-jeff-bezos-zohran-mamdani-fedex-b3104861.html",
+    "https://www.theinformation.com/briefings/new-york-city-council-passes-law-regulating-amazon-deliveries",
+    "https://www.theinformation.com/articles/amazon-ponders-escape-new-york-senates-nvidia-board-gambit"
    ],
    "outlets": [
     "BBC News",
-    "CNBC"
+    "CNBC",
+    "Engadget",
+    "The Independent",
+    "The Information",
+    "The Straits Times",
+    "The Verge"
    ],
    "has_x": false
   },
   {
    "status": "published",
-   "headline": "Tired of Generative AI? Adobe Just Added an Off Switch to Photoshop and Lightroom",
+   "headline": "Nvidia\u2019s Board Tells Congress It Had to Bring Jensen Huang Back",
    "tech_level": 1.5,
    "keywords": [
-    "lightroom",
-    "photoshop",
-    "generative",
-    "disable",
-    "let",
-    "added"
+    "nvidia",
+    "jensen",
+    "lutnick",
+    "huang",
+    "congress",
+    "howard"
    ],
    "match_urls": [
-    "https://www.macrumors.com/2026/12/16/adobe-disable-generative-ai/",
-    "https://www.cnet.com/tech/generative-ai-adobe-added-off-switch-photoshop-and-lightroom/"
+    "https://nypost.com/2026/12/17/business/nvidia-shares-jump-10-as-howard-lutnick-defends-china-chip-controls-jensen-huang/",
+    "https://techcrunch.com/2026/12/17/lutnick-stands-by-embattled-nvidia-ceo-jensen-huang/",
+    "https://www.cnbc.com/2026/12/18/whats-next-nvidia-lutnick-congress.html"
    ],
    "outlets": [
-    "CNET",
-    "MacRumors"
+    "CNBC",
+    "New York Post",
+    "TechCrunch",
+    "The New York Times"
    ],
    "has_x": false
   },
   {
    "status": "published",
-   "headline": "BMW Has Already Built 100,000 iX3 EVs\u2014And It\u2019s Just Getting Started",
+   "headline": "Anthropic offers $100 million to scientists to test discoveries made by AI",
    "tech_level": 1.5,
    "keywords": [
-    "bmw",
-    "ix3",
+    "anthropic",
+    "scientist",
+    "biology",
+    "million",
     "100",
-    "already",
-    "getting",
-    "evs"
+    "need"
    ],
    "match_urls": [
-    "https://insideevs.com/news/819055/bmw-ix3-100000-units-built/",
-    "https://electrek.co/2026/12/16/bmw-cant-build-new-ix3-fast-enough-after-record-start/"
+    "https://www.wired.com/story/anthropic-wants-to-solve-biology-it-needs-scientists-help/",
+    "https://arstechnica.com/science/2026/12/anthropic-wants-to-solve-biology-it-needs-scientists-help/",
+    "https://www.nytimes.com/2026/12/17/science/anthropic-conjectures-biology-ai.html"
+   ],
+   "outlets": [
+    "Ars Technica",
+    "Engadget",
+    "The Independent",
+    "The New York Times",
+    "The Register",
+    "Wired"
+   ],
+   "has_x": false
+  },
+  {
+   "status": "published",
+   "headline": "Google replaces Gemini 4 Hydrogen with Helium after five weeks",
+   "tech_level": 1.5,
+   "keywords": [
+    "gemini",
+    "helium",
+    "hydrogen",
+    "google",
+    "replace",
+    "old"
+   ],
+   "match_urls": [
+    "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+    "https://9to5google.com/2026/12/18/gemini-helium/",
+    "https://arstechnica.com/ai/2026/12/google-drops-ai-version-numbers-announces-gemini-helium-as-new-lightweight-option/"
+   ],
+   "outlets": [
+    "9to5Mac",
+    "Ars Technica",
+    "CNBC",
+    "Google (official)",
+    "The Next Web"
+   ],
+   "has_x": false
+  },
+  {
+   "status": "published",
+   "headline": "OpenAI rolls out its first ChatGPT app for Apple Watch with Dots support",
+   "tech_level": 1.5,
+   "keywords": [
+    "chatgpt",
+    "dots",
+    "apple",
+    "openai",
+    "app",
+    "support"
+   ],
+   "match_urls": [
+    "https://9to5mac.com/2026/12/17/chatgpt-apple-watch-dots-mac-menu-bar/",
+    "https://www.engadget.com/2350205/chatgpt-apple-watch-openai-dots-personal-agents/",
+    "https://www.macrumors.com/2026/12/18/chatgpt-dots-new-iphone-mac-apple-watch-features/"
+   ],
+   "outlets": [
+    "9to5Mac",
+    "Engadget",
+    "MacRumors",
+    "ZDNET"
+   ],
+   "has_x": false
+  },
+  {
+   "status": "published",
+   "headline": "Grid Operator Warns If Power Outages Hit, Data Centers Will Get Their Lights Turned Off",
+   "tech_level": 1.5,
+   "keywords": [
+    "power",
+    "outage",
+    "center",
+    "rolling",
+    "summer",
+    "data"
+   ],
+   "match_urls": [
+    "https://abcnews.com/Technology/wireStory/cutting-power-data-centers-prevent-rolling-outages-summer-138988966",
+    "https://www.theregister.com/on-prem/2026/12/17/us-power-grid-operator-warns-of-rolling-blackouts-next-summer-due-to-datacenter-electricity-demand/5317437",
+    "https://gizmodo.com/grid-operator-warns-if-power-outages-hit-data-centers-will-get-their-lights-turned-off-2000854013"
+   ],
+   "outlets": [
+    "ABC News",
+    "Gizmodo",
+    "The Register"
+   ],
+   "has_x": false
+  },
+  {
+   "status": "published",
+   "headline": "Google Agrees to Pay $1 Billion and Let Students Search Online Without A.I.",
+   "tech_level": 1.5,
+   "keywords": [
+    "search",
+    "google",
+    "pay",
+    "billion",
+    "1",
+    "let"
+   ],
+   "match_urls": [
+    "https://www.cbsnews.com/news/google-ftc-settlement-1-billion-kids-privacy-schools-ai-search/",
+    "https://www.nytimes.com/2026/12/16/technology/google-search-ai-schools.html",
+    "https://9to5google.com/2026/12/17/google-will-soon-let-parents-and-schools-block-ai-in-search/"
+   ],
+   "outlets": [
+    "9to5Google",
+    "CBS News",
+    "The New York Times"
+   ],
+   "has_x": false
+  },
+  {
+   "status": "published",
+   "headline": "Colorado is offering up to $7,500 off a new EV \u2013 but there\u2019s a catch",
+   "tech_level": 1.5,
+   "keywords": [
+    "500",
+    "7",
+    "colorado",
+    "incentive",
+    "catch",
+    "offering"
+   ],
+   "match_urls": [
+    "https://electrek.co/2026/12/17/colorado-is-offering-up-to-7500-off-a-new-ev-but-theres-a-catch/",
+    "https://electrek.co/2026/12/18/state-ev-incentives-3500-mike-murphy-wrong-approach/",
+    "https://insideevs.com/news/819410/colorad-introduces-new-ev-incentive/"
    ],
    "outlets": [
     "Electrek",
@@ -782,55 +548,126 @@
    "has_x": false
   },
   {
-   "status": "single_source",
-   "headline": "AI is changing life on college campuses, adding to concerns about student mental health",
+   "status": "published",
+   "headline": "Anthropic Adds New Voice, Writing and Task Execution Tools to Claude",
    "tech_level": 1.5,
    "keywords": [
-    "student",
-    "changing",
-    "mental",
-    "adding",
-    "campuse",
-    "life"
+    "claude",
+    "task",
+    "voice",
+    "email",
+    "trigger",
+    "let"
    ],
    "match_urls": [
-    "https://abcnews.com/Technology/wireStory/ai-changing-life-college-campuses-adding-concerns-student-138965127"
+    "https://techcrunch.com/2026/12/17/claude-will-now-let-you-trigger-tasks-and-write-emails-by-voice/",
+    "https://www.cnet.com/tech/services-and-software/anthropic-adds-new-voice-writing-and-task-execution-tools-to-claude/"
    ],
    "outlets": [
-    "ABC News"
+    "CNET",
+    "TechCrunch"
+   ],
+   "has_x": false
+  },
+  {
+   "status": "published",
+   "headline": "Lutnick\u2019s Strategy on Chips Is to Blame the Biden Administration",
+   "tech_level": 1.5,
+   "keywords": [
+    "biden",
+    "lutnick",
+    "chip",
+    "strategy",
+    "administration",
+    "blame"
+   ],
+   "match_urls": [
+    "https://www.nytimes.com/2026/12/17/technology/lutnick-testimony-biden.html",
+    "https://www.independent.co.uk/news/world/americas/us-politics/howard-lutnick-senate-hearing-nvidia-b3104646.html"
+   ],
+   "outlets": [
+    "The Independent",
+    "The New York Times"
+   ],
+   "has_x": false
+  },
+  {
+   "status": "published",
+   "headline": "Nissan kills $30,000 LEAF in the US, raising starting price by $5,200",
+   "tech_level": 1.5,
+   "keywords": [
+    "leaf",
+    "nissan",
+    "starting",
+    "kill",
+    "5",
+    "000"
+   ],
+   "match_urls": [
+    "https://electrek.co/2026/12/17/nissan-leaf-2027-us-price-30000-model-killed/",
+    "https://insideevs.com/news/819252/nissan-leaf-ev-cheapest-model-dead/"
+   ],
+   "outlets": [
+    "Electrek",
+    "InsideEVs"
+   ],
+   "has_x": false
+  },
+  {
+   "status": "published",
+   "headline": "Mistral takes aim at China\u2019s open AI dominance with two new models",
+   "tech_level": 1.5,
+   "keywords": [
+    "mistral",
+    "open",
+    "model",
+    "china",
+    "dominance",
+    "aim"
+   ],
+   "match_urls": [
+    "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/",
+    "https://www.wired.com/story/mistral-nano-flash-5-ai-models-china/"
+   ],
+   "outlets": [
+    "TechCrunch",
+    "Wired"
    ],
    "has_x": false
   },
   {
    "status": "single_source",
-   "headline": "Airbus's all-hands bug alarms go off 65 times as AI flaw finding goes into overdrive",
+   "headline": "Four states are suing AI giants. New Mexico's attorney general explains why",
    "tech_level": 1.5,
    "keywords": [
-    "alarm",
-    "finding",
-    "airbu",
-    "flaw",
-    "bug",
-    "overdrive"
+    "attorney",
+    "mexico",
+    "suing",
+    "state",
+    "general",
+    "explain"
    ],
    "match_urls": [
-    "https://www.theregister.com/cyber-crime/2026/12/16/airbuss-all-hands-bug-alarms-go-off-65-times-as-ai-flaw-finding-goes-into-overdrive/5316379"
+    "https://www.npr.org/2026/12/17/nx-s1-6081325/four-states-ai-safety-lawsuit-new-mexico-attorney-general-raul-torrez"
    ],
    "outlets": [
-    "The Register"
+    "NPR"
    ],
    "has_x": false
   },
   {
    "status": "single_source",
-   "headline": "Introducing AI @ Work",
+   "headline": "These 10 charts show what changed in AI in 2026",
    "tech_level": 1.5,
    "keywords": [
-    "introducing",
-    "work"
+    "2026",
+    "changed",
+    "chart",
+    "10",
+    "show"
    ],
    "match_urls": [
-    "https://www.technologyreview.com/2026/12/16/1153290/introducing-ai-work/"
+    "https://www.technologyreview.com/2026/12/17/1153367/charts-ai-2026/"
    ],
    "outlets": [
     "MIT Technology Review"
@@ -839,18 +676,38 @@
   },
   {
    "status": "single_source",
-   "headline": "Sen. Mark Warner plans a 60-day \"AI sprint\" as new Senate Intel chair",
+   "headline": "These Couples Therapists Think AI Can Help Solve Your Relationship Crisis",
    "tech_level": 1.5,
    "keywords": [
-    "plan",
-    "mark",
-    "senate",
-    "intel",
-    "sprint",
-    "60"
+    "think",
+    "therapist",
+    "help",
+    "relationship",
+    "crisi",
+    "couple"
    ],
    "match_urls": [
-    "https://www.axios.com/2026/12/16/mark-warner-senate-intelligence-ai-review-41"
+    "https://www.wired.com/story/these-couples-therapists-are-embracing-ai-to-help-resolve-relationship-conflicts/"
+   ],
+   "outlets": [
+    "Wired"
+   ],
+   "has_x": false
+  },
+  {
+   "status": "single_source",
+   "headline": "Shredded documents and silent conversations: Inside AI's age of exposure",
+   "tech_level": 1.5,
+   "keywords": [
+    "conversation",
+    "age",
+    "exposure",
+    "silent",
+    "shredded",
+    "document"
+   ],
+   "match_urls": [
+    "https://www.axios.com/2026/12/17/gpt-astra-lip-reading-shredded-documents-privacy"
    ],
    "outlets": [
     "Axios"
@@ -859,400 +716,38 @@
   },
   {
    "status": "single_source",
-   "headline": "AI's \"beat China\" doctrine is starting to crack as the U.S. lead widens",
+   "headline": "This Compact All-In-One Powertrain Can Turn An EV Into A Hybrid Cheaply And Quickly",
    "tech_level": 1.5,
    "keywords": [
-    "doctrine",
-    "beat",
-    "lead",
-    "widen",
-    "starting",
-    "crack"
+    "powertrain",
+    "quickly",
+    "compact",
+    "hybrid",
+    "cheaply",
+    "turn"
    ],
    "match_urls": [
-    "https://www.axios.com/2026/12/16/china-ai-race-superintelligence-safety"
+    "https://insideevs.com/news/819176/all-in-one-powertrain-turns-evs-to-hybrid-horse-f20/"
    ],
    "outlets": [
-    "Axios"
+    "InsideEVs"
    ],
    "has_x": false
   },
   {
    "status": "single_source",
-   "headline": "Trump\u2019s AI terminology makes it into the G20 declaration, which omits the Ukraine war and climate change",
+   "headline": "Gigabyte is teasing a new 'ultra-thin' Nova Lake gaming laptop, but the AI marketing is putting me off",
    "tech_level": 1.5,
    "keywords": [
-    "ukraine",
-    "omit",
-    "g20",
-    "declaration",
-    "war",
-    "change"
+    "gigabyte",
+    "laptop",
+    "gaming",
+    "teasing",
+    "nova",
+    "lake"
    ],
    "match_urls": [
-    "https://www.cnbc.com/2026/12/16/g20-communique-trump-ai-ukraine-war-climate.html"
-   ],
-   "outlets": [
-    "CNBC"
-   ],
-   "has_x": false
-  },
-  {
-   "status": "single_source",
-   "headline": "Mira Murati tells WIRED she \u2018didn\u2019t betray anyone\u2019 during Altman\u2019s ouster",
-   "tech_level": 1.5,
-   "keywords": [
-    "murati",
-    "didn\u2019t",
-    "anyone",
-    "mira",
-    "betray",
-    "portrayal"
-   ],
-   "match_urls": [
-    "https://www.wired.com/story/mira-murati-talks-openai-intelligent-machines-and-artificial-movie/",
-    "https://thenextweb.com/news/mira-murati-wired-interview-artificial-altman-thinking-machines"
-   ],
-   "outlets": [
-    "The Next Web",
-    "Wired"
-   ],
-   "has_x": false
-  },
-  {
-   "status": "single_source",
-   "headline": "\u2018Deepfake\u2019 and \u2018AI slop\u2019 among new terms added to British Sign Language",
-   "tech_level": 1.5,
-   "keywords": [
-    "added",
-    "language",
-    "term",
-    "slop",
-    "sign",
-    "british"
-   ],
-   "match_urls": [
-    "https://www.theguardian.com/society/2026/dec/16/deepfake-ai-slop-new-terms-british-sign-language"
-   ],
-   "outlets": [
-    "The Guardian"
-   ],
-   "has_x": false
-  },
-  {
-   "status": "single_source",
-   "headline": "Officials Issue AI Doomsday Warning \u2014 Inside The 72-Hour Plan",
-   "tech_level": 1.5,
-   "keywords": [
-    "plan",
-    "hour",
-    "doomsday",
-    "inside",
-    "warning",
-    "issue"
-   ],
-   "match_urls": [
-    "https://www.dailywire.com/news/officials-issue-ai-doomsday-warning-inside-the-72-hour-plan"
-   ],
-   "outlets": [
-    "The Daily Wire"
-   ],
-   "has_x": false
-  },
-  {
-   "status": "single_source",
-   "headline": "Argentina and the US Sign a \u2018Technology Prosperity Deal\u2019 Focused on AI, Critical Minerals, and Space",
-   "tech_level": 1.5,
-   "keywords": [
-    "critical",
-    "space",
-    "focused",
-    "deal",
-    "argentina",
-    "technology"
-   ],
-   "match_urls": [
-    "https://www.wired.com/story/argentina-and-the-us-sign-a-technology-prosperity-deal-focused-on-ai-critical-minerals-and-space/"
-   ],
-   "outlets": [
-    "Wired"
-   ],
-   "has_x": false
-  },
-  {
-   "status": "single_source",
-   "headline": "Meta\u2019s Big Data Center Push Is Off to a Rocky Start",
-   "tech_level": 1.5,
-   "keywords": [
-    "push",
-    "center",
-    "meta",
-    "rocky",
-    "big",
-    "start"
-   ],
-   "match_urls": [
-    "https://www.wired.com/story/meta-is-struggling-to-meet-its-own-data-center-targets/"
-   ],
-   "outlets": [
-    "Wired"
-   ],
-   "has_x": false
-  },
-  {
-   "status": "single_source",
-   "headline": "ChatGPT helped a man fight Airbnb. But his use of AI could cost him.",
-   "tech_level": 1.5,
-   "keywords": [
-    "fight",
-    "cost",
-    "chatgpt",
-    "helped",
-    "man",
-    "him"
-   ],
-   "match_urls": [
-    "https://arstechnica.com/tech-policy/2026/12/his-lawyer-is-chatgpt-when-can-he-show-it-confidential-evidence/"
-   ],
-   "outlets": [
-    "Ars Technica"
-   ],
-   "has_x": false
-  },
-  {
-   "status": "single_source",
-   "headline": "Youth turning to AI for mental health support. What parents should know",
-   "tech_level": 1.5,
-   "keywords": [
-    "youth",
-    "know",
-    "mental",
-    "support",
-    "should",
-    "turning"
-   ],
-   "match_urls": [
-    "https://globalnews.ca/news/12194568/youth-mental-health-support-ai/"
-   ],
-   "outlets": [
-    "Global News"
-   ],
-   "has_x": false
-  },
-  {
-   "status": "single_source",
-   "headline": "AI model used MacBook webcam to work out iPhone passcodes from thumb movements",
-   "tech_level": 1.5,
-   "keywords": [
-    "work",
-    "thumb",
-    "macbook",
-    "used",
-    "iphone",
-    "movement"
-   ],
-   "match_urls": [
-    "https://9to5mac.com/2026/12/16/ai-model-used-macbook-webcam-to-work-out-iphone-passcodes-from-thumb-movements/"
-   ],
-   "outlets": [
-    "9to5Mac"
-   ],
-   "has_x": false
-  },
-  {
-   "status": "single_source",
-   "headline": "AI oversight bill proposes an FDA-like regulatory agency for industry",
-   "tech_level": 1.5,
-   "keywords": [
-    "industry",
-    "regulatory",
-    "bill",
-    "agency",
-    "propose",
-    "oversight"
-   ],
-   "match_urls": [
-    "https://www.cnbc.com/2026/12/16/ai-commission-greg-landsman.html"
-   ],
-   "outlets": [
-    "CNBC"
-   ],
-   "has_x": false
-  },
-  {
-   "status": "single_source",
-   "headline": "4,500 EVs later, bakery giant Bimbo has learned that the truck is easy part",
-   "tech_level": 1.5,
-   "keywords": [
-    "giant",
-    "part",
-    "evs",
-    "easy",
-    "truck",
-    "later"
-   ],
-   "match_urls": [
-    "https://electrek.co/2026/12/16/4500-evs-later-bakery-giant-bimbo-has-learned-that-the-truck-is-easy-part/"
-   ],
-   "outlets": [
-    "Electrek"
-   ],
-   "has_x": false
-  },
-  {
-   "status": "single_source",
-   "headline": "Crusader Kings 3 update rewrites Silk & Silver events that the game's director used AI to slap together, but it'll take more than that to earn back my trust",
-   "tech_level": 1.5,
-   "keywords": [
-    "slap",
-    "event",
-    "crusader",
-    "together",
-    "3",
-    "king"
-   ],
-   "match_urls": [
-    "https://www.rockpapershotgun.com/crusader-kings-3-update-rewrites-silk-silver-events-that-the-games-director-used-ai-to-slap-together-but-itll-take-more-than-that-to-earn-back-my-trust"
-   ],
-   "outlets": [
-    "Rock Paper Shotgun"
-   ],
-   "has_x": false
-  },
-  {
-   "status": "single_source",
-   "headline": "How a ChatGPT trend sparked 2026\u2019s biggest internet traffic spike \u2013 and exposed a darker shift",
-   "tech_level": 1.5,
-   "keywords": [
-    "internet",
-    "traffic",
-    "chatgpt",
-    "sparked",
-    "exposed",
-    "darker"
-   ],
-   "match_urls": [
-    "https://www.zdnet.com/home-and-office/chatgpt-internet-trend-cloudflare-2026/"
-   ],
-   "outlets": [
-    "ZDNET"
-   ],
-   "has_x": false
-  },
-  {
-   "status": "single_source",
-   "headline": "Why Private Equity Firms Are Buying Their Own Palantir-Style AI Consultants",
-   "tech_level": 1.5,
-   "keywords": [
-    "private",
-    "palantir",
-    "equity",
-    "style",
-    "own",
-    "firm"
-   ],
-   "match_urls": [
-    "https://www.theinformation.com/articles/private-equity-firms-buying-palantir-style-ai-consultants"
-   ],
-   "outlets": [
-    "The Information"
-   ],
-   "has_x": false
-  },
-  {
-   "status": "single_source",
-   "headline": "4 U.S. states accuse AI giants of courting 'catastrophe' in new lawsuit",
-   "tech_level": 1.5,
-   "keywords": [
-    "giant",
-    "accuse",
-    "state",
-    "lawsuit",
-    "catastrophe",
-    "4"
-   ],
-   "match_urls": [
-    "https://www.cbc.ca/news/world/us-states-sue-ai-9.7463647"
-   ],
-   "outlets": [
-    "CBC News"
-   ],
-   "has_x": false
-  },
-  {
-   "status": "single_source",
-   "headline": "Apple is capping Siri AI just as it gives users more reasons to try it",
-   "tech_level": 1.5,
-   "keywords": [
-    "try",
-    "siri",
-    "user",
-    "capping",
-    "give",
-    "apple"
-   ],
-   "match_urls": [
-    "https://www.cnbc.com/2026/12/16/apple-siri-ai-usage-limits-icloud-plus.html"
-   ],
-   "outlets": [
-    "CNBC"
-   ],
-   "has_x": false
-  },
-  {
-   "status": "single_source",
-   "headline": "Hyundai unveils the new Santa Fe, which will soon get a 600-mile extended-range EV",
-   "tech_level": 1.5,
-   "keywords": [
-    "santa",
-    "unveil",
-    "600",
-    "extended",
-    "hyundai",
-    "soon"
-   ],
-   "match_urls": [
-    "https://electrek.co/2026/12/16/hyundai-unveils-new-santa-fe-soon-get-600-mile-extended-range-ev/"
-   ],
-   "outlets": [
-    "Electrek"
-   ],
-   "has_x": false
-  },
-  {
-   "status": "single_source",
-   "headline": "Gimlet Labs serves up Nvidia GPUs on Cerebras' dinner-plate-sized chips for super-fast inference",
-   "tech_level": 1.5,
-   "keywords": [
-    "fast",
-    "labs",
-    "inference",
-    "dinner",
-    "plate",
-    "gimlet"
-   ],
-   "match_urls": [
-    "https://www.theregister.com/systems/2026/12/16/gimlet-labs-serves-up-nvidia-gpus-on-cerebras-dinner-plate-sized-chips-for-super-fast-inference/5316845"
-   ],
-   "outlets": [
-    "The Register"
-   ],
-   "has_x": false
-  },
-  {
-   "status": "single_source",
-   "headline": "Nvidia's superb Android TV box, Nvidia Shield, could make a comeback if recently discovered codenames mean anything",
-   "tech_level": 1.5,
-   "keywords": [
-    "anything",
-    "recently",
-    "codename",
-    "box",
-    "mean",
-    "superb"
-   ],
-   "match_urls": [
-    "https://www.pcgamer.com/hardware/streaming/nvidias-superb-android-tv-box-nvidia-shield-could-make-a-comeback-if-recently-discovered-codenames-mean-anything/"
+    "https://www.pcgamer.com/hardware/gaming-laptops/gigabyte-is-teasing-a-new-ultra-thin-nova-lake-gaming-laptop-but-the-ai-marketing-is-putting-me-off/"
    ],
    "outlets": [
     "PC Gamer"
@@ -1261,17 +756,377 @@
   },
   {
    "status": "single_source",
-   "headline": "Providing schools and parents controls for AI products",
+   "headline": "These AI Slop Grifters Are Posting Fake Celeb Gossip\u2014and People Are Falling for It",
    "tech_level": 1.5,
    "keywords": [
-    "providing",
-    "control",
-    "product",
-    "parent",
-    "school"
+    "people",
+    "grifter",
+    "falling",
+    "slop",
+    "posting",
+    "celeb"
    ],
    "match_urls": [
-    "https://blog.google/products-and-platforms/products/education/ai-products-controls/"
+    "https://www.wired.com/story/meet-the-nigerian-creators-posting-fake-celebrity-ai-gossip-for-rage-clicks/"
+   ],
+   "outlets": [
+    "Wired"
+   ],
+   "has_x": false
+  },
+  {
+   "status": "single_source",
+   "headline": "NVIDIA\u2019s rumored Shield TV 2 is a rare product for people, not data centers",
+   "tech_level": 1.5,
+   "keywords": [
+    "rumored",
+    "2",
+    "people",
+    "shield",
+    "nvidia",
+    "data"
+   ],
+   "match_urls": [
+    "https://9to5google.com/2026/12/17/nvidias-rumored-shield-tv-2-is-a-rare-product-for-people-not-data-centers/"
+   ],
+   "outlets": [
+    "9to5Google"
+   ],
+   "has_x": false
+  },
+  {
+   "status": "single_source",
+   "headline": "Wall Street is growing wary of AI debt. Here\u2019s what it will still finance",
+   "tech_level": 1.5,
+   "keywords": [
+    "growing",
+    "wall",
+    "debt",
+    "finance",
+    "wary",
+    "street"
+   ],
+   "match_urls": [
+    "https://www.cnbc.com/2026/12/17/ai-data-center-debt-financing-banks.html"
+   ],
+   "outlets": [
+    "CNBC"
+   ],
+   "has_x": false
+  },
+  {
+   "status": "single_source",
+   "headline": "Google coughs up $1B payout after switching Gemini on for kids",
+   "tech_level": 1.5,
+   "keywords": [
+    "switching",
+    "cough",
+    "gemini",
+    "google",
+    "payout",
+    "kids"
+   ],
+   "match_urls": [
+    "https://www.theregister.com/legal/2026/12/17/google-coughs-up-1b-payout-after-switching-gemini-on-for-kids/5317278"
+   ],
+   "outlets": [
+    "The Register"
+   ],
+   "has_x": false
+  },
+  {
+   "status": "single_source",
+   "headline": "China\u2019s AI Giants Push to Shrink Memory Chip Deals with Samsung, SK Hynix",
+   "tech_level": 1.5,
+   "keywords": [
+    "push",
+    "memory",
+    "samsung",
+    "deal",
+    "chip",
+    "shrink"
+   ],
+   "match_urls": [
+    "https://www.theinformation.com/articles/chinas-ai-giants-push-shrink-memory-chip-deals-samsung-sk-hynix"
+   ],
+   "outlets": [
+    "The Information"
+   ],
+   "has_x": false
+  },
+  {
+   "status": "single_source",
+   "headline": "Apple supplier Foxconn gets dragged into the Nvidia Chinese chip sale scandal",
+   "tech_level": 1.5,
+   "keywords": [
+    "foxconn",
+    "scandal",
+    "nvidia",
+    "chip",
+    "sale",
+    "dragged"
+   ],
+   "match_urls": [
+    "https://9to5mac.com/2026/12/17/apple-supplier-foxconn-gets-dragged-into-the-nvidia-chinese-chip-sale-scandal/"
+   ],
+   "outlets": [
+    "9to5Mac"
+   ],
+   "has_x": false
+  },
+  {
+   "status": "single_source",
+   "headline": "Epic\u2019s lobbying over AI laws in its home state",
+   "tech_level": 1.5,
+   "keywords": [
+    "laws",
+    "lobbying",
+    "epic",
+    "state",
+    "stat",
+    "home"
+   ],
+   "match_urls": [
+    "https://www.statnews.com/2026/12/17/epics-lobbying-over-ai-laws-health-tech/"
+   ],
+   "outlets": [
+    "STAT"
+   ],
+   "has_x": false
+  },
+  {
+   "status": "single_source",
+   "headline": "Voltpost\u2019s Lamppost EV Chargers Are Now Live Across Connecticut",
+   "tech_level": 1.5,
+   "keywords": [
+    "lamppost",
+    "charger",
+    "across",
+    "connecticut",
+    "voltpost"
+   ],
+   "match_urls": [
+    "https://insideevs.com/news/819147/voltpost-pole-mounted-ev-chargers-connecticut/"
+   ],
+   "outlets": [
+    "InsideEVs"
+   ],
+   "has_x": false
+  },
+  {
+   "status": "single_source",
+   "headline": "As OpenAI Device Timeline Slips, Company Looks for Corporate Uses",
+   "tech_level": 1.5,
+   "keywords": [
+    "timeline",
+    "corporate",
+    "uses",
+    "device",
+    "slip",
+    "openai"
+   ],
+   "match_urls": [
+    "https://www.theinformation.com/articles/openai-device-timeline-slips-company-looks-corporate-uses"
+   ],
+   "outlets": [
+    "The Information"
+   ],
+   "has_x": false
+  },
+  {
+   "status": "single_source",
+   "headline": "BYD takes N\u00fcrburgring production EV record back from Porsche in 6:50",
+   "tech_level": 1.5,
+   "keywords": [
+    "rburgring",
+    "50",
+    "byd",
+    "6",
+    "production",
+    "porsche"
+   ],
+   "match_urls": [
+    "https://electrek.co/2026/12/17/byd-denza-z-nurburgring-production-ev-record-porsche/"
+   ],
+   "outlets": [
+    "Electrek"
+   ],
+   "has_x": false
+  },
+  {
+   "status": "single_source",
+   "headline": "JPMorgan's bankers for the ultra rich are getting a small army of AI agents",
+   "tech_level": 1.5,
+   "keywords": [
+    "army",
+    "small",
+    "getting",
+    "jpmorgan",
+    "agent",
+    "ultra"
+   ],
+   "match_urls": [
+    "https://www.cnbc.com/2026/12/17/jpmorgan-wealth-management-ai-agents.html"
+   ],
+   "outlets": [
+    "CNBC"
+   ],
+   "has_x": false
+  },
+  {
+   "status": "single_source",
+   "headline": "Frontier labs aren\u2019t opening up AI chatbots for user safety testing",
+   "tech_level": 1.5,
+   "keywords": [
+    "safety",
+    "chatbot",
+    "testing",
+    "labs",
+    "user",
+    "opening"
+   ],
+   "match_urls": [
+    "https://techcrunch.com/2026/12/17/frontier-labs-arent-opening-up-ai-chatbots-for-user-safety-testing/"
+   ],
+   "outlets": [
+    "TechCrunch"
+   ],
+   "has_x": false
+  },
+  {
+   "status": "single_source",
+   "headline": "US Justice Department caught up in AI-powered NemesIIS hacking spree",
+   "tech_level": 1.5,
+   "keywords": [
+    "department",
+    "caught",
+    "spree",
+    "powered",
+    "justice",
+    "nemesii"
+   ],
+   "match_urls": [
+    "https://www.theregister.com/security/2026/12/17/us-justice-department-caught-up-in-ai-powered-nemesiis-hacking-spree/5317290"
+   ],
+   "outlets": [
+    "The Register"
+   ],
+   "has_x": false
+  },
+  {
+   "status": "single_source",
+   "headline": "How Nvidia\u2019s Secretive, High-Pressure Influence Campaign Reshaped A.I. Rules",
+   "tech_level": 1.5,
+   "keywords": [
+    "campaign",
+    "influence",
+    "pressure",
+    "rule",
+    "secretive",
+    "nvidia"
+   ],
+   "match_urls": [
+    "https://www.nytimes.com/2026/12/17/us/politics/nvidia-secretive-influence-campaign.html"
+   ],
+   "outlets": [
+    "The New York Times"
+   ],
+   "has_x": false
+  },
+  {
+   "status": "single_source",
+   "headline": "Over $200 million worth of stolen Nvidia chips recovered from the back of two trucks in California",
+   "tech_level": 1.5,
+   "keywords": [
+    "truck",
+    "worth",
+    "200",
+    "million",
+    "nvidia",
+    "stolen"
+   ],
+   "match_urls": [
+    "https://www.pcgamer.com/hardware/over-usd200-million-worth-of-stolen-nvidia-chips-recovered-from-the-back-of-two-trucks-in-california/"
+   ],
+   "outlets": [
+    "PC Gamer"
+   ],
+   "has_x": false
+  },
+  {
+   "status": "single_source",
+   "headline": "New details on OpenAI hardware product include release timing, software, more",
+   "tech_level": 1.5,
+   "keywords": [
+    "timing",
+    "software",
+    "include",
+    "release",
+    "hardware",
+    "openai"
+   ],
+   "match_urls": [
+    "https://9to5mac.com/2026/12/17/new-details-on-openai-hardware-product-include-release-timing-software-more/"
+   ],
+   "outlets": [
+    "9to5Mac"
+   ],
+   "has_x": false
+  },
+  {
+   "status": "single_source",
+   "headline": "Police found $200 million worth of NVIDIA chips in stolen tractor-trailers",
+   "tech_level": 1.5,
+   "keywords": [
+    "worth",
+    "200",
+    "million",
+    "tractor",
+    "nvidia",
+    "chip"
+   ],
+   "match_urls": [
+    "https://www.engadget.com/2349346/police-found-200-million-worth-of-nvidia-chips-in-stolen-tractor-trailers/"
+   ],
+   "outlets": [
+    "Engadget"
+   ],
+   "has_x": false
+  },
+  {
+   "status": "single_source",
+   "headline": "California cops arrest cargo thieves accused of stealing Nvidia chips worth $200M",
+   "tech_level": 1.5,
+   "keywords": [
+    "thieve",
+    "cops",
+    "worth",
+    "stealing",
+    "nvidia",
+    "chip"
+   ],
+   "match_urls": [
+    "https://arstechnica.com/tech-policy/2026/12/california-cops-arrest-cargo-thieves-accused-of-stealing-nvidia-chips-worth-200m/"
+   ],
+   "outlets": [
+    "Ars Technica"
+   ],
+   "has_x": false
+  },
+  {
+   "status": "single_source",
+   "headline": "A new fund to help scientists validate AI-generated ideas",
+   "tech_level": 1.5,
+   "keywords": [
+    "validate",
+    "generated",
+    "scientist",
+    "fund",
+    "help",
+    "idea"
+   ],
+   "match_urls": [
+    "https://blog.google/company-news/outreach-and-initiatives/google-org/research-activation-fund/"
    ],
    "outlets": [
     "Google (official)"
@@ -1280,21 +1135,141 @@
   },
   {
    "status": "single_source",
-   "headline": "China\u2019s military sought banned Nvidia chips for shadowy air base, records show",
+   "headline": "Sketch co-founders launch Elyx, a free Mac app for designing with AI",
    "tech_level": 1.5,
    "keywords": [
-    "record",
-    "show",
-    "air",
-    "military",
-    "chip",
-    "shadowy"
+    "designing",
+    "launch",
+    "founder",
+    "sketch",
+    "app",
+    "elyx"
    ],
    "match_urls": [
-    "https://www.washingtonpost.com/world/2026/12/16/chinas-military-sought-banned-nvidia-chips-shadowy-air-base-records-show/"
+    "https://9to5mac.com/2026/12/17/elyx-for-mac-sketch-creators/"
    ],
    "outlets": [
-    "The Washington Post"
+    "9to5Mac"
+   ],
+   "has_x": false
+  },
+  {
+   "status": "single_source",
+   "headline": "Microsoft Withheld Copilot Figure After Seat Growth Slowed Sharply",
+   "tech_level": 1.5,
+   "keywords": [
+    "figure",
+    "seat",
+    "withheld",
+    "sharply",
+    "microsoft",
+    "slowed"
+   ],
+   "match_urls": [
+    "https://www.theinformation.com/articles/microsoft-withheld-copilot-figure-seat-growth-slowed-sharply"
+   ],
+   "outlets": [
+    "The Information"
+   ],
+   "has_x": false
+  },
+  {
+   "status": "single_source",
+   "headline": "Suno\u2019s new Spin feature lets users remix AI music without writing prompts",
+   "tech_level": 1.5,
+   "keywords": [
+    "remix",
+    "feature",
+    "without",
+    "writing",
+    "user",
+    "prompt"
+   ],
+   "match_urls": [
+    "https://techcrunch.com/2026/12/17/sunos-new-spin-feature-lets-users-remix-ai-music-without-writing-prompts/"
+   ],
+   "outlets": [
+    "TechCrunch"
+   ],
+   "has_x": false
+  },
+  {
+   "status": "single_source",
+   "headline": "Planned U.S. data centres are expected to spew more CO2 than all of Canada, environmental group estimates",
+   "tech_level": 1.5,
+   "keywords": [
+    "group",
+    "co2",
+    "canada",
+    "environmental",
+    "spew",
+    "centre"
+   ],
+   "match_urls": [
+    "https://www.cbc.ca/news/science/us-data-centre-pollution-9.7465322"
+   ],
+   "outlets": [
+    "CBC News"
+   ],
+   "has_x": false
+  },
+  {
+   "status": "single_source",
+   "headline": "Anthropic announces new voice features, days after OpenAI's buzzy Skydive launch",
+   "tech_level": 1.5,
+   "keywords": [
+    "announce",
+    "launch",
+    "feature",
+    "anthropic",
+    "voice",
+    "buzzy"
+   ],
+   "match_urls": [
+    "https://www.cnbc.com/2026/12/17/anthropic-claude-quick-write-voice-mode.html"
+   ],
+   "outlets": [
+    "CNBC"
+   ],
+   "has_x": false
+  },
+  {
+   "status": "single_source",
+   "headline": "Perplexity\u2019s Mac app gets the AI coding agent its own engineers use",
+   "tech_level": 1.5,
+   "keywords": [
+    "use",
+    "coding",
+    "engineer",
+    "perplexity",
+    "own",
+    "app"
+   ],
+   "match_urls": [
+    "https://9to5mac.com/2026/12/17/perplexity-for-engineering-mac-ai-coding-agent/"
+   ],
+   "outlets": [
+    "9to5Mac"
+   ],
+   "has_x": false
+  },
+  {
+   "status": "single_source",
+   "headline": "Lutnick goes toe-to-toe with senators in contentious Nvidia hearing",
+   "tech_level": 1.5,
+   "keywords": [
+    "goes",
+    "hearing",
+    "lutnick",
+    "nvidia",
+    "contentiou",
+    "toe"
+   ],
+   "match_urls": [
+    "https://www.axios.com/2026/12/17/nvidia-congress-commerce-howard-lutnick"
+   ],
+   "outlets": [
+    "Axios"
    ],
    "has_x": false
   }
